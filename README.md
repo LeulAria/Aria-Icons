@@ -8,6 +8,8 @@
 [![Glama score](https://glama.ai/mcp/servers/LeulAria/Aria-Icons/badges/score.svg)](https://glama.ai/mcp/servers/LeulAria/Aria-Icons)
 -->
 
+GitHub topics: [mcp](https://github.com/topics/mcp) · [icons](https://github.com/topics/icons) · [svg](https://github.com/topics/svg) · [cli](https://github.com/topics/cli) · [typescript](https://github.com/topics/typescript) · [icon-pack](https://github.com/topics/icon-pack) · [open-source](https://github.com/topics/open-source) · [design-tools](https://github.com/topics/design-tools) · [lucide](https://github.com/topics/lucide) · [feather](https://github.com/topics/feather) · [heroicons](https://github.com/topics/heroicons) · [tabler](https://github.com/topics/tabler)
+
 # Aria Icons
 
 **1.4M open-source SVG icons — searchable, write-as-source CLI, and MCP for AI coding agents.**
