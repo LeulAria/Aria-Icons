@@ -458,9 +458,9 @@ const PACKS: Pack[] = [
 		label: "Soaring Symbols",
 		repo: "soaring-symbols/soaring-symbols",
 		setId: "soaring-symbols",
-		include: /^assets\/[^/]+\/(icon|icon-mono|logo|logo-mono|tail)\.svg$/,
+		include: /^airlines\/[^/]+\/(icon|icon-mono|logo|logo-mono|tail)\.svg$/,
 		classify: (rel) => {
-			const m = /^assets\/([^/]+)\/([^/]+)\.svg$/.exec(rel);
+			const m = /^airlines\/([^/]+)\/([^/]+)\.svg$/.exec(rel);
 			return m ? { name: m[1]!, style: m[2]! } : null;
 		},
 	},
