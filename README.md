@@ -10,6 +10,8 @@
 
 # Aria Icons
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-leularia-aria-icons-e92df4d4/badge.svg)](https://www.tensorblock.co/mcp/servers/github-leularia-aria-icons-e92df4d4)
+
 **1.4M open-source SVG icons — searchable, write-as-source CLI, and MCP for AI coding agents.**
 
 ```bash

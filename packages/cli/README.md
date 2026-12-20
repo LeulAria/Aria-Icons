@@ -1,5 +1,7 @@
 # aria-icons
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-leularia-aria-icons-e92df4d4/badge.svg)](https://www.tensorblock.co/mcp/servers/github-leularia-aria-icons-e92df4d4)
+
 Tiny CLI + MCP server for [Aria Icons](https://github.com/LeulAria/Aria-Icons). Search 1.4M icons, drop them into your repo as source (no giant dependency), migrate existing icon libraries, and expose the same engine to AI agents.
 
 ```bash
