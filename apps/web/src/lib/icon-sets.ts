@@ -10526,6 +10526,1205 @@ export const ICON_SETS: IconSetConfig[] = [
 		],
 	},
 	// GAP_R3_END
+	// GAP_R3B_START
+	{
+		id: "fyambos-bulle-icons",
+		label: "fyambos/bulle-icons",
+		homepage: "https://github.com/fyambos/bulle-icons",
+		license: "MIT",
+		styles: [
+			{ id: "line", label: "All", group: "line", roots: ["line"] },
+		],
+	},
+	{
+		id: "mdrakibshekh-uix-icons",
+		label: "mdrakibshekh/uix-icons",
+		homepage: "https://github.com/mdrakibshekh/uix-icons",
+		license: "MIT",
+		styles: [
+			{ id: "bold", label: "Bold", group: "solid", roots: ["bold"] },
+			{ id: "solid", label: "Solid", group: "solid", roots: ["solid"] },
+			{ id: "solid", label: "Solid", group: "solid", roots: ["solid"] },
+			{ id: "square", label: "Square", group: "line", roots: ["square"] },
+		],
+	},
+	{
+		id: "icon-monks-core",
+		label: "@icon-monks/core",
+		homepage: "https://www.npmjs.com/package/@icon-monks/core",
+		license: "MIT",
+		styles: [
+			{ id: "bold", label: "Bold", group: "solid", roots: ["bold"] },
+			{ id: "duotone", label: "Duotone", group: "solid", roots: ["duotone"] },
+			{ id: "fill", label: "Fill", group: "solid", roots: ["fill"] },
+			{ id: "light", label: "Light", group: "line", roots: ["light"] },
+			{ id: "regular", label: "Regular", group: "line", roots: ["regular"] },
+		],
+	},
+	{
+		id: "oddy-ink-static",
+		label: "@oddy-ink/static",
+		homepage: "https://www.npmjs.com/package/@oddy-ink/static",
+		license: "MIT",
+		styles: [
+			{ id: "bold", label: "Bold", group: "solid", roots: ["bold"] },
+			{ id: "duotone", label: "Duotone", group: "solid", roots: ["duotone"] },
+			{ id: "filled", label: "Filled", group: "solid", roots: ["filled"] },
+			{ id: "outline", label: "Outline", group: "line", roots: ["outline"] },
+			{ id: "solid", label: "Solid", group: "solid", roots: ["solid"] },
+			{ id: "square", label: "Square", group: "line", roots: ["square"] },
+		],
+	},
+	{
+		id: "hsl-mateusbolsoni-sharp-ui-icons",
+		label: "hsl-mateusbolsoni/sharp-ui-icons",
+		homepage: "https://github.com/hsl-mateusbolsoni/sharp-ui-icons",
+		license: "MIT",
+		styles: [
+			{ id: "duotone", label: "Duotone", group: "solid", roots: ["duotone"] },
+			{ id: "filled", label: "Filled", group: "solid", roots: ["filled"] },
+			{ id: "outline", label: "Outline", group: "line", roots: ["outline"] },
+		],
+	},
+	{
+		id: "youricons-svg",
+		label: "youricons-svg",
+		homepage: "https://www.npmjs.com/package/youricons-svg",
+		license: "MIT",
+		styles: [
+			{ id: "duotone", label: "Duotone", group: "solid", roots: ["duotone"] },
+			{ id: "outline", label: "Outline", group: "line", roots: ["outline"] },
+			{ id: "solid", label: "Solid", group: "solid", roots: ["solid"] },
+			{ id: "solid", label: "Solid", group: "solid", roots: ["solid"] },
+			{ id: "square", label: "Square", group: "solid", roots: ["square"] },
+		],
+	},
+	{
+		id: "xerobi-icons-core",
+		label: "@xerobi/icons-core",
+		homepage: "https://www.npmjs.com/package/@xerobi/icons-core",
+		license: "MIT",
+		styles: [
+			{ id: "bold", label: "Bold", group: "solid", roots: ["bold"] },
+			{ id: "duotone", label: "Duotone", group: "solid", roots: ["duotone"] },
+			{ id: "fill", label: "Fill", group: "solid", roots: ["fill"] },
+			{ id: "light", label: "Light", group: "line", roots: ["light"] },
+			{ id: "regular", label: "Regular", group: "line", roots: ["regular"] },
+			{ id: "thin", label: "Thin", group: "line", roots: ["thin"] },
+		],
+	},
+	{
+		id: "du82-icons",
+		label: "du82/icons",
+		homepage: "https://github.com/du82/icons",
+		license: "CC0",
+		styles: [
+			{ id: "bold", label: "Bold", group: "solid", roots: ["bold"] },
+			{ id: "solid", label: "Solid", group: "solid", roots: ["solid"] },
+			{ id: "square", label: "Square", group: "line", roots: ["square"] },
+		],
+	},
+	{
+		id: "healing-icons",
+		label: "healing-icons",
+		homepage: "https://www.npmjs.com/package/healing-icons",
+		license: "MIT",
+		styles: [
+			{ id: "fill", label: "Fill", group: "solid", roots: ["fill"] },
+			{ id: "outline", label: "Outline", group: "line", roots: ["outline"] },
+			{ id: "solid", label: "Solid", group: "solid", roots: ["solid"] },
+		],
+	},
+	{
+		id: "aranghat-icons",
+		label: "@aranghat/icons",
+		homepage: "https://www.npmjs.com/package/@aranghat/icons",
+		license: "MIT",
+		styles: [
+			{ id: "bold", label: "Bold", group: "solid", roots: ["bold"] },
+			{ id: "line", label: "Line", group: "line", roots: ["line"] },
+			{ id: "solid", label: "Solid", group: "solid", roots: ["solid"] },
+			{ id: "square", label: "Square", group: "line", roots: ["square"] },
+		],
+	},
+	{
+		id: "puertochenta-icons",
+		label: "@puertochenta/icons",
+		homepage: "https://www.npmjs.com/package/@puertochenta/icons",
+		license: "MIT",
+		styles: [
+			{ id: "bold", label: "Bold", group: "solid", roots: ["bold"] },
+			{ id: "solid", label: "Solid", group: "solid", roots: ["solid"] },
+			{ id: "square", label: "Square", group: "line", roots: ["square"] },
+		],
+	},
+	{
+		id: "rizonesoft-iodine",
+		label: "rizonesoft/iodine",
+		homepage: "https://github.com/rizonesoft/iodine",
+		license: "MIT",
+		styles: [
+			{ id: "color", label: "Color", group: "solid", roots: ["color"] },
+			{ id: "filled", label: "Filled", group: "solid", roots: ["filled"] },
+			{ id: "icons", label: "Icons", group: "line", roots: ["icons"] },
+			{ id: "light", label: "Light", group: "line", roots: ["light"] },
+			{ id: "regular", label: "Regular", group: "line", roots: ["regular"] },
+			{ id: "solid", label: "Solid", group: "solid", roots: ["solid"] },
+		],
+	},
+	{
+		id: "pixikit-icons",
+		label: "@pixikit/icons",
+		homepage: "https://www.npmjs.com/package/@pixikit/icons",
+		license: "MIT",
+		styles: [
+			{ id: "bold", label: "Bold", group: "solid", roots: ["bold"] },
+			{ id: "line", label: "Line", group: "line", roots: ["line"] },
+			{ id: "solid", label: "Solid", group: "solid", roots: ["solid"] },
+			{ id: "square", label: "Square", group: "line", roots: ["square"] },
+		],
+	},
+	{
+		id: "jannchie-icons-svg",
+		label: "@jannchie/icons-svg",
+		homepage: "https://www.npmjs.com/package/@jannchie/icons-svg",
+		license: "MIT",
+		styles: [
+			{ id: "line", label: "All", group: "line", roots: ["line"] },
+		],
+	},
+	{
+		id: "wunder-ui-wundericons",
+		label: "wunder-ui/wundericons",
+		homepage: "https://github.com/wunder-ui/wundericons",
+		license: "MIT",
+		styles: [
+			{ id: "solid", label: "Solid", group: "solid", roots: ["solid"] },
+			{ id: "square", label: "Square", group: "line", roots: ["square"] },
+		],
+	},
+	{
+		id: "h-ibaldo-ibaldo-icons",
+		label: "h-ibaldo/ibaldo-icons",
+		homepage: "https://github.com/h-ibaldo/ibaldo-icons",
+		license: "MIT",
+		styles: [
+			{ id: "line", label: "All", group: "line", roots: ["line"] },
+		],
+	},
+	{
+		id: "notseeyou-icons-svg",
+		label: "@notseeyou/icons-svg",
+		homepage: "https://www.npmjs.com/package/@notseeyou/icons-svg",
+		license: "MIT",
+		styles: [
+			{ id: "duotone", label: "Duotone", group: "solid", roots: ["duotone"] },
+			{ id: "line", label: "Line", group: "line", roots: ["line"] },
+			{ id: "solid", label: "Solid", group: "solid", roots: ["solid"] },
+			{ id: "solid", label: "Solid", group: "solid", roots: ["solid"] },
+		],
+	},
+	{
+		id: "taddicons-icons",
+		label: "taddicons/icons",
+		homepage: "https://github.com/taddicons/icons",
+		license: "MIT",
+		styles: [
+			{ id: "bold", label: "Bold", group: "solid", roots: ["bold"] },
+			{ id: "outline", label: "Outline", group: "line", roots: ["outline"] },
+			{ id: "solid", label: "Solid", group: "solid", roots: ["solid"] },
+			{ id: "square", label: "Square", group: "solid", roots: ["square"] },
+		],
+	},
+	{
+		id: "dntpncjnsn-rays-icons-svg",
+		label: "@dntpncjnsn/rays-icons-svg",
+		homepage: "https://www.npmjs.com/package/@dntpncjnsn/rays-icons-svg",
+		license: "MIT",
+		styles: [
+			{ id: "bold", label: "Bold", group: "solid", roots: ["bold"] },
+			{ id: "light", label: "Light", group: "line", roots: ["light"] },
+			{ id: "regular", label: "Regular", group: "line", roots: ["regular"] },
+		],
+	},
+	{
+		id: "nodo-icons-static",
+		label: "@nodo-icons/static",
+		homepage: "https://www.npmjs.com/package/@nodo-icons/static",
+		license: "MIT",
+		styles: [
+			{ id: "line", label: "All", group: "line", roots: ["line"] },
+		],
+	},
+	{
+		id: "kashi-ui-icons",
+		label: "@kashi-ui/icons",
+		homepage: "https://www.npmjs.com/package/@kashi-ui/icons",
+		license: "MIT",
+		styles: [
+			{ id: "bold", label: "Bold", group: "solid", roots: ["bold"] },
+			{ id: "broken", label: "Broken", group: "line", roots: ["broken"] },
+			{ id: "bulk", label: "Bulk", group: "solid", roots: ["bulk"] },
+			{ id: "solid", label: "Solid", group: "solid", roots: ["solid"] },
+			{ id: "square", label: "Square", group: "line", roots: ["square"] },
+			{ id: "two-tone", label: "Two Tone", group: "line", roots: ["two-tone"] },
+		],
+	},
+	{
+		id: "designreset-seadragon-icons",
+		label: "designreset/seadragon-icons",
+		homepage: "https://github.com/designreset/seadragon-icons",
+		license: "MIT",
+		styles: [
+			{ id: "bold", label: "Bold", group: "solid", roots: ["bold"] },
+			{ id: "solid", label: "Solid", group: "solid", roots: ["solid"] },
+		],
+	},
+	{
+		id: "cultconsult-oco-icons",
+		label: "cultconsult/oco-icons",
+		homepage: "https://github.com/cultconsult/oco-icons",
+		license: "CC-BY",
+		attribution: "https://github.com/cultconsult/oco-icons",
+		styles: [
+			{ id: "solid", label: "Solid", group: "solid", roots: ["solid"] },
+			{ id: "square", label: "Square", group: "line", roots: ["square"] },
+		],
+	},
+	{
+		id: "andaja-gentleface-icons",
+		label: "andaja/gentleface-icons",
+		homepage: "https://github.com/andaja/gentleface-icons",
+		license: "MIT",
+		styles: [
+			{ id: "bold", label: "Bold", group: "solid", roots: ["bold"] },
+			{ id: "line", label: "Line", group: "line", roots: ["line"] },
+			{ id: "solid", label: "Solid", group: "solid", roots: ["solid"] },
+			{ id: "square", label: "Square", group: "solid", roots: ["square"] },
+		],
+	},
+	{
+		id: "hairline-ui-hairline-icons",
+		label: "hairline-ui/hairline-icons",
+		homepage: "https://github.com/hairline-ui/hairline-icons",
+		license: "MIT",
+		styles: [
+			{ id: "16", label: "16", group: "line", roots: ["16"] },
+			{ id: "solid", label: "Solid", group: "solid", roots: ["solid"] },
+		],
+	},
+	{
+		id: "kubai-icons-static",
+		label: "kubai-icons-static",
+		homepage: "https://www.npmjs.com/package/kubai-icons-static",
+		license: "MIT",
+		styles: [
+			{ id: "solid", label: "Icons", group: "solid", roots: ["solid"] },
+		],
+	},
+	{
+		id: "lezneve-entiny-icons",
+		label: "lezneve/entiny-icons",
+		homepage: "https://github.com/lezneve/entiny-icons",
+		license: "MIT",
+		styles: [
+			{ id: "line", label: "All", group: "line", roots: ["line"] },
+		],
+	},
+	{
+		id: "oyasimuiux-glibiq-community",
+		label: "oyasimuiux/glibiq-community",
+		homepage: "https://github.com/oyasimuiux/glibiq-community",
+		license: "CC-BY-4.0",
+		attribution: "https://github.com/oyasimuiux/glibiq-community",
+		styles: [
+			{ id: "line", label: "All", group: "line", roots: ["line"] },
+		],
+	},
+	{
+		id: "fos-icons-fos-icons",
+		label: "fos-icons/fos-icons",
+		homepage: "https://github.com/fos-icons/fos-icons",
+		license: "MIT",
+		styles: [
+			{ id: "bold", label: "Bold", group: "solid", roots: ["bold"] },
+			{ id: "filled", label: "Filled", group: "solid", roots: ["filled"] },
+			{ id: "regular", label: "Regular", group: "line", roots: ["regular"] },
+			{ id: "solid", label: "Solid", group: "solid", roots: ["solid"] },
+			{ id: "square", label: "Square", group: "line", roots: ["square"] },
+		],
+	},
+	{
+		id: "lumioui-lumioui",
+		label: "lumioui/lumioui",
+		homepage: "https://github.com/lumioui/lumioui",
+		license: "MIT",
+		styles: [
+			{ id: "bold", label: "Bold", group: "solid", roots: ["bold"] },
+			{ id: "solid", label: "Solid", group: "solid", roots: ["solid"] },
+			{ id: "square", label: "Square", group: "line", roots: ["square"] },
+		],
+	},
+	{
+		id: "ninicons-core",
+		label: "@ninicons/core",
+		homepage: "https://www.npmjs.com/package/@ninicons/core",
+		license: "MIT",
+		styles: [
+			{ id: "bold", label: "Bold", group: "solid", roots: ["bold"] },
+			{ id: "duotone", label: "Duotone", group: "solid", roots: ["duotone"] },
+			{ id: "fill", label: "Fill", group: "solid", roots: ["fill"] },
+			{ id: "light", label: "Light", group: "line", roots: ["light"] },
+			{ id: "regular", label: "Regular", group: "line", roots: ["regular"] },
+			{ id: "solid", label: "Solid", group: "solid", roots: ["solid"] },
+			{ id: "square", label: "Square", group: "line", roots: ["square"] },
+			{ id: "thin", label: "Thin", group: "line", roots: ["thin"] },
+		],
+	},
+	{
+		id: "novissium-kanso-icons",
+		label: "novissium/kanso-icons",
+		homepage: "https://github.com/Novissium/kanso-icons",
+		license: "CC-BY-4.0",
+		attribution: "https://github.com/Novissium/kanso-icons",
+		styles: [
+			{ id: "bold", label: "Bold", group: "solid", roots: ["bold"] },
+			{ id: "solid", label: "Solid", group: "solid", roots: ["solid"] },
+			{ id: "square", label: "Square", group: "line", roots: ["square"] },
+		],
+	},
+	{
+		id: "icondots-icons-dots-to",
+		label: "icondots/icons.dots.to",
+		homepage: "https://github.com/icondots/icons.dots.to",
+		license: "CC0",
+		styles: [
+			{ id: "line", label: "All", group: "line", roots: ["line"] },
+		],
+	},
+	{
+		id: "takazudo-zudo-icons",
+		label: "@takazudo/zudo-icons",
+		homepage: "https://www.npmjs.com/package/@takazudo/zudo-icons",
+		license: "MIT",
+		styles: [
+			{ id: "solid", label: "Icons", group: "solid", roots: ["solid"] },
+		],
+	},
+	{
+		id: "penwobble",
+		label: "penwobble",
+		homepage: "https://www.npmjs.com/package/penwobble",
+		license: "MIT",
+		styles: [
+			{ id: "solid", label: "Icons", group: "solid", roots: ["solid"] },
+		],
+	},
+	{
+		id: "tier17-assetdrawer-icons",
+		label: "tier17/assetdrawer-icons",
+		homepage: "https://github.com/tier17/assetdrawer-icons",
+		license: "CC-BY",
+		attribution: "https://github.com/tier17/assetdrawer-icons",
+		styles: [
+			{ id: "bold", label: "Bold", group: "solid", roots: ["bold"] },
+			{ id: "solid", label: "Solid", group: "solid", roots: ["solid"] },
+		],
+	},
+	{
+		id: "noci-icons",
+		label: "noci-icons",
+		homepage: "https://www.npmjs.com/package/noci-icons",
+		license: "MIT",
+		styles: [
+			{ id: "16", label: "16", group: "line", roots: ["16"] },
+			{ id: "24", label: "24", group: "line", roots: ["24"] },
+			{ id: "48", label: "48", group: "line", roots: ["48"] },
+		],
+	},
+	{
+		id: "mrigankad-nib-icons",
+		label: "mrigankad/nib-icons",
+		homepage: "https://github.com/mrigankad/nib-icons",
+		license: "MIT",
+		styles: [
+			{ id: "line", label: "All", group: "line", roots: ["line"] },
+		],
+	},
+	{
+		id: "dokedu-icons",
+		label: "dokedu/icons",
+		homepage: "https://github.com/dokedu/icons",
+		license: "MIT",
+		styles: [
+			{ id: "line", label: "All", group: "line", roots: ["line"] },
+		],
+	},
+	{
+		id: "iclectic-gridline-icons",
+		label: "iclectic/gridline-icons",
+		homepage: "https://github.com/iclectic/gridline-icons",
+		license: "MIT",
+		styles: [
+			{ id: "duotone", label: "Duotone", group: "solid", roots: ["duotone"] },
+			{ id: "line", label: "Line", group: "line", roots: ["line"] },
+			{ id: "solid", label: "Solid", group: "solid", roots: ["solid"] },
+		],
+	},
+	{
+		id: "atn-d-kvaesitso-icons",
+		label: "atn-d/kvaesitso-icons",
+		homepage: "https://github.com/atn-d/kvaesitso-icons",
+		license: "Apache-2.0",
+		styles: [
+			{ id: "line", label: "All", group: "line", roots: ["line"] },
+		],
+	},
+	{
+		id: "seaham0606-some-icons-cdn",
+		label: "seaham0606/some-icons-cdn",
+		homepage: "https://github.com/seaham0606/some-icons-cdn",
+		license: "MIT",
+		styles: [
+			{ id: "solid", label: "Icons", group: "solid", roots: ["solid"] },
+		],
+	},
+	{
+		id: "pictarel-icons",
+		label: "pictarel/icons",
+		homepage: "https://github.com/pictarel/icons",
+		license: "MIT",
+		styles: [
+			{ id: "line", label: "All", group: "line", roots: ["line"] },
+		],
+	},
+	{
+		id: "datadropex-dropx-icons",
+		label: "datadropex/dropx-icons",
+		homepage: "https://github.com/datadropex/dropx-icons",
+		license: "MIT",
+		styles: [
+			{ id: "duotone", label: "Duotone", group: "solid", roots: ["duotone"] },
+			{ id: "outline", label: "Outline", group: "line", roots: ["outline"] },
+			{ id: "solid", label: "Solid", group: "solid", roots: ["solid"] },
+		],
+	},
+	{
+		id: "nevertoday-xxd-icons",
+		label: "nevertoday/xxd-icons",
+		homepage: "https://github.com/nevertoday/xxd-icons",
+		license: "MIT",
+		styles: [
+			{ id: "bold", label: "Bold", group: "solid", roots: ["bold"] },
+			{ id: "solid", label: "Solid", group: "solid", roots: ["solid"] },
+			{ id: "square", label: "Square", group: "line", roots: ["square"] },
+		],
+	},
+	{
+		id: "icenux-hand-written-icons",
+		label: "icenux/hand-written-icons",
+		homepage: "https://github.com/icenux/hand-written-icons",
+		license: "MIT",
+		styles: [
+			{ id: "bold", label: "Bold", group: "solid", roots: ["bold"] },
+			{ id: "solid", label: "Solid", group: "solid", roots: ["solid"] },
+			{ id: "square", label: "Square", group: "line", roots: ["square"] },
+		],
+	},
+	{
+		id: "chloevpin-yallo",
+		label: "chloevpin/yallo",
+		homepage: "https://github.com/chloevpin/yallo",
+		license: "MIT",
+		styles: [
+			{ id: "bold", label: "Bold", group: "solid", roots: ["bold"] },
+			{ id: "light", label: "Light", group: "line", roots: ["light"] },
+			{ id: "regular", label: "Regular", group: "line", roots: ["regular"] },
+		],
+	},
+	{
+		id: "waifucave-icons",
+		label: "waifucave/icons",
+		homepage: "https://github.com/waifucave/icons",
+		license: "MIT",
+		styles: [
+			{ id: "line", label: "All", group: "line", roots: ["line"] },
+		],
+	},
+	{
+		id: "hoanghuilinh-healing-icons",
+		label: "hoanghuilinh/healing-icons",
+		homepage: "https://github.com/hoanghuilinh/healing-icons",
+		license: "MIT",
+		styles: [
+			{ id: "fill", label: "Fill", group: "solid", roots: ["fill"] },
+			{ id: "solid", label: "Solid", group: "solid", roots: ["solid"] },
+		],
+	},
+	{
+		id: "vokril-icons",
+		label: "@vokril/icons",
+		homepage: "https://www.npmjs.com/package/@vokril/icons",
+		license: "MIT",
+		styles: [
+			{ id: "line", label: "All", group: "line", roots: ["line"] },
+		],
+	},
+	{
+		id: "i4nl4rs0n-lithos-icons",
+		label: "i4nl4rs0n/lithos-icons",
+		homepage: "https://github.com/i4nl4rs0n/lithos-icons",
+		license: "MIT",
+		styles: [
+			{ id: "solid", label: "Icons", group: "solid", roots: ["solid"] },
+		],
+	},
+	{
+		id: "betaversion-icons",
+		label: "@betaversion/icons",
+		homepage: "https://www.npmjs.com/package/@betaversion/icons",
+		license: "MIT",
+		styles: [
+			{ id: "solid", label: "Icons", group: "solid", roots: ["solid"] },
+		],
+	},
+	{
+		id: "abhishekshankr-vectra-icons",
+		label: "abhishekshankr/vectra-icons",
+		homepage: "https://github.com/abhishekshankr/vectra-icons",
+		license: "MIT",
+		styles: [
+			{ id: "fill", label: "Fill", group: "solid", roots: ["fill"] },
+			{ id: "solid", label: "Solid", group: "solid", roots: ["solid"] },
+		],
+	},
+	{
+		id: "tangfanovo-fanfan-icons",
+		label: "tangfanovo/fanfan-icons",
+		homepage: "https://github.com/tangfanovo/fanfan-icons",
+		license: "MIT",
+		styles: [
+			{ id: "bold", label: "Bold", group: "solid", roots: ["bold"] },
+			{ id: "solid", label: "Solid", group: "solid", roots: ["solid"] },
+			{ id: "thin", label: "Thin", group: "line", roots: ["thin"] },
+		],
+	},
+	{
+		id: "egdmte-avarcon",
+		label: "egdmte/avarcon",
+		homepage: "https://github.com/egdmte/avarcon",
+		license: "MIT",
+		styles: [
+			{ id: "line", label: "All", group: "line", roots: ["line"] },
+		],
+	},
+	{
+		id: "abhaystd-react-icons-cloud",
+		label: "abhaystd/react-icons-cloud",
+		homepage: "https://github.com/abhaystd/react-icons-cloud",
+		license: "MIT",
+		styles: [
+			{ id: "solid", label: "Icons", group: "solid", roots: ["solid"] },
+		],
+	},
+	{
+		id: "wrong-nebula-nen-icons",
+		label: "wrong-nebula/nen-icons",
+		homepage: "https://github.com/wrong-nebula/nen-icons",
+		license: "MIT",
+		styles: [
+			{ id: "line", label: "All", group: "line", roots: ["line"] },
+		],
+	},
+	{
+		id: "adevinta-polaris-web-icons",
+		label: "adevinta/polaris-web-icons",
+		homepage: "https://github.com/adevinta/polaris-web-icons",
+		license: "MIT",
+		styles: [
+			{ id: "solid", label: "Icons", group: "solid", roots: ["solid"] },
+		],
+	},
+	{
+		id: "davidwallacesadler-pixelspindle",
+		label: "davidwallacesadler/pixelspindle",
+		homepage: "https://github.com/davidwallacesadler/pixelspindle",
+		license: "MIT",
+		styles: [
+			{ id: "solid", label: "Icons", group: "solid", roots: ["solid"] },
+		],
+	},
+	{
+		id: "joshiminh-snack-design-icons",
+		label: "@joshiminh/snack-design-icons",
+		homepage: "https://www.npmjs.com/package/@joshiminh/snack-design-icons",
+		license: "MIT",
+		styles: [
+			{ id: "solid", label: "Icons", group: "solid", roots: ["solid"] },
+		],
+	},
+	{
+		id: "lyfiiu-notion-glass-icons",
+		label: "lyfiiu/notion-glass-icons",
+		homepage: "https://github.com/lyfiiu/notion-glass-icons",
+		license: "CC-BY-SA",
+		copyleft: true,
+		styles: [
+			{ id: "line", label: "All", group: "line", roots: ["line"] },
+		],
+	},
+	{
+		id: "carsonhung-gamifiedui",
+		label: "carsonhung/gamifiedui",
+		homepage: "https://github.com/carsonhung/gamifiedui",
+		license: "Apache-2.0",
+		styles: [
+			{ id: "solid", label: "Icons", group: "solid", roots: ["solid"] },
+		],
+	},
+	{
+		id: "gitlab-sgdf-projets-benevoles-font-picto-sgdf",
+		label: "gitlab:sgdf/projets-benevoles/font-picto-sgdf",
+		homepage: "https://gitlab.com/sgdf/projets-benevoles/font-picto-sgdf",
+		license: "MIT",
+		styles: [
+			{ id: "line", label: "All", group: "line", roots: ["line"] },
+		],
+	},
+	{
+		id: "gitlab-justcharles-hiato-icons",
+		label: "gitlab:justcharles/hiato-icons",
+		homepage: "https://gitlab.com/justcharles/hiato-icons",
+		license: "MIT",
+		styles: [
+			{ id: "bold", label: "Bold", group: "solid", roots: ["bold"] },
+			{ id: "light", label: "Light", group: "line", roots: ["light"] },
+			{ id: "regular", label: "Regular", group: "line", roots: ["regular"] },
+			{ id: "solid", label: "Solid", group: "solid", roots: ["solid"] },
+		],
+	},
+	{
+		id: "hand-written-icons",
+		label: "hand-written-icons",
+		homepage: "https://www.npmjs.com/package/hand-written-icons",
+		license: "MIT",
+		styles: [
+			{ id: "bold", label: "Bold", group: "solid", roots: ["bold"] },
+			{ id: "solid", label: "Solid", group: "solid", roots: ["solid"] },
+			{ id: "square", label: "Square", group: "line", roots: ["square"] },
+		],
+	},
+	{
+		id: "jackduffield-tabletop-icons",
+		label: "jackduffield/tabletop-icons",
+		homepage: "https://github.com/jackduffield/tabletop-icons",
+		license: "CC-BY",
+		attribution: "https://github.com/jackduffield/tabletop-icons",
+		styles: [
+			{ id: "line", label: "All", group: "line", roots: ["line"] },
+		],
+	},
+	{
+		id: "christianvirgiltorres-knick-icons",
+		label: "christianvirgiltorres/knick-icons",
+		homepage: "https://github.com/christianvirgiltorres/knick-icons",
+		license: "MIT",
+		styles: [
+			{ id: "solid", label: "Icons", group: "solid", roots: ["solid"] },
+		],
+	},
+	{
+		id: "soft-frosted-icons",
+		label: "soft-frosted-icons",
+		homepage: "https://www.npmjs.com/package/soft-frosted-icons",
+		license: "MIT",
+		styles: [
+			{ id: "outline", label: "Outline", group: "line", roots: ["outline"] },
+			{ id: "solid", label: "Solid", group: "solid", roots: ["solid"] },
+		],
+	},
+	{
+		id: "theasaf-nutrifit-icons",
+		label: "theasaf/nutrifit-icons",
+		homepage: "https://github.com/theasaf/nutrifit-icons",
+		license: "MIT",
+		styles: [
+			{ id: "solid", label: "Icons", group: "solid", roots: ["solid"] },
+		],
+	},
+	{
+		id: "colony-care-lab-icons",
+		label: "colony-care/lab-icons",
+		homepage: "https://github.com/colony-care/lab-icons",
+		license: "CC0",
+		styles: [
+			{ id: "duotone", label: "Duotone", group: "solid", roots: ["duotone"] },
+			{ id: "outline", label: "Outline", group: "line", roots: ["outline"] },
+			{ id: "solid", label: "Solid", group: "solid", roots: ["solid"] },
+			{ id: "solid", label: "Solid", group: "solid", roots: ["solid"] },
+		],
+	},
+	{
+		id: "goloto-fo76-icons",
+		label: "goloto/fo76-icons",
+		homepage: "https://github.com/goloto/fo76-icons",
+		license: "MIT",
+		styles: [
+			{ id: "bulk", label: "Bulk", group: "solid", roots: ["bulk"] },
+			{ id: "solid", label: "Solid", group: "solid", roots: ["solid"] },
+		],
+	},
+	{
+		id: "devonchain101-openspace-icons",
+		label: "devonchain101/openspace-icons",
+		homepage: "https://github.com/devonchain101/openspace-icons",
+		license: "MIT",
+		styles: [
+			{ id: "solid", label: "Icons", group: "solid", roots: ["solid"] },
+		],
+	},
+	{
+		id: "clear2x-opmio-market",
+		label: "clear2x/opmio-market",
+		homepage: "https://github.com/clear2x/opmio-market",
+		license: "MIT",
+		styles: [
+			{ id: "line", label: "All", group: "line", roots: ["line"] },
+		],
+	},
+	{
+		id: "gabrivinaigit-ki-icons",
+		label: "gabrivinaigit/ki-icons",
+		homepage: "https://github.com/gabrivinaigit/ki-icons",
+		license: "MIT",
+		styles: [
+			{ id: "solid", label: "Icons", group: "solid", roots: ["solid"] },
+		],
+	},
+	{
+		id: "nureddinhaji-islamicons",
+		label: "nureddinhaji/islamicons",
+		homepage: "https://github.com/nureddinhaji/islamicons",
+		license: "MIT",
+		styles: [
+			{ id: "line", label: "All", group: "line", roots: ["line"] },
+		],
+	},
+	{
+		id: "sturlen-elderberry-inn-icons",
+		label: "sturlen/elderberry-inn-icons",
+		homepage: "https://github.com/sturlen/elderberry-inn-icons",
+		license: "CC0",
+		styles: [
+			{ id: "solid", label: "Icons", group: "solid", roots: ["solid"] },
+		],
+	},
+	{
+		id: "cristonj-shared-icons",
+		label: "cristonj/shared-icons",
+		homepage: "https://github.com/cristonj/shared-icons",
+		license: "CC-BY-4.0",
+		attribution: "https://github.com/cristonj/shared-icons",
+		styles: [
+			{ id: "sharp", label: "Sharp", group: "solid", roots: ["sharp"] },
+			{ id: "solid", label: "Solid", group: "solid", roots: ["solid"] },
+			{ id: "square", label: "Square", group: "line", roots: ["square"] },
+		],
+	},
+	{
+		id: "doki-theme-doki-theme-icons",
+		label: "doki-theme/doki-theme-icons",
+		homepage: "https://github.com/doki-theme/doki-theme-icons",
+		license: "MIT",
+		styles: [
+			{ id: "solid", label: "Icons", group: "solid", roots: ["solid"] },
+		],
+	},
+	{
+		id: "dymokomi-luciaos-assets",
+		label: "dymokomi/luciaos-assets",
+		homepage: "https://github.com/dymokomi/luciaos-assets",
+		license: "CC0",
+		styles: [
+			{ id: "color", label: "Color", group: "solid", roots: ["color"] },
+			{ id: "solid", label: "Solid", group: "solid", roots: ["solid"] },
+		],
+	},
+	{
+		id: "pphatdev-github-stats",
+		label: "pphatdev/github-stats",
+		homepage: "https://github.com/pphatdev/github-stats",
+		license: "MIT",
+		styles: [
+			{ id: "icons", label: "Icons", group: "solid", roots: ["icons"] },
+			{ id: "solid", label: "Solid", group: "solid", roots: ["solid"] },
+		],
+	},
+	{
+		id: "magnusacj-stl-icons",
+		label: "magnusacj/stl-icons",
+		homepage: "https://github.com/magnusacj/stl-icons",
+		license: "MIT",
+		styles: [
+			{ id: "line", label: "All", group: "line", roots: ["line"] },
+		],
+	},
+	{
+		id: "afroicons",
+		label: "afroicons",
+		homepage: "https://www.npmjs.com/package/afroicons",
+		license: "MIT",
+		styles: [
+			{ id: "fill", label: "Fill", group: "solid", roots: ["fill"] },
+			{ id: "solid", label: "Solid", group: "solid", roots: ["solid"] },
+		],
+	},
+	{
+		id: "ello-lithuania-siunta-icons",
+		label: "ello-lithuania/siunta-icons",
+		homepage: "https://github.com/ello-lithuania/siunta-icons",
+		license: "MIT",
+		styles: [
+			{ id: "line", label: "All", group: "line", roots: ["line"] },
+		],
+	},
+	{
+		id: "arcade-21-icons",
+		label: "arcade-21/icons",
+		homepage: "https://github.com/arcade-21/icons",
+		license: "MIT",
+		styles: [
+			{ id: "solid", label: "Icons", group: "solid", roots: ["solid"] },
+		],
+	},
+	{
+		id: "ysui-org-ysui-icons",
+		label: "ysui-org/ysui-icons",
+		homepage: "https://github.com/ysui-org/ysui-icons",
+		license: "MIT",
+		styles: [
+			{ id: "line", label: "All", group: "line", roots: ["line"] },
+		],
+	},
+	{
+		id: "victris-ai-bandbliss-icons",
+		label: "victris-ai/bandbliss-icons",
+		homepage: "https://github.com/victris-ai/bandbliss-icons",
+		license: "MIT",
+		styles: [
+			{ id: "line", label: "All", group: "line", roots: ["line"] },
+		],
+	},
+	{
+		id: "woodwerd-icon-ctrl",
+		label: "woodwerd/icon-ctrl",
+		homepage: "https://github.com/woodwerd/icon-ctrl",
+		license: "MIT",
+		styles: [
+			{ id: "solid", label: "Icons", group: "solid", roots: ["solid"] },
+		],
+	},
+	{
+		id: "michaelbollin-sector-icons",
+		label: "michaelbollin/sector-icons",
+		homepage: "https://github.com/michaelbollin/sector-icons",
+		license: "MIT",
+		styles: [
+			{ id: "solid", label: "Icons", group: "solid", roots: ["solid"] },
+		],
+	},
+	{
+		id: "iconi-to-free-food",
+		label: "iconi-to/free-food",
+		homepage: "https://github.com/iconi-to/free-food",
+		license: "MIT",
+		styles: [
+			{ id: "mono", label: "Mono", group: "line", roots: ["mono"] },
+			{ id: "solid", label: "Solid", group: "solid", roots: ["solid"] },
+		],
+	},
+	{
+		id: "brazens-icon",
+		label: "brazens/icon",
+		homepage: "https://github.com/brazens/icon",
+		license: "MIT",
+		styles: [
+			{ id: "line", label: "All", group: "line", roots: ["line"] },
+		],
+	},
+	{
+		id: "baishalvcha-mahong-icons",
+		label: "baishalvcha/mahong-icons",
+		homepage: "https://github.com/baishalvcha/mahong-icons",
+		license: "MIT",
+		styles: [
+			{ id: "line", label: "All", group: "line", roots: ["line"] },
+		],
+	},
+	{
+		id: "scrapertweeter3-prog-longevity-icons",
+		label: "scrapertweeter3-prog/longevity-icons",
+		homepage: "https://github.com/scrapertweeter3-prog/longevity-icons",
+		license: "MIT",
+		styles: [
+			{ id: "line", label: "All", group: "line", roots: ["line"] },
+		],
+	},
+	{
+		id: "4eug-adinkra-icons-flutter",
+		label: "4eug/adinkra-icons-flutter",
+		homepage: "https://github.com/4eug/adinkra-icons-flutter",
+		license: "MIT",
+		styles: [
+			{ id: "solid", label: "Icons", group: "solid", roots: ["solid"] },
+		],
+	},
+	{
+		id: "ordo-corona-stellarum-streamdeck-elite-icons",
+		label: "ordo-corona-stellarum/streamdeck-elite-icons",
+		homepage: "https://github.com/ordo-corona-stellarum/streamdeck-elite-icons",
+		license: "GPL",
+		copyleft: true,
+		styles: [
+			{ id: "line", label: "All", group: "line", roots: ["line"] },
+		],
+	},
+	{
+		id: "scrapertweeter3-prog-fire-icons",
+		label: "scrapertweeter3-prog/fire-icons",
+		homepage: "https://github.com/scrapertweeter3-prog/fire-icons",
+		license: "MIT",
+		styles: [
+			{ id: "line", label: "All", group: "line", roots: ["line"] },
+		],
+	},
+	{
+		id: "cybexai-afroicons",
+		label: "cybexai/afroicons",
+		homepage: "https://github.com/cybexai/afroicons",
+		license: "MIT",
+		styles: [
+			{ id: "bold", label: "Bold", group: "solid", roots: ["bold"] },
+			{ id: "fill", label: "Fill", group: "solid", roots: ["fill"] },
+			{ id: "solid", label: "Solid", group: "solid", roots: ["solid"] },
+			{ id: "square", label: "Square", group: "line", roots: ["square"] },
+		],
+	},
+	{
+		id: "kdavis13-lannita-icons",
+		label: "kdavis13/lannita-icons",
+		homepage: "https://github.com/kdavis13/lannita-icons",
+		license: "MIT",
+		styles: [
+			{ id: "outline", label: "Outline", group: "line", roots: ["outline"] },
+			{ id: "solid", label: "Solid", group: "solid", roots: ["solid"] },
+		],
+	},
+	{
+		id: "yantkys-okinawa-icons",
+		label: "yantkys/okinawa-icons",
+		homepage: "https://github.com/yantkys/okinawa-icons",
+		license: "CC0",
+		styles: [
+			{ id: "color", label: "Color", group: "solid", roots: ["color"] },
+			{ id: "outline", label: "Outline", group: "line", roots: ["outline"] },
+			{ id: "solid", label: "Solid", group: "solid", roots: ["solid"] },
+		],
+	},
+	{
+		id: "seyon-nexa-labs-ndt-icons",
+		label: "seyon-nexa-labs/ndt-icons",
+		homepage: "https://github.com/seyon-nexa-labs/ndt-icons",
+		license: "MIT",
+		styles: [
+			{ id: "line", label: "All", group: "line", roots: ["line"] },
+		],
+	},
+	{
+		id: "ordo-corona-stellarum-streamdeck-squadrons-icons",
+		label: "ordo-corona-stellarum/streamdeck-squadrons-icons",
+		homepage: "https://github.com/ordo-corona-stellarum/streamdeck-squadrons-icons",
+		license: "GPL",
+		copyleft: true,
+		styles: [
+			{ id: "line", label: "All", group: "line", roots: ["line"] },
+		],
+	},
+	{
+		id: "nahpu-nahpu-icon-generator",
+		label: "nahpu/nahpu-icon-generator",
+		homepage: "https://github.com/nahpu/nahpu-icon-generator",
+		license: "MIT",
+		styles: [
+			{ id: "line", label: "All", group: "line", roots: ["line"] },
+		],
+	},
+	{
+		id: "betaversionio-icons",
+		label: "betaversionio/icons",
+		homepage: "https://github.com/betaversionio/icons",
+		license: "MIT",
+		styles: [
+			{ id: "solid", label: "Icons", group: "solid", roots: ["solid"] },
+		],
+	},
+	{
+		id: "mixmorfeus-riyu-crystal-icons",
+		label: "mixmorfeus/riyu-crystal-icons",
+		homepage: "https://github.com/mixmorfeus/riyu-crystal-icons",
+		license: "MIT",
+		styles: [
+			{ id: "solid", label: "Icons", group: "solid", roots: ["solid"] },
+		],
+	},
+	{
+		id: "drsh4dow-swm-icons-react",
+		label: "drsh4dow/swm-icons-react",
+		homepage: "https://github.com/drsh4dow/swm-icons-react",
+		license: "MIT",
+		styles: [
+			{ id: "line", label: "All", group: "line", roots: ["line"] },
+		],
+	},
+	{
+		id: "bonello78-b78-icons",
+		label: "bonello78/b78-icons",
+		homepage: "https://github.com/bonello78/b78-icons",
+		license: "MIT",
+		styles: [
+			{ id: "line", label: "All", group: "line", roots: ["line"] },
+		],
+	},
+	{
+		id: "ali-amaan-northstar-design-system",
+		label: "ali-amaan/northstar-design-system",
+		homepage: "https://github.com/ali-amaan/northstar-design-system",
+		license: "MIT",
+		styles: [
+			{ id: "line", label: "All", group: "line", roots: ["line"] },
+		],
+	},
+	{
+		id: "nivekcode-icons-monorepo",
+		label: "nivekcode/icons-monorepo",
+		homepage: "https://github.com/nivekcode/icons-monorepo",
+		license: "MIT",
+		styles: [
+			{ id: "solid", label: "Icons", group: "solid", roots: ["solid"] },
+		],
+	},
+	{
+		id: "evicons-svg",
+		label: "@evicons/svg",
+		homepage: "https://www.npmjs.com/package/@evicons/svg",
+		license: "MIT",
+		styles: [
+			{ id: "line", label: "All", group: "line", roots: ["line"] },
+		],
+	},
+	{
+		id: "myenen-icono",
+		label: "myenen/icono",
+		homepage: "https://github.com/myenen/icono",
+		license: "MIT",
+		styles: [
+			{ id: "duotone", label: "Duotone", group: "solid", roots: ["duotone"] },
+			{ id: "outline", label: "Outline", group: "line", roots: ["outline"] },
+		],
+	},
+	{
+		id: "alostsock-ffxiv-icons",
+		label: "alostsock/ffxiv-icons",
+		homepage: "https://github.com/alostsock/ffxiv-icons",
+		license: "MIT",
+		styles: [
+			{ id: "line", label: "All", group: "line", roots: ["line"] },
+		],
+	},
+	{
+		id: "sirlich-bedrock-addon-icons",
+		label: "sirlich/bedrock-addon-icons",
+		homepage: "https://github.com/sirlich/bedrock-addon-icons",
+		license: "MIT",
+		styles: [
+			{ id: "solid", label: "Icons", group: "solid", roots: ["solid"] },
+		],
+	},
+	{
+		id: "iribirii-icons-for-chemists",
+		label: "iribirii/icons-for-chemists",
+		homepage: "https://github.com/iribirii/icons-for-chemists",
+		license: "MIT",
+		styles: [
+			{ id: "line", label: "All", group: "line", roots: ["line"] },
+		],
+	},
+	{
+		id: "yue-plus-arknights-icons",
+		label: "yue-plus/arknights_icons",
+		homepage: "https://github.com/yue-plus/arknights_icons",
+		license: "MIT",
+		styles: [
+			{ id: "solid", label: "Icons", group: "solid", roots: ["solid"] },
+		],
+	},
+	{
+		id: "cjhsyc-c-icons",
+		label: "cjhsyc/c-icons",
+		homepage: "https://github.com/cjhsyc/c-icons",
+		license: "MIT",
+		styles: [
+			{ id: "solid", label: "Icons", group: "solid", roots: ["solid"] },
+		],
+	},
+	{
+		id: "divelux-cold-plunge-icons",
+		label: "divelux/cold-plunge-icons",
+		homepage: "https://github.com/divelux/cold-plunge-icons",
+		license: "CC-BY",
+		attribution: "https://github.com/divelux/cold-plunge-icons",
+		styles: [
+			{ id: "line", label: "All", group: "line", roots: ["line"] },
+		],
+	},
+	{
+		id: "shade-solutions-obscura",
+		label: "shade-solutions/obscura",
+		homepage: "https://github.com/shade-solutions/obscura",
+		license: "MIT",
+		styles: [
+			{ id: "line", label: "All", group: "line", roots: ["line"] },
+		],
+	},
+	{
+		id: "jaczad-piktogramy-dostepnosci",
+		label: "jaczad/piktogramy-dostepnosci",
+		homepage: "https://github.com/jaczad/piktogramy-dostepnosci",
+		license: "CC-BY-SA",
+		copyleft: true,
+		styles: [
+			{ id: "line", label: "All", group: "line", roots: ["line"] },
+		],
+	},
+	{
+		id: "getindiekit-indieweb-icons",
+		label: "getindiekit/indieweb-icons",
+		homepage: "https://github.com/getindiekit/indieweb-icons",
+		license: "CC0",
+		styles: [
+			{ id: "solid", label: "Icons", group: "solid", roots: ["solid"] },
+		],
+	},
+	{
+		id: "toolpathguy-shop-icons",
+		label: "toolpathguy/shop-icons",
+		homepage: "https://github.com/toolpathguy/shop-icons",
+		license: "MIT",
+		styles: [
+			{ id: "line", label: "All", group: "line", roots: ["line"] },
+		],
+	},
+	// GAP_R3B_END
 	// Material Symbols weights Iconify doesn't carry (it has 200 and 400): bun run fetch:material-symbols
 	{
 		id: "material-symbols-100",

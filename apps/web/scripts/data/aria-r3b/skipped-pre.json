@@ -1,0 +1,1206 @@
+[
+  {
+    "id": "npm:@houstonicons/react",
+    "vu": 23791,
+    "reason": "proprietary/commercial LICENSE (prior PR skip)",
+    "category": "force"
+  },
+  {
+    "id": "wikimedia2-permissive",
+    "vu": 49133,
+    "reason": "icons-aggregator excluded by import policy (same as PR #16)",
+    "license": "PD/CC0/CC-BY (per file)",
+    "category": "aggregator"
+  },
+  {
+    "id": "svgrepo-CC_Attribution",
+    "vu": 37037,
+    "reason": "icons-aggregator excluded by import policy (same as PR #16)",
+    "license": "CC-BY",
+    "category": "aggregator"
+  },
+  {
+    "id": "svgrepo-PD",
+    "vu": 25886,
+    "reason": "icons-aggregator excluded by import policy (same as PR #16)",
+    "license": "Public Domain",
+    "category": "aggregator"
+  },
+  {
+    "id": "svgrepo-MIT",
+    "vu": 20539,
+    "reason": "icons-aggregator excluded by import policy (same as PR #16)",
+    "license": "MIT",
+    "category": "aggregator"
+  },
+  {
+    "id": "wikimedia-permissive",
+    "vu": 12777,
+    "reason": "icons-aggregator excluded by import policy (same as PR #16)",
+    "license": "PD/CC0/CC-BY (per file)",
+    "category": "aggregator"
+  },
+  {
+    "id": "wikimedia-copyleft",
+    "vu": 10175,
+    "reason": "icons-aggregator excluded by import policy (same as PR #16)",
+    "license": "CC-BY-SA/GPL (per file)",
+    "category": "aggregator"
+  },
+  {
+    "id": "svgfind-pd",
+    "vu": 8920,
+    "reason": "icons-aggregator excluded by import policy (same as PR #16)",
+    "license": "Public Domain",
+    "category": "aggregator"
+  },
+  {
+    "id": "svgrepo-CC0",
+    "vu": 8885,
+    "reason": "icons-aggregator excluded by import policy (same as PR #16)",
+    "license": "CC0",
+    "category": "aggregator"
+  },
+  {
+    "id": "svgrepo-Apache",
+    "vu": 2148,
+    "reason": "icons-aggregator excluded by import policy (same as PR #16)",
+    "license": "Apache",
+    "category": "aggregator"
+  },
+  {
+    "id": "svgrepo-GPL",
+    "vu": 2003,
+    "reason": "icons-aggregator excluded by import policy (same as PR #16)",
+    "license": "GPL",
+    "category": "aggregator"
+  },
+  {
+    "id": "wikimedia2-copyleft",
+    "vu": 1365,
+    "reason": "icons-aggregator excluded by import policy (same as PR #16)",
+    "license": "CC-BY-SA/GPL (per file)",
+    "category": "aggregator"
+  },
+  {
+    "id": "svgrepo-MLP",
+    "vu": 457,
+    "reason": "icons-aggregator excluded by import policy (same as PR #16)",
+    "license": "MLP",
+    "category": "aggregator"
+  },
+  {
+    "id": "svgrepo-OFL",
+    "vu": 405,
+    "reason": "icons-aggregator excluded by import policy (same as PR #16)",
+    "license": "OFL",
+    "category": "aggregator"
+  },
+  {
+    "id": "svgrepo-BSD",
+    "vu": 211,
+    "reason": "icons-aggregator excluded by import policy (same as PR #16)",
+    "license": "BSD",
+    "category": "aggregator"
+  },
+  {
+    "id": "clker",
+    "vu": 76291,
+    "reason": "clipart excluded by import policy",
+    "license": "CC0",
+    "category": "clipart"
+  },
+  {
+    "id": "openclipart",
+    "vu": 52355,
+    "reason": "clipart excluded by import policy",
+    "license": "CC0",
+    "category": "clipart"
+  },
+  {
+    "id": "npm:krz-icons",
+    "vu": 16866,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:krz-icons,url,set:krz-icons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:stria-icons",
+    "vu": 9734,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:stria-icons,url,set:stria-icons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "appica-dev/appica-icons",
+    "vu": 4300,
+    "reason": "already shipped: research_id_exact,key:appica-dev/appica-icons,url,repo,set:appica-dev-appica-icons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:@ferran_suils/iconkit",
+    "vu": 4261,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:@ferran_suils/iconkit,url,set:ferran-suils-iconkit",
+    "category": "already_shipped"
+  },
+  {
+    "id": "lyderhansen/splunk-icon-library",
+    "vu": 3183,
+    "reason": "already shipped: research_id_exact,key:lyderhansen/splunk-icon-library,url,repo,set:lyderhansen-splunk-icon-library",
+    "category": "already_shipped"
+  },
+  {
+    "id": "onuro/ubericons",
+    "vu": 2025,
+    "reason": "already shipped: research_id_exact,key:onuro/ubericons,url,repo,set:onuro-ubericons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:@visa/nova-icons-svg",
+    "vu": 1641,
+    "reason": "already shipped: key:npm__visa__nova-icons-svg,url,set:visa-nova-icons-svg",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:@next-core/brick-icons",
+    "vu": 1612,
+    "reason": "already shipped: key:npm__next-core__brick-icons,url,set:next-core-brick-icons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "gitlab:nesstero/DarK-icons",
+    "vu": 1532,
+    "reason": "already shipped: research_id_exact,key:gitlab:nesstero/DarK-icons,url",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:archie123-kerke-icons",
+    "vu": 1506,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:archie123-kerke-icons,url,set:archie123-kerke-icons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:@ui5/webcomponents-icons",
+    "vu": 1190,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:@ui5/webcomponents-icons,url,set:ui5-webcomponents-icons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:gnomicon",
+    "vu": 1157,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:gnomicon,url,set:gnomicon",
+    "category": "already_shipped"
+  },
+  {
+    "id": "bchoubert/bc-font",
+    "vu": 1142,
+    "reason": "already shipped: research_id_exact,key:bchoubert/bc-font,url,repo,set:bchoubert-bc-font",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:@winplaybox/icons",
+    "vu": 1109,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:@winplaybox/icons,url,set:winplaybox-icons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:@rhds/icons",
+    "vu": 1021,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:@rhds/icons,url,set:rhds-icons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "opengemeenten/iconenset",
+    "vu": 947,
+    "reason": "already shipped: research_id_exact,key:opengemeenten/iconenset,url,repo,set:opengemeenten-iconenset",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:@salesforce-ux/design-system",
+    "vu": 906,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:@salesforce-ux/design-system,url,set:salesforce-ux-design-system",
+    "category": "already_shipped"
+  },
+  {
+    "id": "microfocus/ias-icons",
+    "vu": 837,
+    "reason": "already shipped: research_id_exact,key:microfocus/ias-icons,url,repo,set:microfocus-ias-icons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:@udir-design/icons",
+    "vu": 815,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:@udir-design/icons,url,set:udir-design-icons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "uxthings/popicons",
+    "vu": 793,
+    "reason": "already shipped: research_id_exact,key:uxthings/popicons,url,repo,set:uxthings-popicons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:@derroce/icons",
+    "vu": 758,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:@derroce/icons,url,set:derroce-icons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "michaelbollin/food-icons",
+    "vu": 743,
+    "reason": "already shipped: research_id_exact,key:michaelbollin/food-icons,url,repo,set:michaelbollin-food-icons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:iobroker.icons-mfd-svg",
+    "vu": 704,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:iobroker.icons-mfd-svg,url,set:iobroker-icons-mfd-svg",
+    "category": "already_shipped"
+  },
+  {
+    "id": "vytautas9/fabric-icons",
+    "vu": 650,
+    "reason": "already shipped: research_id_exact,key:vytautas9/fabric-icons,url,repo,set:vytautas9-fabric-icons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "dot-alter/altered-icons",
+    "vu": 644,
+    "reason": "already shipped: research_id_exact,key:dot-alter/altered-icons,url,repo,set:dot-alter-altered-icons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "presslabs/react-particles-icons",
+    "vu": 636,
+    "reason": "already shipped: research_id_exact,key:presslabs/react-particles-icons,url,repo,set:presslabs-react-particles-icons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:@sit-onyx/icons",
+    "vu": 620,
+    "reason": "already shipped: key:npm__sit-onyx__icons,url,set:sit-onyx-icons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:@devui-design/icons",
+    "vu": 614,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:@devui-design/icons,url,set:devui-design-icons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "glombek/umbicosaurus",
+    "vu": 614,
+    "reason": "already shipped: research_id_exact,key:glombek/umbicosaurus,url,repo,set:glombek-umbicosaurus",
+    "category": "already_shipped"
+  },
+  {
+    "id": "teddy95/pokemon-font",
+    "vu": 602,
+    "reason": "already shipped: research_id_exact,key:teddy95/pokemon-font,url,repo,set:teddy95-pokemon-font",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:@coveo/atomic-react",
+    "vu": 599,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:@coveo/atomic-react,url,set:coveo-atomic-react",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:@agentscope-ai/icons",
+    "vu": 579,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:@agentscope-ai/icons,url,set:agentscope-ai-icons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "shrinks99/blender-icons",
+    "vu": 557,
+    "reason": "already shipped: research_id_exact,key:shrinks99/blender-icons,url,repo,set:shrinks99-blender-icons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:@toroll/tagin-icons",
+    "vu": 546,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:@toroll/tagin-icons,url,set:toroll-tagin-icons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:@adersolutions/icons",
+    "vu": 494,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:@adersolutions/icons,url,set:adersolutions-icons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:@persianlabs/icons",
+    "vu": 492,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:@persianlabs/icons,url,set:persianlabs-icons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "myuitsu/openmatrix9",
+    "vu": 483,
+    "reason": "already shipped: research_id_exact,key:myuitsu/openmatrix9,url,repo,set:myuitsu-openmatrix9",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:iobroker.icons-freepic",
+    "vu": 481,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:iobroker.icons-freepic,url,set:iobroker-icons-freepic",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:@qlik/sprout-icons",
+    "vu": 456,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:@qlik/sprout-icons,url,set:qlik-sprout-icons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:@brightspace-ui/core",
+    "vu": 451,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:@brightspace-ui/core,url,set:brightspace-ui-core",
+    "category": "already_shipped"
+  },
+  {
+    "id": "alaa-sufi/shihab-icons",
+    "vu": 424,
+    "reason": "already shipped: research_id_exact,key:alaa-sufi/shihab-icons,url,repo,set:alaa-sufi-shihab-icons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "coingaming/moon-icons-react",
+    "vu": 416,
+    "reason": "already shipped: research_id_exact,key:coingaming/moon-icons-react,url,repo,set:coingaming-moon-icons-react",
+    "category": "already_shipped"
+  },
+  {
+    "id": "mic-360/zenicons",
+    "vu": 413,
+    "reason": "already shipped: research_id_exact,key:mic-360/zenicons,url,repo,set:mic-360-zenicons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:supercons",
+    "vu": 408,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:supercons,url,set:supercons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:detechies-icons",
+    "vu": 389,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:detechies-icons,url,set:detechies-icons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:iconmuse",
+    "vu": 338,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:iconmuse,url,set:iconmuse",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:@ui5/webcomponents-icons-tnt",
+    "vu": 319,
+    "reason": "already shipped: key:npm__ui5__webcomponents-icons-tnt,url,set:ui5-webcomponents-icons-tnt",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:@cfpb/cfpb-design-system",
+    "vu": 307,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:@cfpb/cfpb-design-system,url,set:cfpb-cfpb-design-system",
+    "category": "already_shipped"
+  },
+  {
+    "id": "oxoyo/crazy-loading",
+    "vu": 302,
+    "reason": "already shipped: research_id_exact,key:oxoyo/crazy-loading,url,repo,set:oxoyo-crazy-loading",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:@finery/ccy-icons",
+    "vu": 294,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:@finery/ccy-icons,url,set:finery-ccy-icons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "mteheran/colombia-icons",
+    "vu": 293,
+    "reason": "already shipped: research_id_exact,key:mteheran/colombia-icons,url,repo,set:mteheran-colombia-icons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:@l3-lib/ui-style",
+    "vu": 292,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:@l3-lib/ui-style,url,set:l3-lib-ui-style",
+    "category": "already_shipped"
+  },
+  {
+    "id": "fpgawars/icestudio-block-icons",
+    "vu": 274,
+    "reason": "already shipped: research_id_exact,key:fpgawars/icestudio-block-icons,url,repo,set:fpgawars-icestudio-block-icons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:icon-batch",
+    "vu": 268,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:icon-batch,url,set:icon-batch",
+    "category": "already_shipped"
+  },
+  {
+    "id": "indxsearch/indx-pixl",
+    "vu": 268,
+    "reason": "already shipped: research_id_exact,key:indxsearch/indx-pixl,url,repo,set:indxsearch-indx-pixl",
+    "category": "already_shipped"
+  },
+  {
+    "id": "phillbush/haiku-icons",
+    "vu": 265,
+    "reason": "already shipped: research_id_exact,key:phillbush/haiku-icons,url,repo,set:phillbush-haiku-icons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "atomicsmash/launchpad-icons",
+    "vu": 245,
+    "reason": "already shipped: research_id_exact,key:atomicsmash/launchpad-icons,url,repo,set:atomicsmash-launchpad-icons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "gitlab:radicons/radicons",
+    "vu": 241,
+    "reason": "already shipped: research_id_exact,key:gitlab:radicons/radicons,url",
+    "category": "already_shipped"
+  },
+  {
+    "id": "aquasecurity/cloudsec-icons",
+    "vu": 239,
+    "reason": "already shipped: research_id_exact,key:aquasecurity/cloudsec-icons,url,repo,set:aquasecurity-cloudsec-icons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "gitlab:willmac321/cowboymoji",
+    "vu": 226,
+    "reason": "already shipped: research_id_exact,key:gitlab:willmac321/cowboymoji,url",
+    "category": "already_shipped"
+  },
+  {
+    "id": "danielwerg/r6data",
+    "vu": 217,
+    "reason": "already shipped: research_id_exact,key:danielwerg/r6data,url,repo,set:danielwerg-r6data",
+    "category": "already_shipped"
+  },
+  {
+    "id": "afnan-hossain/atmoscene",
+    "vu": 212,
+    "reason": "already shipped: research_id_exact,key:afnan-hossain/atmoscene,url,repo,set:afnan-hossain-atmoscene",
+    "category": "already_shipped"
+  },
+  {
+    "id": "justrealmilk/destiny-icons",
+    "vu": 212,
+    "reason": "already shipped: research_id_exact,key:justrealmilk/destiny-icons,url,repo,set:justrealmilk-destiny-icons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "jonatansoderberg/maui.spine",
+    "vu": 207,
+    "reason": "already shipped: research_id_exact,key:jonatansoderberg/maui.spine,url,repo,set:jonatansoderberg-maui-spine",
+    "category": "already_shipped"
+  },
+  {
+    "id": "zerox2cool/d365dt",
+    "vu": 204,
+    "reason": "already shipped: research_id_exact,key:zerox2cool/d365dt,url,repo,set:zerox2cool-d365dt",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:bit-icons",
+    "vu": 197,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:bit-icons,url,set:bit-icons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "headpoolnumerique/irad-cryptokit",
+    "vu": 190,
+    "reason": "already shipped: research_id_exact,key:headpoolnumerique/irad-cryptokit,url,repo,set:headpoolnumerique-irad-cryptokit",
+    "category": "already_shipped"
+  },
+  {
+    "id": "dabisaigomez-prog/bitline",
+    "vu": 184,
+    "reason": "already shipped: research_id_exact,key:dabisaigomez-prog/bitline,url,repo,set:dabisaigomez-prog-bitline",
+    "category": "already_shipped"
+  },
+  {
+    "id": "yisibell/nuxt-svg-icons",
+    "vu": 178,
+    "reason": "already shipped: research_id_exact,key:yisibell/nuxt-svg-icons,url,repo,set:yisibell-nuxt-svg-icons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:even-toolkit",
+    "vu": 171,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:even-toolkit,url,set:even-toolkit",
+    "category": "already_shipped"
+  },
+  {
+    "id": "code4history/chokei",
+    "vu": 171,
+    "reason": "already shipped: research_id_exact,key:code4history/chokei,url,repo,set:code4history-chokei",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:@youseedk/dna",
+    "vu": 168,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:@youseedk/dna,url,set:youseedk-dna",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:termina-icons",
+    "vu": 167,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:termina-icons,url,set:termina-icons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "maxsteenbergen/pebble-icons",
+    "vu": 166,
+    "reason": "already shipped: research_id_exact,key:maxsteenbergen/pebble-icons,url,repo,set:maxsteenbergen-pebble-icons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "theartificial/pokemon-icons",
+    "vu": 147,
+    "reason": "already shipped: research_id_exact,key:theartificial/pokemon-icons,url,repo,set:theartificial-pokemon-icons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "codeberg:k1t/WeatherIcons",
+    "vu": 138,
+    "reason": "already shipped: research_id_exact,key:codeberg:k1t/WeatherIcons,url",
+    "category": "already_shipped"
+  },
+  {
+    "id": "gitlab:glab-forks/debian/gnome-team/gnome-icon-theme",
+    "vu": 134,
+    "reason": "already shipped: research_id_exact,key:gitlab:glab-forks/debian/gnome-team/gnome-icon-theme,url",
+    "category": "already_shipped"
+  },
+  {
+    "id": "userfrm/egui-charts",
+    "vu": 131,
+    "reason": "already shipped: research_id_exact,key:userfrm/egui-charts,url,repo,set:userfrm-egui-charts",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:@lightspeed/cirrus-icon",
+    "vu": 129,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:@lightspeed/cirrus-icon,url,set:lightspeed-cirrus-icon",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:ibm-icon-font",
+    "vu": 128,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:ibm-icon-font,url,set:ibm-icon-font",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:hr-icons",
+    "vu": 127,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:hr-icons,url,set:hr-icons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:@icon/linea-basic-elaboration",
+    "vu": 126,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:@icon/linea-basic-elaboration,url,set:icon-linea-basic-elaboration",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:@obosbbl/grunnmuren-icons",
+    "vu": 126,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:@obosbbl/grunnmuren-icons,url,set:obosbbl-grunnmuren-icons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "warhammer40kgroup/wh40k-icon",
+    "vu": 126,
+    "reason": "already shipped: research_id_exact,key:warhammer40kgroup/wh40k-icon,url,repo,set:warhammer40kgroup-wh40k-icon",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:@icon/linea-basic",
+    "vu": 122,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:@icon/linea-basic,url,set:icon-linea-basic",
+    "category": "already_shipped"
+  },
+  {
+    "id": "rafascalet/let-icons",
+    "vu": 122,
+    "reason": "already shipped: research_id_exact,key:rafascalet/let-icons,url,repo,set:rafascalet-let-icons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:seti-ui",
+    "vu": 115,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:seti-ui,url,set:seti-ui",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:gaia-font-icons",
+    "vu": 114,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:gaia-font-icons,url,set:gaia-font-icons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "cncf/svg-autocrop",
+    "vu": 113,
+    "reason": "already shipped: research_id_exact,key:cncf/svg-autocrop,url,repo,set:cncf-svg-autocrop",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:vigil-icons",
+    "vu": 111,
+    "reason": "already shipped: set:vigil-icons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "plotly/plotly-icons",
+    "vu": 108,
+    "reason": "already shipped: research_id_exact,key:plotly/plotly-icons,url,repo,set:plotly-plotly-icons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:@dr2rai/raid-canvas",
+    "vu": 107,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:@dr2rai/raid-canvas,url,set:dr2rai-raid-canvas",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:openwebicons",
+    "vu": 107,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:openwebicons,url,set:openwebicons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "k00ni/semicon",
+    "vu": 106,
+    "reason": "already shipped: research_id_exact,key:k00ni/semicon,url,repo,set:k00ni-semicon",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:font-mfizz",
+    "vu": 102,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:font-mfizz,url,set:font-mfizz",
+    "category": "already_shipped"
+  },
+  {
+    "id": "papillonapp/papicons",
+    "vu": 98,
+    "reason": "already shipped: research_id_exact,key:papillonapp/papicons,url,repo,set:papillonapp-papicons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:@manageiq/font-fabulous",
+    "vu": 95,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:@manageiq/font-fabulous,url,set:manageiq-font-fabulous",
+    "category": "already_shipped"
+  },
+  {
+    "id": "baryodev/kapehan",
+    "vu": 93,
+    "reason": "already shipped: research_id_exact,key:baryodev/kapehan,url,repo,set:baryodev-kapehan",
+    "category": "already_shipped"
+  },
+  {
+    "id": "file-icons/mfixx",
+    "vu": 93,
+    "reason": "already shipped: research_id_exact,key:file-icons/mfixx,url,repo,set:file-icons-mfixx",
+    "category": "already_shipped"
+  },
+  {
+    "id": "mondaycom/vibe",
+    "vu": 93,
+    "reason": "already shipped: research_id_exact,key:mondaycom/vibe,url,repo,set:mondaycom-vibe",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:@icon/gonzocons",
+    "vu": 89,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:@icon/gonzocons,url,set:icon-gonzocons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "rylydou/sharp-icons",
+    "vu": 89,
+    "reason": "already shipped: research_id_exact,key:rylydou/sharp-icons,url,repo,set:rylydou-sharp-icons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:@eotl/icons",
+    "vu": 87,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:@eotl/icons,url,set:eotl-icons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:@posten/hedwig",
+    "vu": 87,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:@posten/hedwig,url,set:posten-hedwig",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:waste-categories",
+    "vu": 83,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:waste-categories,url,set:waste-categories",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:@bs-solutions/bastion-icons",
+    "vu": 80,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:@bs-solutions/bastion-icons,url,set:bs-solutions-bastion-icons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:@icon/linea-ecommerce",
+    "vu": 79,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:@icon/linea-ecommerce,url,set:icon-linea-ecommerce",
+    "category": "already_shipped"
+  },
+  {
+    "id": "gip-recia/icons-pack",
+    "vu": 79,
+    "reason": "already shipped: research_id_exact,key:gip-recia/icons-pack,url,repo,set:gip-recia-icons-pack",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:@cruglobal/cornerstone-design-system",
+    "vu": 78,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:@cruglobal/cornerstone-design-system,url,set:cruglobal-cornerstone-design-system",
+    "category": "already_shipped"
+  },
+  {
+    "id": "johan-boshoff/blade-car-makes-icons",
+    "vu": 78,
+    "reason": "already shipped: research_id_exact,key:johan-boshoff/blade-car-makes-icons,url,repo,set:johan-boshoff-blade-car-makes-icons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "codeat3/blade-inau-icons",
+    "vu": 77,
+    "reason": "already shipped: research_id_exact,key:codeat3/blade-inau-icons,url,repo,set:codeat3-blade-inau-icons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:@gooddata/sdk-ui-kit",
+    "vu": 75,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:@gooddata/sdk-ui-kit,url,set:gooddata-sdk-ui-kit",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:@musora/icons",
+    "vu": 74,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:@musora/icons,url,set:musora-icons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:iobroker.yr",
+    "vu": 74,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:iobroker.yr,url,set:iobroker-yr",
+    "category": "already_shipped"
+  },
+  {
+    "id": "cubing/icons",
+    "vu": 72,
+    "reason": "already shipped: research_id_exact,key:cubing/icons,url,repo,set:cubing-icons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:light-boilerplate",
+    "vu": 71,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:light-boilerplate,url,set:light-boilerplate",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:@adso-sass/flags",
+    "vu": 70,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:@adso-sass/flags,url,set:adso-sass-flags",
+    "category": "already_shipped"
+  },
+  {
+    "id": "lexrus/fontdiao",
+    "vu": 70,
+    "reason": "already shipped: research_id_exact,key:lexrus/fontdiao,url,repo,set:lexrus-fontdiao",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:facilio-icons-svg",
+    "vu": 69,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:facilio-icons-svg,url,set:facilio-icons-svg",
+    "category": "already_shipped"
+  },
+  {
+    "id": "inausoft/icons",
+    "vu": 69,
+    "reason": "already shipped: research_id_exact,key:inausoft/icons,url,repo,set:inausoft-icons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "yuta-nihei/mue-icon",
+    "vu": 69,
+    "reason": "already shipped: research_id_exact,key:yuta-nihei/mue-icon,url,repo,set:yuta-nihei-mue-icon",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:mp-design-system",
+    "vu": 68,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:mp-design-system,url,set:mp-design-system",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:pokeapi-sprites",
+    "vu": 67,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:pokeapi-sprites,url,set:pokeapi-sprites",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:@frosted-ui/icons",
+    "vu": 64,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:@frosted-ui/icons,url,set:frosted-ui-icons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "acruxray/getmeteome-icon-font",
+    "vu": 64,
+    "reason": "already shipped: research_id_exact,key:acruxray/getmeteome-icon-font,url,repo,set:acruxray-getmeteome-icon-font",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:atsarul-mujahidin",
+    "vu": 63,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:atsarul-mujahidin,url,set:atsarul-mujahidin",
+    "category": "already_shipped"
+  },
+  {
+    "id": "halfmage/raster",
+    "vu": 62,
+    "reason": "already shipped: research_id_exact,key:halfmage/raster,url,repo,set:halfmage-raster",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:@jdcfe/icons-svg",
+    "vu": 60,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:@jdcfe/icons-svg,url,set:jdcfe-icons-svg",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:gadget-icons",
+    "vu": 60,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:gadget-icons,url,set:gadget-icons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "hearthsim/hs-icons",
+    "vu": 60,
+    "reason": "already shipped: research_id_exact,key:hearthsim/hs-icons,url,repo,set:hearthsim-hs-icons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "erudus/erudus-icons",
+    "vu": 59,
+    "reason": "already shipped: research_id_exact,key:erudus/erudus-icons,url,repo,set:erudus-erudus-icons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "aflegel/tabletop.fantasyflighticons",
+    "vu": 57,
+    "reason": "already shipped: research_id_exact,key:aflegel/tabletop.fantasyflighticons,url,repo,set:aflegel-tabletop-fantasyflighticons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "pfefferle/openwebicons",
+    "vu": 57,
+    "reason": "already shipped: research_id_exact,key:pfefferle/openwebicons,url,repo,set:pfefferle-openwebicons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "viglino/font-cassini",
+    "vu": 56,
+    "reason": "already shipped: research_id_exact,key:viglino/font-cassini,url,repo,set:viglino-font-cassini",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:banklogos",
+    "vu": 53,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:banklogos,url,set:banklogos",
+    "category": "already_shipped"
+  },
+  {
+    "id": "sgryphon/osa-icon-library",
+    "vu": 53,
+    "reason": "already shipped: research_id_exact,key:sgryphon/osa-icon-library,url,repo,set:sgryphon-osa-icon-library",
+    "category": "already_shipped"
+  },
+  {
+    "id": "deb:emelfm2-svg-icons",
+    "vu": 52,
+    "reason": "already shipped: research_id_exact,key:deb:emelfm2-svg-icons,url",
+    "category": "already_shipped"
+  },
+  {
+    "id": "ahuseyn/state-icons",
+    "vu": 51,
+    "reason": "already shipped: research_id_exact,key:ahuseyn/state-icons,url,repo,set:ahuseyn-state-icons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "lrenhrda/nav-maneuver-icons",
+    "vu": 51,
+    "reason": "already shipped: research_id_exact,key:lrenhrda/nav-maneuver-icons,url,repo,set:lrenhrda-nav-maneuver-icons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:holiverse-icon-font-plugin",
+    "vu": 50,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:holiverse-icon-font-plugin,url,set:holiverse-icon-font-plugin",
+    "category": "already_shipped"
+  },
+  {
+    "id": "deb:gnome-icon-theme-gartoon",
+    "vu": 48,
+    "reason": "already shipped: research_id_exact,key:deb:gnome-icon-theme-gartoon,url",
+    "category": "already_shipped"
+  },
+  {
+    "id": "consansri/benicons",
+    "vu": 47,
+    "reason": "already shipped: research_id_exact,key:consansri/benicons,url,repo,set:consansri-benicons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "aisamanra/fruit-icons",
+    "vu": 45,
+    "reason": "already shipped: research_id_exact,key:aisamanra/fruit-icons,url,repo,set:aisamanra-fruit-icons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "gitlab:mcloide1977/tomorrowio-icons-reactjs",
+    "vu": 44,
+    "reason": "already shipped: research_id_exact,key:gitlab:mcloide1977/tomorrowio-icons-reactjs,url",
+    "category": "already_shipped"
+  },
+  {
+    "id": "mapbox/directions-icons",
+    "vu": 42,
+    "reason": "already shipped: research_id_exact,key:mapbox/directions-icons,url,repo,set:mapbox-directions-icons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "mybbgroup/myicon",
+    "vu": 42,
+    "reason": "already shipped: research_id_exact,key:mybbgroup/myicon,url,repo,set:mybbgroup-myicon",
+    "category": "already_shipped"
+  },
+  {
+    "id": "marcintreder/icons-test",
+    "vu": 38,
+    "reason": "already shipped: research_id_exact,key:marcintreder/icons-test,url,repo,set:marcintreder-icons-test",
+    "category": "already_shipped"
+  },
+  {
+    "id": "skadja/seemly",
+    "vu": 38,
+    "reason": "already shipped: research_id_exact,key:skadja/seemly,url,repo,set:skadja-seemly",
+    "category": "already_shipped"
+  },
+  {
+    "id": "bignutty/discord-mana-icons",
+    "vu": 37,
+    "reason": "already shipped: research_id_exact,key:bignutty/discord-mana-icons,url,repo,set:bignutty-discord-mana-icons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "damir-sijakovic/boxie_icons",
+    "vu": 36,
+    "reason": "already shipped: research_id_exact,key:damir-sijakovic/boxie_icons,url,repo,set:damir-sijakovic-boxie-icons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:iobroker.icons-smarthome",
+    "vu": 36,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:iobroker.icons-smarthome,url,set:iobroker-icons-smarthome",
+    "category": "already_shipped"
+  },
+  {
+    "id": "ultraschall/ultraschall-font-icons",
+    "vu": 34,
+    "reason": "already shipped: research_id_exact,key:ultraschall/ultraschall-font-icons,url,repo,set:ultraschall-ultraschall-font-icons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "madebyretcy/azul",
+    "vu": 33,
+    "reason": "already shipped: research_id_exact,key:madebyretcy/azul,url,repo,set:madebyretcy-azul",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:@tremorvideo/aikon",
+    "vu": 31,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:@tremorvideo/aikon,url,set:tremorvideo-aikon",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:@holidayextras/brand-globals",
+    "vu": 30,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:@holidayextras/brand-globals,url,set:holidayextras-brand-globals",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:@snappmarket/icons_clothes",
+    "vu": 30,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:@snappmarket/icons_clothes,url,set:snappmarket-icons-clothes",
+    "category": "already_shipped"
+  },
+  {
+    "id": "gitlab:Psypherium2010/alphanumeric_bulb_icons",
+    "vu": 30,
+    "reason": "already shipped: research_id_exact,key:gitlab:Psypherium2010/alphanumeric_bulb_icons,url",
+    "category": "already_shipped"
+  },
+  {
+    "id": "igorhart/front-icons",
+    "vu": 30,
+    "reason": "already shipped: research_id_exact,key:igorhart/front-icons,url,repo,set:igorhart-front-icons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:iobroker.brightsky",
+    "vu": 30,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:iobroker.brightsky,url,set:iobroker-brightsky",
+    "category": "already_shipped"
+  },
+  {
+    "id": "eyes22798/svgicon-viewer",
+    "vu": 29,
+    "reason": "already shipped: research_id_exact,key:eyes22798/svgicon-viewer,url,repo,set:eyes22798-svgicon-viewer",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:@icon/linea-music",
+    "vu": 28,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:@icon/linea-music,url,set:icon-linea-music",
+    "category": "already_shipped"
+  },
+  {
+    "id": "gitlab:VibhasSharma/moka-icon-theme",
+    "vu": 28,
+    "reason": "already shipped: research_id_exact,key:gitlab:VibhasSharma/moka-icon-theme,url",
+    "category": "already_shipped"
+  },
+  {
+    "id": "cyberhuginn/react-iranian-bank-logo",
+    "vu": 27,
+    "reason": "already shipped: research_id_exact,key:cyberhuginn/react-iranian-bank-logo,url,repo,set:cyberhuginn-react-iranian-bank-logo",
+    "category": "already_shipped"
+  },
+  {
+    "id": "go-icons/seti",
+    "vu": 27,
+    "reason": "already shipped: research_id_exact,key:go-icons/seti,url,repo,set:go-icons-seti",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:scienceicons",
+    "vu": 27,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:scienceicons,url,set:scienceicons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "madmanmayson/web-icons",
+    "vu": 25,
+    "reason": "already shipped: research_id_exact,key:madmanmayson/web-icons,url,repo,set:madmanmayson-web-icons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:z-icon",
+    "vu": 24,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:z-icon,url,set:z-icon",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:@hanzo/design",
+    "vu": 23,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:@hanzo/design,url,set:hanzo-design",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:@kontourai/ui",
+    "vu": 23,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:@kontourai/ui,url,set:kontourai-ui",
+    "category": "already_shipped"
+  },
+  {
+    "id": "eepnet/emissary",
+    "vu": 23,
+    "reason": "already shipped: research_id_exact,key:eepnet/emissary,url,repo,set:eepnet-emissary",
+    "category": "already_shipped"
+  },
+  {
+    "id": "julkuh/aviaticons",
+    "vu": 23,
+    "reason": "already shipped: research_id_exact,key:julkuh/aviaticons,url,repo,set:julkuh-aviaticons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "sempijja/navigation-icons",
+    "vu": 23,
+    "reason": "already shipped: research_id_exact,key:sempijja/navigation-icons,url,repo,set:sempijja-navigation-icons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "codeberg:NerdShore/svg-icons-to-woff2",
+    "vu": 22,
+    "reason": "already shipped: research_id_exact,key:codeberg:NerdShore/svg-icons-to-woff2,url",
+    "category": "already_shipped"
+  },
+  {
+    "id": "soikat27/currently",
+    "vu": 22,
+    "reason": "already shipped: research_id_exact,key:soikat27/currently,url,repo,set:soikat27-currently",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:@ilo-org/brand-assets",
+    "vu": 21,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:@ilo-org/brand-assets,url,set:ilo-org-brand-assets",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:mod-arch-shared",
+    "vu": 21,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:mod-arch-shared,url,set:mod-arch-shared",
+    "category": "already_shipped"
+  },
+  {
+    "id": "3sidedcoin/veggies-and-fruits-icons",
+    "vu": 20,
+    "reason": "already shipped: research_id_exact,key:3sidedcoin/veggies-and-fruits-icons,url,repo,set:3sidedcoin-veggies-and-fruits-icons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "npm:@arivedha/astro-icons",
+    "vu": 20,
+    "reason": "already shipped: research_id_exact,npm_pkg,key:npm:@arivedha/astro-icons,url,set:arivedha-astro-icons",
+    "category": "already_shipped"
+  },
+  {
+    "id": "joshuakimsey/amcharts-svg-icons-additions",
+    "vu": 20,
+    "reason": "already shipped: research_id_exact,key:joshuakimsey/amcharts-svg-icons-additions,url,repo,set:joshuakimsey-amcharts-svg-icons-additions",
+    "category": "already_shipped"
+  },
+  {
+    "id": "masihgh/iranian-bank-list",
+    "vu": 20,
+    "reason": "already shipped: research_id_exact,key:masihgh/iranian-bank-list,url,repo,set:masihgh-iranian-bank-list",
+    "category": "already_shipped"
+  },
+  {
+    "id": "adejong5/star-trek-icons",
+    "vu": 20,
+    "reason": "already shipped: research_id_exact,key:adejong5/star-trek-icons,url,repo,set:adejong5-star-trek-icons",
+    "category": "already_shipped"
+  }
+]

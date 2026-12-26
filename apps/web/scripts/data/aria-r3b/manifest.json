@@ -1,0 +1,4287 @@
+{
+  "generated": "2026-12-26",
+  "purpose": "Round 3b \u2014 families in Dec 2026 research manifest (323) not yet shipped on main after PR #16; strict icons only (clipart + aggregators skipped)",
+  "totals": {
+    "families": 125,
+    "new_unique": 313553,
+    "new_unique_copyleft": 1065,
+    "new_unique_permissive": 312488,
+    "skipped_pre": 17
+  },
+  "set_id_overrides": {},
+  "families": [
+    {
+      "round": 3,
+      "key": "mdrakibshekh__uix-icons",
+      "name": "mdrakibshekh/uix-icons",
+      "source_url": "https://github.com/mdrakibshekh/uix-icons",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/mdrakibshekh/uix-icons.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "svg/stroke-regular-rounded",
+        "svg",
+        "icons",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 34573,
+      "notes": "source=nightly-gh-1027; research_id=mdrakibshekh/uix-icons; kind=icons; cls=permissive",
+      "research_id": "mdrakibshekh/uix-icons"
+    },
+    {
+      "round": 3,
+      "key": "npm__@icon-monks_core",
+      "name": "@icon-monks/core",
+      "source_url": "https://www.npmjs.com/package/@icon-monks/core",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "npm",
+        "package": "@icon-monks/core",
+        "archive_url": null,
+        "instructions": "npm pack @icon-monks/core; SVGs under assets/light"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "assets/light",
+        "assets",
+        "svg",
+        "icons",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 27840,
+      "notes": "source=nightly-npm-1027; research_id=npm:@icon-monks/core; kind=icons; cls=permissive",
+      "research_id": "npm:@icon-monks/core"
+    },
+    {
+      "round": 3,
+      "key": "npm__@oddy-ink_static",
+      "name": "@oddy-ink/static",
+      "source_url": "https://www.npmjs.com/package/@oddy-ink/static",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "npm",
+        "package": "@oddy-ink/static",
+        "archive_url": null,
+        "instructions": "npm pack @oddy-ink/static; SVGs under dist/svg/duotone"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "dist/svg/duotone",
+        "dist/svg",
+        "dist",
+        "svg",
+        "icons",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 26925,
+      "notes": "source=nightly-1226-extra; research_id=npm:@oddy-ink/static; kind=icons; cls=permissive",
+      "research_id": "npm:@oddy-ink/static"
+    },
+    {
+      "round": 3,
+      "key": "hsl-mateusbolsoni__sharp-ui-icons",
+      "name": "hsl-mateusbolsoni/sharp-ui-icons",
+      "source_url": "https://github.com/hsl-mateusbolsoni/sharp-ui-icons",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/hsl-mateusbolsoni/sharp-ui-icons.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "icons/round/core/duotone",
+        "icons/round/core",
+        "icons/round",
+        "icons",
+        "svg",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 15042,
+      "notes": "source=nightly-gh-1221-backlog; research_id=hsl-mateusbolsoni/sharp-ui-icons; kind=icons; cls=permissive",
+      "research_id": "hsl-mateusbolsoni/sharp-ui-icons"
+    },
+    {
+      "round": 3,
+      "key": "npm__youricons-svg",
+      "name": "youricons-svg",
+      "source_url": "https://www.npmjs.com/package/youricons-svg",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "npm",
+        "package": "youricons-svg",
+        "archive_url": null,
+        "instructions": "npm pack youricons-svg; SVGs under dist/shadow"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "dist/shadow",
+        "dist",
+        "svg",
+        "icons",
+        "dist/svg",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 14356,
+      "notes": "source=nightly-npm-1221; research_id=npm:youricons-svg; kind=icons; cls=permissive",
+      "research_id": "npm:youricons-svg"
+    },
+    {
+      "round": 3,
+      "key": "npm__@xerobi_icons-core",
+      "name": "@xerobi/icons-core",
+      "source_url": "https://www.npmjs.com/package/@xerobi/icons-core",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "npm",
+        "package": "@xerobi/icons-core",
+        "archive_url": null,
+        "instructions": "npm pack @xerobi/icons-core; SVGs under assets/bold"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "assets/bold",
+        "assets",
+        "svg",
+        "icons",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 13892,
+      "notes": "source=nightly-npm-1221; research_id=npm:@xerobi/icons-core; kind=icons; cls=permissive",
+      "research_id": "npm:@xerobi/icons-core"
+    },
+    {
+      "round": 3,
+      "key": "du82__icons",
+      "name": "du82/icons",
+      "source_url": "https://github.com/du82/icons",
+      "licence": "CC0",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/du82/icons.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "Interface Essential",
+        "svg",
+        "icons",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 13425,
+      "notes": "source=github-monthly-owners; research_id=du82/icons; kind=icons; cls=permissive",
+      "research_id": "du82/icons"
+    },
+    {
+      "round": 3,
+      "key": "npm__healing-icons",
+      "name": "healing-icons",
+      "source_url": "https://www.npmjs.com/package/healing-icons",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "npm",
+        "package": "healing-icons",
+        "archive_url": null,
+        "instructions": "npm pack healing-icons; SVGs under svg/glyph-duo"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "svg/glyph-duo",
+        "svg",
+        "icons",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 10973,
+      "notes": "source=nightly-npm-2026-10-15; research_id=npm:healing-icons; kind=icons; cls=permissive",
+      "research_id": "npm:healing-icons"
+    },
+    {
+      "round": 3,
+      "key": "npm__@aranghat_icons",
+      "name": "@aranghat/icons",
+      "source_url": "https://www.npmjs.com/package/@aranghat/icons",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "npm",
+        "package": "@aranghat/icons",
+        "archive_url": null,
+        "instructions": "npm pack @aranghat/icons; SVGs under dist/svg"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "dist/svg",
+        "dist",
+        "svg",
+        "icons",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 9886,
+      "notes": "source=nightly-npm-1221; research_id=npm:@aranghat/icons; kind=icons; cls=permissive",
+      "research_id": "npm:@aranghat/icons"
+    },
+    {
+      "round": 3,
+      "key": "npm__@puertochenta_icons",
+      "name": "@puertochenta/icons",
+      "source_url": "https://www.npmjs.com/package/@puertochenta/icons",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "npm",
+        "package": "@puertochenta/icons",
+        "archive_url": null,
+        "instructions": "npm pack @puertochenta/icons; SVGs under dist/svg"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "dist/svg",
+        "dist",
+        "svg",
+        "icons",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 8751,
+      "notes": "source=nightly-npm-1108; research_id=npm:@puertochenta/icons; kind=icons; cls=permissive",
+      "research_id": "npm:@puertochenta/icons"
+    },
+    {
+      "round": 3,
+      "key": "rizonesoft__iodine",
+      "name": "rizonesoft/iodine",
+      "source_url": "https://github.com/rizonesoft/iodine",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/rizonesoft/iodine.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "symbols/regular",
+        "symbols",
+        "svg",
+        "icons",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 6461,
+      "notes": "source=nightly-gh-1223; research_id=rizonesoft/iodine; kind=icons; cls=permissive",
+      "research_id": "rizonesoft/iodine"
+    },
+    {
+      "round": 3,
+      "key": "npm__glyphora-icon",
+      "name": "glyphora-icon",
+      "source_url": "https://www.npmjs.com/package/glyphora-icon",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "npm",
+        "package": "glyphora-icon",
+        "archive_url": null,
+        "instructions": "npm pack glyphora-icon; SVGs under icons.json paths"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "icons.json paths",
+        "svg",
+        "icons",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 6190,
+      "notes": "source=nightly-1208-embedded; research_id=npm:glyphora-icon; kind=icons; cls=permissive",
+      "research_id": "npm:glyphora-icon"
+    },
+    {
+      "round": 3,
+      "key": "npm__@pixikit_icons",
+      "name": "@pixikit/icons",
+      "source_url": "https://www.npmjs.com/package/@pixikit/icons",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "npm",
+        "package": "@pixikit/icons",
+        "archive_url": null,
+        "instructions": "npm pack @pixikit/icons; SVGs under svg/stroke-round"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "svg/stroke-round",
+        "svg",
+        "icons",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 6133,
+      "notes": "source=nightly-1226; research_id=npm:@pixikit/icons; kind=icons; cls=permissive",
+      "research_id": "npm:@pixikit/icons"
+    },
+    {
+      "round": 3,
+      "key": "npm__@jannchie_icons-svg",
+      "name": "@jannchie/icons-svg",
+      "source_url": "https://www.npmjs.com/package/@jannchie/icons-svg",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "npm",
+        "package": "@jannchie/icons-svg",
+        "archive_url": null,
+        "instructions": "npm pack @jannchie/icons-svg; SVGs under svg"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "svg",
+        "icons",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 5977,
+      "notes": "source=nightly-npm-1027; research_id=npm:@jannchie/icons-svg; kind=icons; cls=permissive",
+      "research_id": "npm:@jannchie/icons-svg"
+    },
+    {
+      "round": 3,
+      "key": "wunder-ui__wundericons",
+      "name": "wunder-ui/wundericons",
+      "source_url": "https://github.com/wunder-ui/wundericons",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/wunder-ui/wundericons.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "svg/devices",
+        "svg",
+        "icons",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 5817,
+      "notes": "source=nightly-gh-1221; research_id=wunder-ui/wundericons; kind=icons; cls=permissive",
+      "research_id": "wunder-ui/wundericons"
+    },
+    {
+      "round": 3,
+      "key": "h-ibaldo__ibaldo-icons",
+      "name": "h-ibaldo/ibaldo-icons",
+      "source_url": "https://github.com/h-ibaldo/ibaldo-icons",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/h-ibaldo/ibaldo-icons.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "static/icons/optimized",
+        "static/icons",
+        "static",
+        "svg",
+        "icons",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 5629,
+      "notes": "source=nightly-gh-1209-canonical; research_id=h-ibaldo/ibaldo-icons; kind=icons; cls=permissive",
+      "research_id": "h-ibaldo/ibaldo-icons"
+    },
+    {
+      "round": 3,
+      "key": "npm__@notseeyou_icons-svg",
+      "name": "@notseeyou/icons-svg",
+      "source_url": "https://www.npmjs.com/package/@notseeyou/icons-svg",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "npm",
+        "package": "@notseeyou/icons-svg",
+        "archive_url": null,
+        "instructions": "npm pack @notseeyou/icons-svg; SVGs under duotone"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "duotone",
+        "svg",
+        "icons",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 5611,
+      "notes": "source=nightly-1208; research_id=npm:@notseeyou/icons-svg; kind=icons; cls=permissive",
+      "research_id": "npm:@notseeyou/icons-svg"
+    },
+    {
+      "round": 3,
+      "key": "taddicons__icons",
+      "name": "taddicons/icons",
+      "source_url": "https://github.com/taddicons/icons",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/taddicons/icons.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "svg/outline",
+        "svg",
+        "icons",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 5377,
+      "notes": "source=nightly-gh-1108; research_id=taddicons/icons; kind=icons; cls=permissive",
+      "research_id": "taddicons/icons"
+    },
+    {
+      "round": 3,
+      "key": "npm__@dntpncjnsn_rays-icons-svg",
+      "name": "@dntpncjnsn/rays-icons-svg",
+      "source_url": "https://www.npmjs.com/package/@dntpncjnsn/rays-icons-svg",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "npm",
+        "package": "@dntpncjnsn/rays-icons-svg",
+        "archive_url": null,
+        "instructions": "npm pack @dntpncjnsn/rays-icons-svg; SVGs under svg/bold"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "svg/bold",
+        "svg",
+        "icons",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 4889,
+      "notes": "source=nightly-npm-2026-10-24; research_id=npm:@dntpncjnsn/rays-icons-svg; kind=icons; cls=permissive",
+      "research_id": "npm:@dntpncjnsn/rays-icons-svg"
+    },
+    {
+      "round": 3,
+      "key": "npm__@nodo-icons_static",
+      "name": "@nodo-icons/static",
+      "source_url": "https://www.npmjs.com/package/@nodo-icons/static",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "npm",
+        "package": "@nodo-icons/static",
+        "archive_url": null,
+        "instructions": "npm pack @nodo-icons/static; SVGs under svg/linear"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "svg/linear",
+        "svg",
+        "icons",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 4718,
+      "notes": "source=nightly-npm-1101; research_id=npm:@nodo-icons/static; kind=icons; cls=permissive",
+      "research_id": "npm:@nodo-icons/static"
+    },
+    {
+      "round": 3,
+      "key": "npm__@kashi-ui_icons",
+      "name": "@kashi-ui/icons",
+      "source_url": "https://www.npmjs.com/package/@kashi-ui/icons",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "npm",
+        "package": "@kashi-ui/icons",
+        "archive_url": null,
+        "instructions": "npm pack @kashi-ui/icons; SVGs under dist/svg/bulk"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "dist/svg/bulk",
+        "dist/svg",
+        "dist",
+        "svg",
+        "icons",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 4208,
+      "notes": "source=nightly-npm-1104; research_id=npm:@kashi-ui/icons; kind=icons; cls=permissive",
+      "research_id": "npm:@kashi-ui/icons"
+    },
+    {
+      "round": 3,
+      "key": "designreset__seadragon-icons",
+      "name": "designreset/seadragon-icons",
+      "source_url": "https://github.com/designreset/seadragon-icons",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/designreset/seadragon-icons.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "icons/bold-duotone",
+        "icons",
+        "svg",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 4128,
+      "notes": "source=nightly-gh-1221; research_id=designreset/seadragon-icons; kind=icons; cls=permissive",
+      "research_id": "designreset/seadragon-icons"
+    },
+    {
+      "round": 3,
+      "key": "cultconsult__oco-icons",
+      "name": "cultconsult/oco-icons",
+      "source_url": "https://github.com/cultconsult/oco-icons",
+      "licence": "CC-BY",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/cultconsult/oco-icons.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "icons/line/alchemy",
+        "icons/line",
+        "icons",
+        "svg",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 3981,
+      "notes": "source=nightly-gh-1223; research_id=cultconsult/oco-icons; kind=icons; cls=permissive",
+      "research_id": "cultconsult/oco-icons"
+    },
+    {
+      "round": 3,
+      "key": "andaja__gentleface-icons",
+      "name": "andaja/gentleface-icons",
+      "source_url": "https://github.com/andaja/gentleface-icons",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/andaja/gentleface-icons.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "svg/24/line-round",
+        "svg/24",
+        "svg",
+        "icons",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 3818,
+      "notes": "source=nightly-1208-canonical; research_id=andaja/gentleface-icons; kind=icons; cls=permissive",
+      "research_id": "andaja/gentleface-icons"
+    },
+    {
+      "round": 3,
+      "key": "hairline-ui__hairline-icons",
+      "name": "hairline-ui/hairline-icons",
+      "source_url": "https://github.com/hairline-ui/hairline-icons",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/hairline-ui/hairline-icons.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "svg/16",
+        "svg",
+        "icons",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 3716,
+      "notes": "source=nightly-1208b; research_id=hairline-ui/hairline-icons; kind=icons; cls=permissive",
+      "research_id": "hairline-ui/hairline-icons"
+    },
+    {
+      "round": 3,
+      "key": "npm__kubai-icons-static",
+      "name": "kubai-icons-static",
+      "source_url": "https://www.npmjs.com/package/kubai-icons-static",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "npm",
+        "package": "kubai-icons-static",
+        "archive_url": null,
+        "instructions": "npm pack kubai-icons-static; SVGs under svg + svg-line + svg-duotone + svg-duotone-mono"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "svg + svg-line + svg-duotone + svg-duotone-mono",
+        "svg",
+        "icons",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 3490,
+      "notes": "source=nightly-1209-canonical; research_id=npm:kubai-icons-static; kind=icons; cls=permissive",
+      "research_id": "npm:kubai-icons-static"
+    },
+    {
+      "round": 3,
+      "key": "lezneve__entiny-icons",
+      "name": "lezneve/entiny-icons",
+      "source_url": "https://github.com/lezneve/entiny-icons",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/lezneve/entiny-icons.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "icons/outline",
+        "icons",
+        "svg",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 3255,
+      "notes": "source=nightly-1226; research_id=lezneve/entiny-icons; kind=icons; cls=permissive",
+      "research_id": "lezneve/entiny-icons"
+    },
+    {
+      "round": 3,
+      "key": "oyasimuiux__glibiq-community",
+      "name": "oyasimuiux/glibiq-community",
+      "source_url": "https://github.com/oyasimuiux/glibiq-community",
+      "licence": "CC-BY-4.0",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/oyasimuiux/glibiq-community.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "icons/devices-technology",
+        "icons",
+        "svg",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 3150,
+      "notes": "source=nightly-gh-1221; research_id=oyasimuiux/glibiq-community; kind=icons; cls=permissive",
+      "research_id": "oyasimuiux/glibiq-community"
+    },
+    {
+      "round": 3,
+      "key": "fos-icons__fos-icons",
+      "name": "fos-icons/fos-icons",
+      "source_url": "https://github.com/fos-icons/fos-icons",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/fos-icons/fos-icons.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "icons/regular + icons/filled",
+        "icons/regular + icons",
+        "icons",
+        "svg",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 3017,
+      "notes": "source=nightly-gh-1209-canonical; research_id=fos-icons/fos-icons; kind=icons; cls=permissive",
+      "research_id": "fos-icons/fos-icons"
+    },
+    {
+      "round": 3,
+      "key": "lumioui__lumioui",
+      "name": "lumioui/lumioui",
+      "source_url": "https://github.com/lumioui/lumioui",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/lumioui/lumioui.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "packages/ui/src/animated-icons/svg/bold/animated",
+        "packages/ui/src/animated-icons/svg/bold",
+        "packages/ui/src/animated-icons/svg",
+        "packages/ui/src/animated-icons",
+        "packages/ui/src",
+        "packages/ui",
+        "packages",
+        "svg",
+        "icons",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 2767,
+      "notes": "source=nightly-gh-1103; research_id=lumioui/lumioui; kind=icons; cls=permissive",
+      "research_id": "lumioui/lumioui"
+    },
+    {
+      "round": 3,
+      "key": "npm__@ninicons_core",
+      "name": "@ninicons/core",
+      "source_url": "https://www.npmjs.com/package/@ninicons/core",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "npm",
+        "package": "@ninicons/core",
+        "archive_url": null,
+        "instructions": "npm pack @ninicons/core; SVGs under svg/regular"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "svg/regular",
+        "svg",
+        "icons",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 2745,
+      "notes": "source=nightly-npm-1106; research_id=npm:@ninicons/core; kind=icons; cls=permissive",
+      "research_id": "npm:@ninicons/core"
+    },
+    {
+      "round": 3,
+      "key": "novissium__kanso-icons",
+      "name": "novissium/kanso-icons",
+      "source_url": "https://github.com/Novissium/kanso-icons",
+      "licence": "CC-BY-4.0",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/Novissium/kanso-icons.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "svg/leaf-regular",
+        "svg",
+        "icons",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 2455,
+      "notes": "source=nightly-1208b-canonical; research_id=novissium/kanso-icons; kind=icons; cls=permissive",
+      "research_id": "novissium/kanso-icons"
+    },
+    {
+      "round": 3,
+      "key": "icondots__icons.dots.to",
+      "name": "icondots/icons.dots.to",
+      "source_url": "https://github.com/icondots/icons.dots.to",
+      "licence": "CC0",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/icondots/icons.dots.to.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "artwork",
+        "svg",
+        "icons",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 2350,
+      "notes": "source=nightly-gh-1221; research_id=icondots/icons.dots.to; kind=icons; cls=permissive",
+      "research_id": "icondots/icons.dots.to"
+    },
+    {
+      "round": 3,
+      "key": "npm__@takazudo_zudo-icons",
+      "name": "@takazudo/zudo-icons",
+      "source_url": "https://www.npmjs.com/package/@takazudo/zudo-icons",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "npm",
+        "package": "@takazudo/zudo-icons",
+        "archive_url": null,
+        "instructions": "npm pack @takazudo/zudo-icons; SVGs under styles/folded/icons"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "styles/folded/icons",
+        "styles/folded",
+        "styles",
+        "svg",
+        "icons",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 2122,
+      "notes": "source=nightly-1225; research_id=npm:@takazudo/zudo-icons; kind=icons; cls=permissive",
+      "research_id": "npm:@takazudo/zudo-icons"
+    },
+    {
+      "round": 3,
+      "key": "npm__penwobble",
+      "name": "penwobble",
+      "source_url": "https://www.npmjs.com/package/penwobble",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "npm",
+        "package": "penwobble",
+        "archive_url": null,
+        "instructions": "npm pack penwobble; SVGs under sets/brush/icons"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "sets/brush/icons",
+        "sets/brush",
+        "sets",
+        "svg",
+        "icons",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 2022,
+      "notes": "source=nightly-1226-extra; research_id=npm:penwobble; kind=icons; cls=permissive",
+      "research_id": "npm:penwobble"
+    },
+    {
+      "round": 3,
+      "key": "tier17__assetdrawer-icons",
+      "name": "tier17/assetdrawer-icons",
+      "source_url": "https://github.com/tier17/assetdrawer-icons",
+      "licence": "CC-BY",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/tier17/assetdrawer-icons.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "svg/christmas-and-holidays",
+        "svg",
+        "icons",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 1928,
+      "notes": "source=nightly-gh-1221; research_id=tier17/assetdrawer-icons; kind=icons; cls=permissive",
+      "research_id": "tier17/assetdrawer-icons"
+    },
+    {
+      "round": 3,
+      "key": "npm__noci-icons",
+      "name": "noci-icons",
+      "source_url": "https://www.npmjs.com/package/noci-icons",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "npm",
+        "package": "noci-icons",
+        "archive_url": null,
+        "instructions": "npm pack noci-icons; SVGs under dist/svg/24"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "dist/svg/24",
+        "dist/svg",
+        "dist",
+        "svg",
+        "icons",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 1860,
+      "notes": "source=nightly-1209-canonical; research_id=npm:noci-icons; kind=icons; cls=permissive",
+      "research_id": "npm:noci-icons"
+    },
+    {
+      "round": 3,
+      "key": "mrigankad__nib-icons",
+      "name": "mrigankad/nib-icons",
+      "source_url": "https://github.com/mrigankad/nib-icons",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/mrigankad/nib-icons.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "icons",
+        "svg",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 1826,
+      "notes": "source=nightly-1208b; research_id=mrigankad/nib-icons; kind=icons; cls=permissive",
+      "research_id": "mrigankad/nib-icons"
+    },
+    {
+      "round": 3,
+      "key": "dokedu__icons",
+      "name": "dokedu/icons",
+      "source_url": "https://github.com/dokedu/icons",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/dokedu/icons.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "svg",
+        "icons",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 1787,
+      "notes": "source=nightly-gh-1221; research_id=dokedu/icons; kind=icons; cls=permissive",
+      "research_id": "dokedu/icons"
+    },
+    {
+      "round": 3,
+      "key": "iclectic__gridline-icons",
+      "name": "iclectic/gridline-icons",
+      "source_url": "https://github.com/iclectic/gridline-icons",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/iclectic/gridline-icons.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "dist/svg (line+solid+duotone)",
+        "dist",
+        "svg",
+        "icons",
+        "dist/svg",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 1554,
+      "notes": "source=nightly-gh-1209-canonical; research_id=iclectic/gridline-icons; kind=icons; cls=permissive",
+      "research_id": "iclectic/gridline-icons"
+    },
+    {
+      "round": 3,
+      "key": "atn-d__kvaesitso-icons",
+      "name": "atn-d/kvaesitso-icons",
+      "source_url": "https://github.com/atn-d/kvaesitso-icons",
+      "licence": "Apache-2.0",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/atn-d/kvaesitso-icons.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "svgs",
+        "svg",
+        "icons",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 1462,
+      "notes": "source=github-monthly-owners; research_id=atn-d/kvaesitso-icons; kind=icons; cls=permissive",
+      "research_id": "atn-d/kvaesitso-icons"
+    },
+    {
+      "round": 3,
+      "key": "seaham0606__some-icons-cdn",
+      "name": "seaham0606/some-icons-cdn",
+      "source_url": "https://github.com/seaham0606/some-icons-cdn",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/seaham0606/some-icons-cdn.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "icon-assets/outline/commerce",
+        "icon-assets/outline",
+        "icon-assets",
+        "svg",
+        "icons",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 1345,
+      "notes": "source=nightly-gh-1223; research_id=seaham0606/some-icons-cdn; kind=icons; cls=permissive",
+      "research_id": "seaham0606/some-icons-cdn"
+    },
+    {
+      "round": 3,
+      "key": "pictarel__icons",
+      "name": "pictarel/icons",
+      "source_url": "https://github.com/pictarel/icons",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/pictarel/icons.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "collections/registre/svg",
+        "collections/registre",
+        "collections",
+        "svg",
+        "icons",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 1156,
+      "notes": "source=nightly-gh-1221; research_id=pictarel/icons; kind=icons; cls=permissive",
+      "research_id": "pictarel/icons"
+    },
+    {
+      "round": 3,
+      "key": "datadropex__dropx-icons",
+      "name": "datadropex/dropx-icons",
+      "source_url": "https://github.com/datadropex/dropx-icons",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/datadropex/dropx-icons.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "svg/duotone",
+        "svg",
+        "icons",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 1138,
+      "notes": "source=nightly-gh-1221; research_id=datadropex/dropx-icons; kind=icons; cls=permissive",
+      "research_id": "datadropex/dropx-icons"
+    },
+    {
+      "round": 3,
+      "key": "nevertoday__xxd-icons",
+      "name": "nevertoday/xxd-icons",
+      "source_url": "https://github.com/nevertoday/xxd-icons",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/nevertoday/xxd-icons.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "dist/svg",
+        "dist",
+        "svg",
+        "icons",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 1128,
+      "notes": "source=nightly-gh-1221-backlog; research_id=nevertoday/xxd-icons; kind=icons; cls=permissive",
+      "research_id": "nevertoday/xxd-icons"
+    },
+    {
+      "round": 3,
+      "key": "icenux__hand-written-icons",
+      "name": "icenux/hand-written-icons",
+      "source_url": "https://github.com/icenux/hand-written-icons",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/icenux/hand-written-icons.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "icons/desktop/HandWritten/24/status",
+        "icons/desktop/HandWritten/24",
+        "icons/desktop/HandWritten",
+        "icons/desktop",
+        "icons",
+        "svg",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 1027,
+      "notes": "source=nightly-1224; research_id=icenux/hand-written-icons; kind=icons; cls=permissive",
+      "research_id": "icenux/hand-written-icons"
+    },
+    {
+      "round": 3,
+      "key": "fyambos__bulle-icons",
+      "name": "fyambos/bulle-icons",
+      "source_url": "https://github.com/fyambos/bulle-icons",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/fyambos/bulle-icons.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "icons",
+        "svg",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 1001,
+      "notes": "source=nightly-1208b; research_id=fyambos/bulle-icons; kind=icons; cls=permissive",
+      "research_id": "fyambos/bulle-icons"
+    },
+    {
+      "round": 3,
+      "key": "chloevpin__yallo",
+      "name": "chloevpin/yallo",
+      "source_url": "https://github.com/chloevpin/yallo",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/chloevpin/yallo.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "icons/bold",
+        "icons",
+        "svg",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 886,
+      "notes": "source=nightly-1208b; research_id=chloevpin/yallo; kind=icons; cls=permissive",
+      "research_id": "chloevpin/yallo"
+    },
+    {
+      "round": 3,
+      "key": "waifucave__icons",
+      "name": "waifucave/icons",
+      "source_url": "https://github.com/waifucave/icons",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/waifucave/icons.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "icons",
+        "svg",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 864,
+      "notes": "source=nightly-gh-1222; research_id=waifucave/icons; kind=icons; cls=permissive",
+      "research_id": "waifucave/icons"
+    },
+    {
+      "round": 3,
+      "key": "hoanghuilinh__healing-icons",
+      "name": "hoanghuilinh/healing-icons",
+      "source_url": "https://github.com/hoanghuilinh/healing-icons",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/hoanghuilinh/healing-icons.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "icons/fill-duo/arrows",
+        "icons/fill-duo",
+        "icons",
+        "svg",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 819,
+      "notes": "source=nightly-gh-1223; research_id=hoanghuilinh/healing-icons; kind=icons; cls=permissive",
+      "research_id": "hoanghuilinh/healing-icons"
+    },
+    {
+      "round": 3,
+      "key": "npm__@vokril_icons",
+      "name": "@vokril/icons",
+      "source_url": "https://www.npmjs.com/package/@vokril/icons",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "npm",
+        "package": "@vokril/icons",
+        "archive_url": null,
+        "instructions": "npm pack @vokril/icons; SVGs under svg/general"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "svg/general",
+        "svg",
+        "icons",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 783,
+      "notes": "source=nightly-npm-1105; research_id=npm:@vokril/icons; kind=icons; cls=permissive",
+      "research_id": "npm:@vokril/icons"
+    },
+    {
+      "round": 3,
+      "key": "i4nl4rs0n__lithos-icons",
+      "name": "i4nl4rs0n/lithos-icons",
+      "source_url": "https://github.com/i4nl4rs0n/lithos-icons",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/i4nl4rs0n/lithos-icons.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "outline-24 + solid-24",
+        "svg",
+        "icons",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 708,
+      "notes": "source=nightly-gh-1209-canonical; research_id=i4nl4rs0n/lithos-icons; kind=icons; cls=permissive",
+      "research_id": "i4nl4rs0n/lithos-icons"
+    },
+    {
+      "round": 3,
+      "key": "npm__@betaversion_icons",
+      "name": "@betaversion/icons",
+      "source_url": "https://www.npmjs.com/package/@betaversion/icons",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "npm",
+        "package": "@betaversion/icons",
+        "archive_url": null,
+        "instructions": "npm pack @betaversion/icons; SVGs under svg/school"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "svg/school",
+        "svg",
+        "icons",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 609,
+      "notes": "source=nightly-1208; research_id=npm:@betaversion/icons; kind=icons; cls=permissive",
+      "research_id": "npm:@betaversion/icons"
+    },
+    {
+      "round": 3,
+      "key": "abhishekshankr__vectra-icons",
+      "name": "abhishekshankr/vectra-icons",
+      "source_url": "https://github.com/abhishekshankr/vectra-icons",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/abhishekshankr/vectra-icons.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "Icons/Stroke",
+        "Icons",
+        "svg",
+        "icons",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 550,
+      "notes": "source=github-monthly-owners; research_id=abhishekshankr/vectra-icons; kind=icons; cls=permissive",
+      "research_id": "abhishekshankr/vectra-icons"
+    },
+    {
+      "round": 3,
+      "key": "tangfanovo__fanfan-icons",
+      "name": "tangfanovo/fanfan-icons",
+      "source_url": "https://github.com/tangfanovo/fanfan-icons",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/tangfanovo/fanfan-icons.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "svg/thin-highlight",
+        "svg",
+        "icons",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 516,
+      "notes": "source=github-monthly-owners; research_id=tangfanovo/fanfan-icons; kind=icons; cls=permissive",
+      "research_id": "tangfanovo/fanfan-icons"
+    },
+    {
+      "round": 3,
+      "key": "egdmte__avarcon",
+      "name": "egdmte/avarcon",
+      "source_url": "https://github.com/egdmte/avarcon",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/egdmte/avarcon.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "icons",
+        "svg",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 477,
+      "notes": "source=nightly-gh-1221-backlog; research_id=egdmte/avarcon; kind=icons; cls=permissive",
+      "research_id": "egdmte/avarcon"
+    },
+    {
+      "round": 3,
+      "key": "abhaystd__react-icons-cloud",
+      "name": "abhaystd/react-icons-cloud",
+      "source_url": "https://github.com/abhaystd/react-icons-cloud",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/abhaystd/react-icons-cloud.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "svg-sources/aws/color",
+        "svg-sources/aws",
+        "svg-sources",
+        "svg",
+        "icons",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 458,
+      "notes": "source=github-monthly-owners; research_id=abhaystd/react-icons-cloud; kind=icons; cls=permissive",
+      "research_id": "abhaystd/react-icons-cloud"
+    },
+    {
+      "round": 3,
+      "key": "wrong-nebula__nen-icons",
+      "name": "wrong-nebula/nen-icons",
+      "source_url": "https://github.com/wrong-nebula/nen-icons",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/wrong-nebula/nen-icons.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "sharp",
+        "svg",
+        "icons",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 440,
+      "notes": "source=nightly-gh-1221; research_id=wrong-nebula/nen-icons; kind=icons; cls=permissive",
+      "research_id": "wrong-nebula/nen-icons"
+    },
+    {
+      "round": 3,
+      "key": "adevinta__polaris-web-icons",
+      "name": "adevinta/polaris-web-icons",
+      "source_url": "https://github.com/adevinta/polaris-web-icons",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/adevinta/polaris-web-icons.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "packages/components/icons/assets",
+        "packages/components/icons",
+        "packages/components",
+        "packages",
+        "svg",
+        "icons",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 421,
+      "notes": "source=github-monthly-owners; research_id=adevinta/polaris-web-icons; kind=icons; cls=permissive",
+      "research_id": "adevinta/polaris-web-icons"
+    },
+    {
+      "round": 3,
+      "key": "davidwallacesadler__pixelspindle",
+      "name": "davidwallacesadler/pixelspindle",
+      "source_url": "https://github.com/davidwallacesadler/pixelspindle",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/davidwallacesadler/pixelspindle.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "icons",
+        "svg",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 411,
+      "notes": "source=github-monthly-owners; research_id=davidwallacesadler/pixelspindle; kind=icons; cls=permissive",
+      "research_id": "davidwallacesadler/pixelspindle"
+    },
+    {
+      "round": 3,
+      "key": "npm__@joshiminh_snack-design-icons",
+      "name": "@joshiminh/snack-design-icons",
+      "source_url": "https://www.npmjs.com/package/@joshiminh/snack-design-icons",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "npm",
+        "package": "@joshiminh/snack-design-icons",
+        "archive_url": null,
+        "instructions": "npm pack @joshiminh/snack-design-icons; SVGs under dist/svg"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "dist/svg",
+        "dist",
+        "svg",
+        "icons",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 401,
+      "notes": "source=nightly-1224; research_id=npm:@joshiminh/snack-design-icons; kind=icons; cls=permissive",
+      "research_id": "npm:@joshiminh/snack-design-icons"
+    },
+    {
+      "round": 3,
+      "key": "lyfiiu__notion-glass-icons",
+      "name": "lyfiiu/notion-glass-icons",
+      "source_url": "https://github.com/lyfiiu/notion-glass-icons",
+      "licence": "CC-BY-SA",
+      "copyleft": true,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/lyfiiu/notion-glass-icons.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "custom",
+        "svg",
+        "icons",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 357,
+      "notes": "source=nightly-gh-1221; research_id=lyfiiu/notion-glass-icons; kind=icons; cls=copyleft",
+      "research_id": "lyfiiu/notion-glass-icons"
+    },
+    {
+      "round": 3,
+      "key": "sensingclues__icons",
+      "name": "sensingclues/icons",
+      "source_url": "https://github.com/sensingclues/icons",
+      "licence": "GPL-3.0",
+      "copyleft": true,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/sensingclues/icons.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 339,
+      "notes": "source=nightly-1226; research_id=sensingclues/icons; kind=icons; cls=copyleft",
+      "research_id": "sensingclues/icons"
+    },
+    {
+      "round": 3,
+      "key": "carsonhung__gamifiedui",
+      "name": "carsonhung/gamifiedui",
+      "source_url": "https://github.com/carsonhung/gamifiedui",
+      "licence": "Apache-2.0",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/carsonhung/gamifiedui.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "packages/gamifiedui-icons/svg",
+        "packages/gamifiedui-icons",
+        "packages",
+        "svg",
+        "icons",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 319,
+      "notes": "source=nightly-gh-1101; research_id=carsonhung/gamifiedui; kind=icons; cls=permissive",
+      "research_id": "carsonhung/gamifiedui"
+    },
+    {
+      "round": 3,
+      "key": "gitlab__sgdf__projets-benevoles__font-picto-sgdf",
+      "name": "gitlab:sgdf/projets-benevoles/font-picto-sgdf",
+      "source_url": "https://gitlab.com/sgdf/projets-benevoles/font-picto-sgdf",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://gitlab.com/sgdf/projets-benevoles/font-picto-sgdf.git",
+        "archive_url": null,
+        "instructions": "git clone"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "src",
+        "svg",
+        "icons",
+        "dist/svg",
+        "dist",
+        "src/svg"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 271,
+      "notes": "source=forge-nightly-1021; research_id=gitlab:sgdf/projets-benevoles/font-picto-sgdf; kind=icons; cls=permissive",
+      "research_id": "gitlab:sgdf/projets-benevoles/font-picto-sgdf"
+    },
+    {
+      "round": 3,
+      "key": "gitlab__justcharles__hiato-icons",
+      "name": "gitlab:justcharles/hiato-icons",
+      "source_url": "https://gitlab.com/justcharles/hiato-icons",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://gitlab.com/justcharles/hiato-icons.git",
+        "archive_url": null,
+        "instructions": "git clone"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "collection-visual/svg/bold",
+        "collection-visual/svg",
+        "collection-visual",
+        "svg",
+        "icons",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 266,
+      "notes": "source=nightly-forges-1104; research_id=gitlab:justcharles/hiato-icons; kind=icons; cls=permissive",
+      "research_id": "gitlab:justcharles/hiato-icons"
+    },
+    {
+      "round": 3,
+      "key": "npm__hand-written-icons",
+      "name": "hand-written-icons",
+      "source_url": "https://www.npmjs.com/package/hand-written-icons",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "npm",
+        "package": "hand-written-icons",
+        "archive_url": null,
+        "instructions": "npm pack hand-written-icons; SVGs under icons/ui/svg"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "icons/ui/svg",
+        "icons/ui",
+        "icons",
+        "svg",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 266,
+      "notes": "source=nightly-1224; research_id=npm:hand-written-icons; kind=icons; cls=permissive",
+      "research_id": "npm:hand-written-icons"
+    },
+    {
+      "round": 3,
+      "key": "jackduffield__tabletop-icons",
+      "name": "jackduffield/tabletop-icons",
+      "source_url": "https://github.com/jackduffield/tabletop-icons",
+      "licence": "CC-BY",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/jackduffield/tabletop-icons.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "black/warbands",
+        "black",
+        "svg",
+        "icons",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 265,
+      "notes": "source=github-monthly-owners; research_id=jackduffield/tabletop-icons; kind=icons; cls=permissive",
+      "research_id": "jackduffield/tabletop-icons"
+    },
+    {
+      "round": 3,
+      "key": "christianvirgiltorres__knick-icons",
+      "name": "christianvirgiltorres/knick-icons",
+      "source_url": "https://github.com/christianvirgiltorres/knick-icons",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/christianvirgiltorres/knick-icons.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "icons",
+        "svg",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 262,
+      "notes": "source=nightly-gh-1209-canonical; research_id=christianvirgiltorres/knick-icons; kind=icons; cls=permissive",
+      "research_id": "christianvirgiltorres/knick-icons"
+    },
+    {
+      "round": 3,
+      "key": "npm__soft-frosted-icons",
+      "name": "soft-frosted-icons",
+      "source_url": "https://www.npmjs.com/package/soft-frosted-icons",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "npm",
+        "package": "soft-frosted-icons",
+        "archive_url": null,
+        "instructions": "npm pack soft-frosted-icons; SVGs under svg/outline"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "svg/outline",
+        "svg",
+        "icons",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 244,
+      "notes": "source=nightly-npm-1020; research_id=npm:soft-frosted-icons; kind=icons; cls=permissive",
+      "research_id": "npm:soft-frosted-icons"
+    },
+    {
+      "round": 3,
+      "key": "theasaf__nutrifit-icons",
+      "name": "theasaf/nutrifit-icons",
+      "source_url": "https://github.com/theasaf/nutrifit-icons",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/theasaf/nutrifit-icons.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "mono",
+        "svg",
+        "icons",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 242,
+      "notes": "source=nightly-gh-1221; research_id=theasaf/nutrifit-icons; kind=icons; cls=permissive",
+      "research_id": "theasaf/nutrifit-icons"
+    },
+    {
+      "round": 3,
+      "key": "colony-care__lab-icons",
+      "name": "colony-care/lab-icons",
+      "source_url": "https://github.com/colony-care/lab-icons",
+      "licence": "CC0",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/colony-care/lab-icons.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "icons/outline",
+        "icons",
+        "svg",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 240,
+      "notes": "source=nightly-1208b; research_id=colony-care/lab-icons; kind=icons; cls=permissive",
+      "research_id": "colony-care/lab-icons"
+    },
+    {
+      "round": 3,
+      "key": "goloto__fo76-icons",
+      "name": "goloto/fo76-icons",
+      "source_url": "https://github.com/goloto/fo76-icons",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/goloto/fo76-icons.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "assets/icons-draft/weapons/one-handed-melee",
+        "assets/icons-draft/weapons",
+        "assets/icons-draft",
+        "assets",
+        "svg",
+        "icons",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 236,
+      "notes": "source=github-monthly-owners; research_id=goloto/fo76-icons; kind=icons; cls=permissive",
+      "research_id": "goloto/fo76-icons"
+    },
+    {
+      "round": 3,
+      "key": "devonchain101__openspace-icons",
+      "name": "devonchain101/openspace-icons",
+      "source_url": "https://github.com/devonchain101/openspace-icons",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/devonchain101/openspace-icons.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "icons",
+        "svg",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 230,
+      "notes": "source=github-monthly-owners; research_id=devonchain101/openspace-icons; kind=icons; cls=permissive",
+      "research_id": "devonchain101/openspace-icons"
+    },
+    {
+      "round": 3,
+      "key": "clear2x__opmio-market",
+      "name": "clear2x/opmio-market",
+      "source_url": "https://github.com/clear2x/opmio-market",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/clear2x/opmio-market.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "icons/atlas/svg",
+        "icons/atlas",
+        "icons",
+        "svg",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 225,
+      "notes": "source=nightly-1226; research_id=clear2x/opmio-market; kind=icons; cls=permissive",
+      "research_id": "clear2x/opmio-market"
+    },
+    {
+      "round": 3,
+      "key": "gabrivinaigit__ki-icons",
+      "name": "gabrivinaigit/ki-icons",
+      "source_url": "https://github.com/gabrivinaigit/ki-icons",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/gabrivinaigit/ki-icons.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "svg/food",
+        "svg",
+        "icons",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 210,
+      "notes": "source=nightly-gh-1223; research_id=gabrivinaigit/ki-icons; kind=icons; cls=permissive",
+      "research_id": "gabrivinaigit/ki-icons"
+    },
+    {
+      "round": 3,
+      "key": "taselo__taselo-icons",
+      "name": "taselo/taselo-icons",
+      "source_url": "https://github.com/taselo/taselo-icons",
+      "licence": "GPL-2.0",
+      "copyleft": true,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/taselo/taselo-icons.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "sets/tessere",
+        "sets",
+        "svg",
+        "icons",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 189,
+      "notes": "source=nightly-1226; research_id=taselo/taselo-icons; kind=icons; cls=copyleft",
+      "research_id": "taselo/taselo-icons"
+    },
+    {
+      "round": 3,
+      "key": "nureddinhaji__islamicons",
+      "name": "nureddinhaji/islamicons",
+      "source_url": "https://github.com/nureddinhaji/islamicons",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/nureddinhaji/islamicons.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "icons",
+        "svg",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 184,
+      "notes": "source=nightly-gh-1027; research_id=nureddinhaji/islamicons; kind=icons; cls=permissive",
+      "research_id": "nureddinhaji/islamicons"
+    },
+    {
+      "round": 3,
+      "key": "sturlen__elderberry-inn-icons",
+      "name": "sturlen/elderberry-inn-icons",
+      "source_url": "https://github.com/sturlen/elderberry-inn-icons",
+      "licence": "CC0",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/sturlen/elderberry-inn-icons.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "icons-white",
+        "svg",
+        "icons",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 179,
+      "notes": "source=github-monthly-owners; research_id=sturlen/elderberry-inn-icons; kind=icons; cls=permissive",
+      "research_id": "sturlen/elderberry-inn-icons"
+    },
+    {
+      "round": 3,
+      "key": "cristonj__shared-icons",
+      "name": "cristonj/shared-icons",
+      "source_url": "https://github.com/cristonj/shared-icons",
+      "licence": "CC-BY-4.0",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/cristonj/shared-icons.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "icons/vibe",
+        "icons",
+        "svg",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 177,
+      "notes": "source=nightly-gh-1221; research_id=cristonj/shared-icons; kind=icons; cls=permissive",
+      "research_id": "cristonj/shared-icons"
+    },
+    {
+      "round": 3,
+      "key": "doki-theme__doki-theme-icons",
+      "name": "doki-theme/doki-theme-icons",
+      "source_url": "https://github.com/doki-theme/doki-theme-icons",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/doki-theme/doki-theme-icons.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "icons/exported",
+        "icons",
+        "svg",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 174,
+      "notes": "source=github-monthly-owners; research_id=doki-theme/doki-theme-icons; kind=icons; cls=permissive",
+      "research_id": "doki-theme/doki-theme-icons"
+    },
+    {
+      "round": 3,
+      "key": "dymokomi__luciaos-assets",
+      "name": "dymokomi/luciaos-assets",
+      "source_url": "https://github.com/dymokomi/luciaos-assets",
+      "licence": "CC0",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/dymokomi/luciaos-assets.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "rounded/icons/3d/modeling",
+        "rounded/icons/3d",
+        "rounded/icons",
+        "rounded",
+        "svg",
+        "icons",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 174,
+      "notes": "source=nightly-gh-2026-10-12; research_id=dymokomi/luciaos-assets; kind=icons; cls=permissive",
+      "research_id": "dymokomi/luciaos-assets"
+    },
+    {
+      "round": 3,
+      "key": "pphatdev__github-stats",
+      "name": "pphatdev/github-stats",
+      "source_url": "https://github.com/pphatdev/github-stats",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/pphatdev/github-stats.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "public/assets/icons",
+        "public/assets",
+        "public",
+        "svg",
+        "icons",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 166,
+      "notes": "source=github-monthly-owners; research_id=pphatdev/github-stats; kind=icons; cls=permissive",
+      "research_id": "pphatdev/github-stats"
+    },
+    {
+      "round": 3,
+      "key": "magnusacj__stl-icons",
+      "name": "magnusacj/stl-icons",
+      "source_url": "https://github.com/magnusacj/stl-icons",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/magnusacj/stl-icons.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "custom-icons",
+        "svg",
+        "icons",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 151,
+      "notes": "source=nightly-gh-1103; research_id=magnusacj/stl-icons; kind=icons; cls=permissive",
+      "research_id": "magnusacj/stl-icons"
+    },
+    {
+      "round": 3,
+      "key": "npm__afroicons",
+      "name": "afroicons",
+      "source_url": "https://www.npmjs.com/package/afroicons",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "npm",
+        "package": "afroicons",
+        "archive_url": null,
+        "instructions": "npm pack afroicons; SVGs under svg"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "svg",
+        "icons",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 148,
+      "notes": "source=nightly-npm-1030; research_id=npm:afroicons; kind=icons; cls=permissive",
+      "research_id": "npm:afroicons"
+    },
+    {
+      "round": 3,
+      "key": "ello-lithuania__siunta-icons",
+      "name": "ello-lithuania/siunta-icons",
+      "source_url": "https://github.com/ello-lithuania/siunta-icons",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/ello-lithuania/siunta-icons.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "icons",
+        "svg",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 148,
+      "notes": "source=nightly-gh-1209-canonical; research_id=ello-lithuania/siunta-icons; kind=icons; cls=permissive",
+      "research_id": "ello-lithuania/siunta-icons"
+    },
+    {
+      "round": 3,
+      "key": "arcade-21__icons",
+      "name": "arcade-21/icons",
+      "source_url": "https://github.com/arcade-21/icons",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/arcade-21/icons.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "icons",
+        "svg",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 147,
+      "notes": "source=nightly-gh-1221; research_id=arcade-21/icons; kind=icons; cls=permissive",
+      "research_id": "arcade-21/icons"
+    },
+    {
+      "round": 3,
+      "key": "ysui-org__ysui-icons",
+      "name": "ysui-org/ysui-icons",
+      "source_url": "https://github.com/ysui-org/ysui-icons",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/ysui-org/ysui-icons.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "scalable/actions",
+        "scalable",
+        "svg",
+        "icons",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 146,
+      "notes": "source=github-monthly-owners; research_id=ysui-org/ysui-icons; kind=icons; cls=permissive",
+      "research_id": "ysui-org/ysui-icons"
+    },
+    {
+      "round": 3,
+      "key": "victris-ai__bandbliss-icons",
+      "name": "victris-ai/bandbliss-icons",
+      "source_url": "https://github.com/victris-ai/bandbliss-icons",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/victris-ai/bandbliss-icons.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "icons",
+        "svg",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 144,
+      "notes": "source=nightly-1225; research_id=victris-ai/bandbliss-icons; kind=icons; cls=permissive",
+      "research_id": "victris-ai/bandbliss-icons"
+    },
+    {
+      "round": 3,
+      "key": "woodwerd__icon-ctrl",
+      "name": "woodwerd/icon-ctrl",
+      "source_url": "https://github.com/woodwerd/icon-ctrl",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/woodwerd/icon-ctrl.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "dist/print/svg",
+        "dist/print",
+        "dist",
+        "svg",
+        "icons",
+        "dist/svg",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 120,
+      "notes": "source=nightly-gh-1104; research_id=woodwerd/icon-ctrl; kind=icons; cls=permissive",
+      "research_id": "woodwerd/icon-ctrl"
+    },
+    {
+      "round": 3,
+      "key": "os2357__blatt-und-nadel",
+      "name": "os2357/blatt-und-nadel",
+      "source_url": "https://github.com/os2357/blatt-und-nadel",
+      "licence": "CC-BY-4.0",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/os2357/blatt-und-nadel.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "icons/compact",
+        "icons",
+        "svg",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 118,
+      "notes": "source=nightly-gh-2026-10-13; research_id=os2357/blatt-und-nadel; kind=icons; cls=permissive",
+      "research_id": "os2357/blatt-und-nadel"
+    },
+    {
+      "round": 3,
+      "key": "michaelbollin__sector-icons",
+      "name": "michaelbollin/sector-icons",
+      "source_url": "https://github.com/michaelbollin/sector-icons",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/michaelbollin/sector-icons.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "icons/brewery/svg",
+        "icons/brewery",
+        "icons",
+        "svg",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 113,
+      "notes": "source=nightly-gh-1221; research_id=michaelbollin/sector-icons; kind=icons; cls=permissive",
+      "research_id": "michaelbollin/sector-icons"
+    },
+    {
+      "round": 3,
+      "key": "iconi-to__free-food",
+      "name": "iconi-to/free-food",
+      "source_url": "https://github.com/iconi-to/free-food",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/iconi-to/free-food.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        ".",
+        "svg",
+        "icons",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 109,
+      "notes": "source=nightly-gh-1105; research_id=iconi-to/free-food; kind=icons; cls=permissive",
+      "research_id": "iconi-to/free-food"
+    },
+    {
+      "round": 3,
+      "key": "brazens__icon",
+      "name": "brazens/icon",
+      "source_url": "https://github.com/brazens/icon",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/brazens/icon.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 108,
+      "notes": "source=github-monthly-owners; research_id=brazens/icon; kind=icons; cls=permissive",
+      "research_id": "brazens/icon"
+    },
+    {
+      "round": 3,
+      "key": "baishalvcha__mahong-icons",
+      "name": "baishalvcha/mahong-icons",
+      "source_url": "https://github.com/baishalvcha/mahong-icons",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/baishalvcha/mahong-icons.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "svg",
+        "icons",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 100,
+      "notes": "source=nightly-gh-2026-10-13; research_id=baishalvcha/mahong-icons; kind=icons; cls=permissive",
+      "research_id": "baishalvcha/mahong-icons"
+    },
+    {
+      "round": 3,
+      "key": "scrapertweeter3-prog__longevity-icons",
+      "name": "scrapertweeter3-prog/longevity-icons",
+      "source_url": "https://github.com/scrapertweeter3-prog/longevity-icons",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/scrapertweeter3-prog/longevity-icons.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "icons",
+        "svg",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 98,
+      "notes": "source=nightly-1102-gh; research_id=scrapertweeter3-prog/longevity-icons; kind=icons; cls=permissive",
+      "research_id": "scrapertweeter3-prog/longevity-icons"
+    },
+    {
+      "round": 3,
+      "key": "4eug__adinkra-icons-flutter",
+      "name": "4eug/adinkra-icons-flutter",
+      "source_url": "https://github.com/4eug/adinkra-icons-flutter",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/4eug/adinkra-icons-flutter.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "assets",
+        "svg",
+        "icons",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 96,
+      "notes": "source=github-monthly-owners; research_id=4eug/adinkra-icons-flutter; kind=icons; cls=permissive",
+      "research_id": "4eug/adinkra-icons-flutter"
+    },
+    {
+      "round": 3,
+      "key": "ordo-corona-stellarum__streamdeck-elite-icons",
+      "name": "ordo-corona-stellarum/streamdeck-elite-icons",
+      "source_url": "https://github.com/ordo-corona-stellarum/streamdeck-elite-icons",
+      "licence": "GPL",
+      "copyleft": true,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/ordo-corona-stellarum/streamdeck-elite-icons.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "icons",
+        "svg",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 94,
+      "notes": "source=github-monthly-owners; research_id=ordo-corona-stellarum/streamdeck-elite-icons; kind=icons; cls=copyleft",
+      "research_id": "ordo-corona-stellarum/streamdeck-elite-icons"
+    },
+    {
+      "round": 3,
+      "key": "scrapertweeter3-prog__fire-icons",
+      "name": "scrapertweeter3-prog/fire-icons",
+      "source_url": "https://github.com/scrapertweeter3-prog/fire-icons",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/scrapertweeter3-prog/fire-icons.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "icons",
+        "svg",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 93,
+      "notes": "source=nightly-gh-1106; research_id=scrapertweeter3-prog/fire-icons; kind=icons; cls=permissive",
+      "research_id": "scrapertweeter3-prog/fire-icons"
+    },
+    {
+      "round": 3,
+      "key": "robgrame__community-icons",
+      "name": "robgrame/community-icons",
+      "source_url": "https://github.com/robgrame/community-icons",
+      "licence": "Apache-2.0",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/robgrame/community-icons.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "sets/extended-services",
+        "sets",
+        "svg",
+        "icons",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 91,
+      "notes": "source=nightly-gh-2026-10-13; research_id=robgrame/community-icons; kind=icons; cls=permissive",
+      "research_id": "robgrame/community-icons"
+    },
+    {
+      "round": 3,
+      "key": "cybexai__afroicons",
+      "name": "cybexai/afroicons",
+      "source_url": "https://github.com/cybexai/afroicons",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/cybexai/afroicons.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "packages/afroicons/svg",
+        "packages/afroicons",
+        "packages",
+        "svg",
+        "icons",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 87,
+      "notes": "source=nightly-gh-1030; research_id=cybexai/afroicons; kind=icons; cls=permissive",
+      "research_id": "cybexai/afroicons"
+    },
+    {
+      "round": 3,
+      "key": "kdavis13__lannita-icons",
+      "name": "kdavis13/lannita-icons",
+      "source_url": "https://github.com/kdavis13/lannita-icons",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/kdavis13/lannita-icons.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "icons/outline",
+        "icons",
+        "svg",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 80,
+      "notes": "source=nightly-gh-1101; research_id=kdavis13/lannita-icons; kind=icons; cls=permissive",
+      "research_id": "kdavis13/lannita-icons"
+    },
+    {
+      "round": 3,
+      "key": "yantkys__okinawa-icons",
+      "name": "yantkys/okinawa-icons",
+      "source_url": "https://github.com/yantkys/okinawa-icons",
+      "licence": "CC0",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/yantkys/okinawa-icons.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "icons/outline",
+        "icons",
+        "svg",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 74,
+      "notes": "source=nightly-1225; research_id=yantkys/okinawa-icons; kind=icons; cls=permissive",
+      "research_id": "yantkys/okinawa-icons"
+    },
+    {
+      "round": 3,
+      "key": "seyon-nexa-labs__ndt-icons",
+      "name": "seyon-nexa-labs/ndt-icons",
+      "source_url": "https://github.com/seyon-nexa-labs/ndt-icons",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/seyon-nexa-labs/ndt-icons.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "svgs",
+        "svg",
+        "icons",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 67,
+      "notes": "source=nightly-gh-1221; research_id=seyon-nexa-labs/ndt-icons; kind=icons; cls=permissive",
+      "research_id": "seyon-nexa-labs/ndt-icons"
+    },
+    {
+      "round": 3,
+      "key": "ordo-corona-stellarum__streamdeck-squadrons-icons",
+      "name": "ordo-corona-stellarum/streamdeck-squadrons-icons",
+      "source_url": "https://github.com/ordo-corona-stellarum/streamdeck-squadrons-icons",
+      "licence": "GPL",
+      "copyleft": true,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/ordo-corona-stellarum/streamdeck-squadrons-icons.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "icons",
+        "svg",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 64,
+      "notes": "source=github-monthly-owners; research_id=ordo-corona-stellarum/streamdeck-squadrons-icons; kind=icons; cls=copyleft",
+      "research_id": "ordo-corona-stellarum/streamdeck-squadrons-icons"
+    },
+    {
+      "round": 3,
+      "key": "nahpu__nahpu-icon-generator",
+      "name": "nahpu/nahpu-icon-generator",
+      "source_url": "https://github.com/nahpu/nahpu-icon-generator",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/nahpu/nahpu-icon-generator.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "svg",
+        "icons",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 59,
+      "notes": "source=nightly-gh-2026-10-26; research_id=nahpu/nahpu-icon-generator; kind=icons; cls=permissive",
+      "research_id": "nahpu/nahpu-icon-generator"
+    },
+    {
+      "round": 3,
+      "key": "betaversionio__icons",
+      "name": "betaversionio/icons",
+      "source_url": "https://github.com/betaversionio/icons",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/betaversionio/icons.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "packages/library/svg/school",
+        "packages/library/svg",
+        "packages/library",
+        "packages",
+        "svg",
+        "icons",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 54,
+      "notes": "source=nightly-1208; research_id=betaversionio/icons; kind=icons; cls=permissive",
+      "research_id": "betaversionio/icons"
+    },
+    {
+      "round": 3,
+      "key": "mixmorfeus__riyu-crystal-icons",
+      "name": "mixmorfeus/riyu-crystal-icons",
+      "source_url": "https://github.com/mixmorfeus/riyu-crystal-icons",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/mixmorfeus/riyu-crystal-icons.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "icons",
+        "svg",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 54,
+      "notes": "source=nightly-gh-1222; research_id=mixmorfeus/riyu-crystal-icons; kind=icons; cls=permissive",
+      "research_id": "mixmorfeus/riyu-crystal-icons"
+    },
+    {
+      "round": 3,
+      "key": "drsh4dow__swm-icons-react",
+      "name": "drsh4dow/swm-icons-react",
+      "source_url": "https://github.com/drsh4dow/swm-icons-react",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/drsh4dow/swm-icons-react.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "src/raw_icons",
+        "src",
+        "svg",
+        "icons",
+        "dist/svg",
+        "dist",
+        "src/svg"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 46,
+      "notes": "source=github-monthly-owners; research_id=drsh4dow/swm-icons-react; kind=icons; cls=permissive",
+      "research_id": "drsh4dow/swm-icons-react"
+    },
+    {
+      "round": 3,
+      "key": "bonello78__b78-icons",
+      "name": "bonello78/b78-icons",
+      "source_url": "https://github.com/bonello78/b78-icons",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/bonello78/b78-icons.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "icons",
+        "svg",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 45,
+      "notes": "source=nightly-gh-1221; research_id=bonello78/b78-icons; kind=icons; cls=permissive",
+      "research_id": "bonello78/b78-icons"
+    },
+    {
+      "round": 3,
+      "key": "ali-amaan__northstar-design-system",
+      "name": "ali-amaan/northstar-design-system",
+      "source_url": "https://github.com/ali-amaan/northstar-design-system",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/ali-amaan/northstar-design-system.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "packages/icons/src/svg",
+        "packages/icons/src",
+        "packages/icons",
+        "packages",
+        "svg",
+        "icons",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 44,
+      "notes": "source=nightly-gh-1027; research_id=ali-amaan/northstar-design-system; kind=icons; cls=permissive",
+      "research_id": "ali-amaan/northstar-design-system"
+    },
+    {
+      "round": 3,
+      "key": "nivekcode__icons-monorepo",
+      "name": "nivekcode/icons-monorepo",
+      "source_url": "https://github.com/nivekcode/icons-monorepo",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/nivekcode/icons-monorepo.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "libs/isometric-icons/src/icons",
+        "libs/isometric-icons/src",
+        "libs/isometric-icons",
+        "libs",
+        "svg",
+        "icons",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 44,
+      "notes": "source=github-monthly-owners; research_id=nivekcode/icons-monorepo; kind=icons; cls=permissive",
+      "research_id": "nivekcode/icons-monorepo"
+    },
+    {
+      "round": 3,
+      "key": "npm__@evicons_svg",
+      "name": "@evicons/svg",
+      "source_url": "https://www.npmjs.com/package/@evicons/svg",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "npm",
+        "package": "@evicons/svg",
+        "archive_url": null,
+        "instructions": "npm pack @evicons/svg; SVGs under svg"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "svg",
+        "icons",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 42,
+      "notes": "source=nightly-npm-1103; research_id=npm:@evicons/svg; kind=icons; cls=permissive",
+      "research_id": "npm:@evicons/svg"
+    },
+    {
+      "round": 3,
+      "key": "myenen__icono",
+      "name": "myenen/icono",
+      "source_url": "https://github.com/myenen/icono",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/myenen/icono.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "skill/assets/packs/blade/icons/duotone",
+        "skill/assets/packs/blade/icons",
+        "skill/assets/packs/blade",
+        "skill/assets/packs",
+        "skill/assets",
+        "skill",
+        "svg",
+        "icons",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 33,
+      "notes": "source=nightly-gh-1221; research_id=myenen/icono; kind=icons; cls=permissive",
+      "research_id": "myenen/icono"
+    },
+    {
+      "round": 3,
+      "key": "alostsock__ffxiv-icons",
+      "name": "alostsock/ffxiv-icons",
+      "source_url": "https://github.com/alostsock/ffxiv-icons",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/alostsock/ffxiv-icons.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "icons/misc",
+        "icons",
+        "svg",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 32,
+      "notes": "source=github-monthly-owners; research_id=alostsock/ffxiv-icons; kind=icons; cls=permissive",
+      "research_id": "alostsock/ffxiv-icons"
+    },
+    {
+      "round": 3,
+      "key": "alshareedah22__omacolorbar",
+      "name": "alshareedah22/omacolorbar",
+      "source_url": "https://github.com/alshareedah22/omacolorbar",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/alshareedah22/omacolorbar.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "icons",
+        "svg",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 32,
+      "notes": "source=nightly-gh-1028; research_id=alshareedah22/omacolorbar; kind=icons; cls=permissive",
+      "research_id": "alshareedah22/omacolorbar"
+    },
+    {
+      "round": 3,
+      "key": "sirlich__bedrock-addon-icons",
+      "name": "sirlich/bedrock-addon-icons",
+      "source_url": "https://github.com/sirlich/bedrock-addon-icons",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/sirlich/bedrock-addon-icons.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "icons/bp",
+        "icons",
+        "svg",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 30,
+      "notes": "source=github-monthly-owners; research_id=sirlich/bedrock-addon-icons; kind=icons; cls=permissive",
+      "research_id": "sirlich/bedrock-addon-icons"
+    },
+    {
+      "round": 3,
+      "key": "iribirii__icons-for-chemists",
+      "name": "iribirii/icons-for-chemists",
+      "source_url": "https://github.com/iribirii/icons-for-chemists",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/iribirii/icons-for-chemists.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "icons",
+        "svg",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 26,
+      "notes": "source=github-monthly-owners; research_id=iribirii/icons-for-chemists; kind=icons; cls=permissive",
+      "research_id": "iribirii/icons-for-chemists"
+    },
+    {
+      "round": 3,
+      "key": "yue-plus__arknights_icons",
+      "name": "yue-plus/arknights_icons",
+      "source_url": "https://github.com/yue-plus/arknights_icons",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/yue-plus/arknights_icons.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "site-icons",
+        "svg",
+        "icons",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 26,
+      "notes": "source=github-monthly-owners; research_id=yue-plus/arknights_icons; kind=icons; cls=permissive",
+      "research_id": "yue-plus/arknights_icons"
+    },
+    {
+      "round": 3,
+      "key": "cjhsyc__c-icons",
+      "name": "cjhsyc/c-icons",
+      "source_url": "https://github.com/cjhsyc/c-icons",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/cjhsyc/c-icons.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "packages/icons/src/svg",
+        "packages/icons/src",
+        "packages/icons",
+        "packages",
+        "svg",
+        "icons",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 24,
+      "notes": "source=github-monthly-owners; research_id=cjhsyc/c-icons; kind=icons; cls=permissive",
+      "research_id": "cjhsyc/c-icons"
+    },
+    {
+      "round": 3,
+      "key": "divelux__cold-plunge-icons",
+      "name": "divelux/cold-plunge-icons",
+      "source_url": "https://github.com/divelux/cold-plunge-icons",
+      "licence": "CC-BY",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/divelux/cold-plunge-icons.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "svg",
+        "icons",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 23,
+      "notes": "source=nightly-gh-1221-backlog; research_id=divelux/cold-plunge-icons; kind=icons; cls=permissive",
+      "research_id": "divelux/cold-plunge-icons"
+    },
+    {
+      "round": 3,
+      "key": "shade-solutions__obscura",
+      "name": "shade-solutions/obscura",
+      "source_url": "https://github.com/shade-solutions/obscura",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/shade-solutions/obscura.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "icons",
+        "svg",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 22,
+      "notes": "source=github-monthly-owners; research_id=shade-solutions/obscura; kind=icons; cls=permissive",
+      "research_id": "shade-solutions/obscura"
+    },
+    {
+      "round": 3,
+      "key": "jaczad__piktogramy-dostepnosci",
+      "name": "jaczad/piktogramy-dostepnosci",
+      "source_url": "https://github.com/jaczad/piktogramy-dostepnosci",
+      "licence": "CC-BY-SA",
+      "copyleft": true,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/jaczad/piktogramy-dostepnosci.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "svg",
+        "icons",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 22,
+      "notes": "source=nightly-gh-1020; research_id=jaczad/piktogramy-dostepnosci; kind=icons; cls=copyleft",
+      "research_id": "jaczad/piktogramy-dostepnosci"
+    },
+    {
+      "round": 3,
+      "key": "getindiekit__indieweb-icons",
+      "name": "getindiekit/indieweb-icons",
+      "source_url": "https://github.com/getindiekit/indieweb-icons",
+      "licence": "CC0",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/getindiekit/indieweb-icons.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "icons/microformats",
+        "icons",
+        "svg",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 20,
+      "notes": "source=github-monthly-owners; research_id=getindiekit/indieweb-icons; kind=icons; cls=permissive",
+      "research_id": "getindiekit/indieweb-icons"
+    },
+    {
+      "round": 3,
+      "key": "toolpathguy__shop-icons",
+      "name": "toolpathguy/shop-icons",
+      "source_url": "https://github.com/toolpathguy/shop-icons",
+      "licence": "MIT",
+      "copyleft": false,
+      "fetch": {
+        "type": "git",
+        "repo": "https://github.com/toolpathguy/shop-icons.git",
+        "archive_url": null,
+        "instructions": "git clone / codeload tar.gz"
+      },
+      "selection_mode": "flat",
+      "theme_handling": {
+        "rule": "flat set: size variants collapsed"
+      },
+      "include_regex": null,
+      "exclude_regex": null,
+      "svg_subpaths": [
+        "svg",
+        "icons",
+        "dist/svg",
+        "dist",
+        "src/svg",
+        "src"
+      ],
+      "paths_file": null,
+      "paths_listed": 0,
+      "new_unique": 20,
+      "notes": "source=nightly-gh-1209-canonical; research_id=toolpathguy/shop-icons; kind=icons; cls=permissive",
+      "research_id": "toolpathguy/shop-icons"
+    }
+  ]
+}
