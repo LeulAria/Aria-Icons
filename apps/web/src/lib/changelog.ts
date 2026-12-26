@@ -10,6 +10,26 @@ export type ChangelogEntry = {
 
 export const CHANGELOG: ChangelogEntry[] = [
 	{
+		date: "2026-12-26",
+		version: "1.833M",
+		title: "Round-3b open icon families",
+		tag: "Icons",
+		summary:
+			"Vendored 119 open SVG icon families from the December 2026 gap-research refresh (round 3b): 437,878 icons after the pack quality/dedupe pass. About 598 icons are from copyleft families and 437,280 from permissive licences; each set records licence, copyleft, and attribution in metadata, with per-family notes under icons/licenses/r3b/. Clipart, aggregator residuals, proprietary Houston Icons, NC LICENSE files, empty packs, and unreachable GitHub repos were skipped. The browse catalog now lists about 1,833,155 icons across 1,448 sets.",
+		added: [
+			"Added Kashi UI icons (56,683 icons) — [npm @kashi-ui/icons](https://www.npmjs.com/package/@kashi-ui/icons), MIT.",
+			"Added Taddicons (31,794 icons) — [taddicons/icons](https://github.com/taddicons/icons), MIT.",
+			"Added Oddy Ink (30,848 icons) — [npm @oddy-ink/static](https://www.npmjs.com/package/@oddy-ink/static), MIT.",
+			"Added Xerobi (30,376 icons) — [npm @xerobi/icons-core](https://www.npmjs.com/package/@xerobi/icons-core), MIT.",
+			"Added Icon Monks (30,173 icons) — [npm @icon-monks/core](https://www.npmjs.com/package/@icon-monks/core), MIT.",
+			"Added UIX Icons (23,201 icons) — [mdrakibshekh/uix-icons](https://github.com/mdrakibshekh/uix-icons), MIT.",
+			"Added 113 further open families from the round-3b gap refresh (git, npm) with licence metadata on each set.",
+		],
+		removed: [
+			"Skipped clipart and aggregator buckets (same policy as PR #16), @houstonicons/react (commercial), glyphora-icon (no SVGs), sensingclues/icons and taselo/taselo-icons (NC terms in LICENSE), and three GitHub repos that 404'd.",
+		],
+	},
+	{
 		date: "2026-10-11",
 		version: "1.395M",
 		title: "Round-3 open icon families",

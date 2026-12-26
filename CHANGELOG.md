@@ -4,6 +4,46 @@ All notable changes to Aria Icons are documented here and in the in-app changelo
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [2026-12-26] — Round-3b open icon families (gap research refresh)
+
+Vendored **119** open SVG icon families from the December 2026 gap-research refresh (**437,878** icons after the pack quality/dedupe pass). Catalog estimate: about **1,833,155** icons across **1,448** sets (previous baseline 1,395,277 / 1,329).
+
+Of the packed icons, **598** are from copyleft families and **437,280** are from permissive licences. Licence, copyleft, and CC-BY attribution fields are stored on each set in `icon-sets.ts`, with per-family notes under `apps/web/icons/licenses/r3b/`. Icons ship as packed JSON under `apps/web/icons/vendored/`. Oversized packs use Git LFS.
+
+Research manifest total was **603,203** verified-unique icons across 323 families (icons + aggregators; clipart excluded). This import covers the **125 strict icon families** not already on `main` after PR #16; aggregators/clipart stay skipped.
+
+### Added (highlights)
+
+| Family | Source | License | Icons |
+|--------|--------|---------|------:|
+| Kashi UI icons | [npm @kashi-ui/icons](https://www.npmjs.com/package/@kashi-ui/icons) | MIT | 56,683 |
+| UIX Icons | [mdrakibshekh/uix-icons](https://github.com/mdrakibshekh/uix-icons) | MIT | 23,201 |
+| Taddicons | [taddicons/icons](https://github.com/taddicons/icons) | MIT | 31,794 |
+| Oddy Ink | [npm @oddy-ink/static](https://www.npmjs.com/package/@oddy-ink/static) | MIT | 30,848 |
+| Xerobi | [npm @xerobi/icons-core](https://www.npmjs.com/package/@xerobi/icons-core) | MIT | 30,376 |
+| Icon Monks | [npm @icon-monks/core](https://www.npmjs.com/package/@icon-monks/core) | MIT | 30,173 |
+| … | 113 more families | see set metadata | … |
+
+Full per-family licence metadata is in `apps/web/src/lib/icon-sets.ts` (GAP_R3B block), `apps/web/icons/licenses/r3b/`, and `apps/web/scripts/data/aria-r3b/import-report.json`.
+
+### Skipped
+
+| Family / bucket | Source | License | Reason |
+|-----------------|--------|---------|--------|
+| Clipart (Clker / Openclipart) | Hugging Face | CC0 | Clipart — excluded by import policy |
+| SVG Repo / SVGFind / Wikimedia aggregators | HF / Commons | per-split | Same aggregator policy as PR #16 |
+| @houstonicons/react | [npm](https://www.npmjs.com/package/@houstonicons/react) | commercial | Paid/non-redistributable (already skipped in PR #16) |
+| 181 families already on main | various | — | Shipped via earlier gap imports / PR #16 |
+| glyphora-icon | [npm](https://www.npmjs.com/package/glyphora-icon) | MIT | No usable SVG files (path JSON only) |
+| sensingclues/icons | GitHub | GPL-3.0* | LICENSE file declares NC / non-redistributable terms |
+| taselo/taselo-icons | GitHub | GPL-2.0* | LICENSE file declares NC / non-redistributable terms |
+| os2357/blatt-und-nadel, robgrame/community-icons, alshareedah22/omacolorbar | GitHub | various | Upstream repos unreachable (404) |
+
+### Changed
+
+- Added `bun run fetch:r3b` (`apps/web/scripts/fetch-r3b-families.ts`) — manifest-driven importer for the round-3b gap refresh.
+- Research artefacts under `apps/web/scripts/data/aria-r3b/` (manifest, snapshot, progress log, import report).
+
 ## [2026-10-11] — Round-3 open icon families (gap research)
 
 Vendored **170** open SVG icon families from the October 2026 gap research round 3 (**93,708** icons after the pack quality/dedupe pass). Catalog estimate: about **1,395,277** icons across **1,329** sets (previous baseline 1,301,569 / 1,159).

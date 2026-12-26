@@ -20,3 +20,15 @@ apps/web/icons/vendored/pokeapi-sprites.json filter=lfs diff=lfs merge=lfs -text
 apps/web/icons/vendored/stria-icons.json filter=lfs diff=lfs merge=lfs -text
 apps/web/icons/vendored/teddy95-pokemon-font.json filter=lfs diff=lfs merge=lfs -text
 apps/web/icons/vendored/theartificial-pokemon-icons.json filter=lfs diff=lfs merge=lfs -text
+apps/web/icons/vendored/hsl-mateusbolsoni-sharp-ui-icons.json filter=lfs diff=lfs merge=lfs -text
+apps/web/icons/vendored/kashi-ui-icons.json filter=lfs diff=lfs merge=lfs -text
+apps/web/icons/vendored/oddy-ink-static.json filter=lfs diff=lfs merge=lfs -text
+apps/web/icons/vendored/xerobi-icons-core.json filter=lfs diff=lfs merge=lfs -text
+apps/web/icons/vendored/icon-monks-core.json filter=lfs diff=lfs merge=lfs -text
+apps/web/icons/vendored/taddicons-icons.json filter=lfs diff=lfs merge=lfs -text
+apps/web/icons/vendored/fos-icons-fos-icons.json filter=lfs diff=lfs merge=lfs -text
+apps/web/icons/vendored/rizonesoft-iodine.json filter=lfs diff=lfs merge=lfs -text
+apps/web/icons/vendored/du82-icons.json filter=lfs diff=lfs merge=lfs -text
+apps/web/icons/vendored/kubai-icons-static.json filter=lfs diff=lfs merge=lfs -text
+apps/web/icons/vendored/mdrakibshekh-uix-icons.json filter=lfs diff=lfs merge=lfs -text
+apps/web/icons/vendored/ninicons-core.json filter=lfs diff=lfs merge=lfs -text

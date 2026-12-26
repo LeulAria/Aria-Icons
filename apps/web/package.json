@@ -15,6 +15,7 @@
     "fetch:gap": "tsx scripts/fetch-oss-gap-families.ts",
     "fetch:300k": "tsx scripts/fetch-300k-families.ts",
     "fetch:r3": "tsx scripts/fetch-r3-families.ts",
+    "fetch:r3b": "tsx scripts/fetch-r3b-families.ts",
     "fetch:material-symbols": "tsx scripts/fetch-material-symbols.ts",
     "pack:icons": "tsx scripts/pack-icon-sets.ts",
     "repair:icons": "tsx scripts/repair-icon-packs.ts",

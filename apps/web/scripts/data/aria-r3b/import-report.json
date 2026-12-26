@@ -1,0 +1,3273 @@
+{
+  "fyambos__bulle-icons": {
+    "key": "fyambos__bulle-icons",
+    "label": "fyambos/bulle-icons",
+    "source": "https://github.com/fyambos/bulle-icons",
+    "setId": "fyambos-bulle-icons",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 1001,
+    "round": 3,
+    "status": "ok",
+    "count": 1207,
+    "styles": [
+      {
+        "id": "line",
+        "label": "All",
+        "group": "line",
+        "count": 1207
+      }
+    ],
+    "note": "got 1207 vs research 1001"
+  },
+  "mdrakibshekh__uix-icons": {
+    "key": "mdrakibshekh__uix-icons",
+    "label": "mdrakibshekh/uix-icons",
+    "source": "https://github.com/mdrakibshekh/uix-icons",
+    "setId": "mdrakibshekh-uix-icons",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 34573,
+    "round": 3,
+    "status": "ok",
+    "count": 46646,
+    "styles": [
+      {
+        "id": "bold",
+        "label": "Bold",
+        "group": "solid",
+        "count": 2
+      },
+      {
+        "id": "solid",
+        "label": "Solid",
+        "group": "solid",
+        "count": 23322
+      },
+      {
+        "id": "solid",
+        "label": "Solid",
+        "group": "solid",
+        "count": 23320
+      },
+      {
+        "id": "square",
+        "label": "Square",
+        "group": "line",
+        "count": 2
+      }
+    ],
+    "note": "got 46646 vs research 34573"
+  },
+  "npm__@icon-monks_core": {
+    "key": "npm__@icon-monks_core",
+    "label": "@icon-monks/core",
+    "source": "https://www.npmjs.com/package/@icon-monks/core",
+    "setId": "icon-monks-core",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 27840,
+    "round": 3,
+    "status": "ok",
+    "count": 30270,
+    "styles": [
+      {
+        "id": "bold",
+        "label": "Bold",
+        "group": "solid",
+        "count": 6054
+      },
+      {
+        "id": "duotone",
+        "label": "Duotone",
+        "group": "solid",
+        "count": 6054
+      },
+      {
+        "id": "fill",
+        "label": "Fill",
+        "group": "solid",
+        "count": 6054
+      },
+      {
+        "id": "light",
+        "label": "Light",
+        "group": "line",
+        "count": 6054
+      },
+      {
+        "id": "regular",
+        "label": "Regular",
+        "group": "line",
+        "count": 6054
+      }
+    ],
+    "note": "got 30270 vs research 27840"
+  },
+  "npm__@oddy-ink_static": {
+    "key": "npm__@oddy-ink_static",
+    "label": "@oddy-ink/static",
+    "source": "https://www.npmjs.com/package/@oddy-ink/static",
+    "setId": "oddy-ink-static",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 26925,
+    "round": 3,
+    "status": "ok",
+    "count": 30848,
+    "styles": [
+      {
+        "id": "bold",
+        "label": "Bold",
+        "group": "solid",
+        "count": 1
+      },
+      {
+        "id": "duotone",
+        "label": "Duotone",
+        "group": "solid",
+        "count": 7712
+      },
+      {
+        "id": "filled",
+        "label": "Filled",
+        "group": "solid",
+        "count": 7712
+      },
+      {
+        "id": "outline",
+        "label": "Outline",
+        "group": "line",
+        "count": 7712
+      },
+      {
+        "id": "solid",
+        "label": "Solid",
+        "group": "solid",
+        "count": 7710
+      },
+      {
+        "id": "square",
+        "label": "Square",
+        "group": "line",
+        "count": 1
+      }
+    ],
+    "note": "got 30848 vs research 26925"
+  },
+  "hsl-mateusbolsoni__sharp-ui-icons": {
+    "key": "hsl-mateusbolsoni__sharp-ui-icons",
+    "label": "hsl-mateusbolsoni/sharp-ui-icons",
+    "source": "https://github.com/hsl-mateusbolsoni/sharp-ui-icons",
+    "setId": "hsl-mateusbolsoni-sharp-ui-icons",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 15042,
+    "round": 3,
+    "status": "ok",
+    "count": 18357,
+    "styles": [
+      {
+        "id": "duotone",
+        "label": "Duotone",
+        "group": "solid",
+        "count": 6119
+      },
+      {
+        "id": "filled",
+        "label": "Filled",
+        "group": "solid",
+        "count": 6119
+      },
+      {
+        "id": "outline",
+        "label": "Outline",
+        "group": "line",
+        "count": 6119
+      }
+    ],
+    "note": "got 18357 vs research 15042"
+  },
+  "npm__youricons-svg": {
+    "key": "npm__youricons-svg",
+    "label": "youricons-svg",
+    "source": "https://www.npmjs.com/package/youricons-svg",
+    "setId": "youricons-svg",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 14356,
+    "round": 3,
+    "status": "ok",
+    "count": 5995,
+    "styles": [
+      {
+        "id": "duotone",
+        "label": "Duotone",
+        "group": "solid",
+        "count": 1497
+      },
+      {
+        "id": "outline",
+        "label": "Outline",
+        "group": "line",
+        "count": 1497
+      },
+      {
+        "id": "solid",
+        "label": "Solid",
+        "group": "solid",
+        "count": 1496
+      },
+      {
+        "id": "solid",
+        "label": "Solid",
+        "group": "solid",
+        "count": 1497
+      },
+      {
+        "id": "square",
+        "label": "Square",
+        "group": "solid",
+        "count": 8
+      }
+    ],
+    "note": "got 5995 vs research 14356"
+  },
+  "npm__@xerobi_icons-core": {
+    "key": "npm__@xerobi_icons-core",
+    "label": "@xerobi/icons-core",
+    "source": "https://www.npmjs.com/package/@xerobi/icons-core",
+    "setId": "xerobi-icons-core",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 13892,
+    "round": 3,
+    "status": "ok",
+    "count": 36324,
+    "styles": [
+      {
+        "id": "bold",
+        "label": "Bold",
+        "group": "solid",
+        "count": 6054
+      },
+      {
+        "id": "duotone",
+        "label": "Duotone",
+        "group": "solid",
+        "count": 6054
+      },
+      {
+        "id": "fill",
+        "label": "Fill",
+        "group": "solid",
+        "count": 6054
+      },
+      {
+        "id": "light",
+        "label": "Light",
+        "group": "line",
+        "count": 6054
+      },
+      {
+        "id": "regular",
+        "label": "Regular",
+        "group": "line",
+        "count": 6054
+      },
+      {
+        "id": "thin",
+        "label": "Thin",
+        "group": "line",
+        "count": 6054
+      }
+    ],
+    "note": "got 36324 vs research 13892"
+  },
+  "du82__icons": {
+    "key": "du82__icons",
+    "label": "du82/icons",
+    "source": "https://github.com/du82/icons",
+    "setId": "du82-icons",
+    "license": "CC0",
+    "copyleft": false,
+    "expected": 13425,
+    "round": 3,
+    "status": "ok",
+    "count": 13905,
+    "styles": [
+      {
+        "id": "bold",
+        "label": "Bold",
+        "group": "solid",
+        "count": 1
+      },
+      {
+        "id": "solid",
+        "label": "Solid",
+        "group": "solid",
+        "count": 13901
+      },
+      {
+        "id": "square",
+        "label": "Square",
+        "group": "line",
+        "count": 3
+      }
+    ],
+    "note": "got 13905 vs research 13425"
+  },
+  "npm__healing-icons": {
+    "key": "npm__healing-icons",
+    "label": "healing-icons",
+    "source": "https://www.npmjs.com/package/healing-icons",
+    "setId": "healing-icons",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 10973,
+    "round": 3,
+    "status": "ok",
+    "count": 10511,
+    "styles": [
+      {
+        "id": "fill",
+        "label": "Fill",
+        "group": "solid",
+        "count": 3505
+      },
+      {
+        "id": "outline",
+        "label": "Outline",
+        "group": "line",
+        "count": 3503
+      },
+      {
+        "id": "solid",
+        "label": "Solid",
+        "group": "solid",
+        "count": 3503
+      }
+    ],
+    "note": "got 10511 vs research 10973"
+  },
+  "npm__@aranghat_icons": {
+    "key": "npm__@aranghat_icons",
+    "label": "@aranghat/icons",
+    "source": "https://www.npmjs.com/package/@aranghat/icons",
+    "setId": "aranghat-icons",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 9886,
+    "round": 3,
+    "status": "ok",
+    "count": 10292,
+    "styles": [
+      {
+        "id": "bold",
+        "label": "Bold",
+        "group": "solid",
+        "count": 1
+      },
+      {
+        "id": "line",
+        "label": "Line",
+        "group": "line",
+        "count": 1
+      },
+      {
+        "id": "solid",
+        "label": "Solid",
+        "group": "solid",
+        "count": 10289
+      },
+      {
+        "id": "square",
+        "label": "Square",
+        "group": "line",
+        "count": 1
+      }
+    ],
+    "note": "got 10292 vs research 9886"
+  },
+  "npm__@puertochenta_icons": {
+    "key": "npm__@puertochenta_icons",
+    "label": "@puertochenta/icons",
+    "source": "https://www.npmjs.com/package/@puertochenta/icons",
+    "setId": "puertochenta-icons",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 8751,
+    "round": 3,
+    "status": "ok",
+    "count": 10516,
+    "styles": [
+      {
+        "id": "bold",
+        "label": "Bold",
+        "group": "solid",
+        "count": 1
+      },
+      {
+        "id": "solid",
+        "label": "Solid",
+        "group": "solid",
+        "count": 10514
+      },
+      {
+        "id": "square",
+        "label": "Square",
+        "group": "line",
+        "count": 1
+      }
+    ],
+    "note": "got 10516 vs research 8751"
+  },
+  "rizonesoft__iodine": {
+    "key": "rizonesoft__iodine",
+    "label": "rizonesoft/iodine",
+    "source": "https://github.com/rizonesoft/iodine",
+    "setId": "rizonesoft-iodine",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 6461,
+    "round": 3,
+    "status": "ok",
+    "count": 17686,
+    "styles": [
+      {
+        "id": "color",
+        "label": "Color",
+        "group": "solid",
+        "count": 1
+      },
+      {
+        "id": "filled",
+        "label": "Filled",
+        "group": "solid",
+        "count": 3732
+      },
+      {
+        "id": "icons",
+        "label": "Icons",
+        "group": "line",
+        "count": 1
+      },
+      {
+        "id": "light",
+        "label": "Light",
+        "group": "line",
+        "count": 1
+      },
+      {
+        "id": "regular",
+        "label": "Regular",
+        "group": "line",
+        "count": 7920
+      },
+      {
+        "id": "solid",
+        "label": "Solid",
+        "group": "solid",
+        "count": 6031
+      }
+    ],
+    "note": "got 17686 vs research 6461"
+  },
+  "npm__glyphora-icon": {
+    "key": "npm__glyphora-icon",
+    "label": "glyphora-icon",
+    "source": "https://www.npmjs.com/package/glyphora-icon",
+    "setId": "glyphora-icon",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 6190,
+    "round": 3,
+    "status": "empty",
+    "count": 0,
+    "note": "no usable SVGs after fetch/filter"
+  },
+  "npm__@pixikit_icons": {
+    "key": "npm__@pixikit_icons",
+    "label": "@pixikit/icons",
+    "source": "https://www.npmjs.com/package/@pixikit/icons",
+    "setId": "pixikit-icons",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 6133,
+    "round": 3,
+    "status": "ok",
+    "count": 3285,
+    "styles": [
+      {
+        "id": "bold",
+        "label": "Bold",
+        "group": "solid",
+        "count": 3
+      },
+      {
+        "id": "line",
+        "label": "Line",
+        "group": "line",
+        "count": 3
+      },
+      {
+        "id": "solid",
+        "label": "Solid",
+        "group": "solid",
+        "count": 3276
+      },
+      {
+        "id": "square",
+        "label": "Square",
+        "group": "line",
+        "count": 3
+      }
+    ],
+    "note": "got 3285 vs research 6133"
+  },
+  "npm__@jannchie_icons-svg": {
+    "key": "npm__@jannchie_icons-svg",
+    "label": "@jannchie/icons-svg",
+    "source": "https://www.npmjs.com/package/@jannchie/icons-svg",
+    "setId": "jannchie-icons-svg",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 5977,
+    "round": 3,
+    "status": "ok",
+    "count": 3195,
+    "styles": [
+      {
+        "id": "line",
+        "label": "All",
+        "group": "line",
+        "count": 3195
+      }
+    ],
+    "note": "got 3195 vs research 5977"
+  },
+  "wunder-ui__wundericons": {
+    "key": "wunder-ui__wundericons",
+    "label": "wunder-ui/wundericons",
+    "source": "https://github.com/wunder-ui/wundericons",
+    "setId": "wunder-ui-wundericons",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 5817,
+    "round": 3,
+    "status": "ok",
+    "count": 6308,
+    "styles": [
+      {
+        "id": "solid",
+        "label": "Solid",
+        "group": "solid",
+        "count": 6307
+      },
+      {
+        "id": "square",
+        "label": "Square",
+        "group": "line",
+        "count": 1
+      }
+    ],
+    "note": "got 6308 vs research 5817"
+  },
+  "h-ibaldo__ibaldo-icons": {
+    "key": "h-ibaldo__ibaldo-icons",
+    "label": "h-ibaldo/ibaldo-icons",
+    "source": "https://github.com/h-ibaldo/ibaldo-icons",
+    "setId": "h-ibaldo-ibaldo-icons",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 5629,
+    "round": 3,
+    "status": "ok",
+    "count": 6325,
+    "styles": [
+      {
+        "id": "line",
+        "label": "All",
+        "group": "line",
+        "count": 6325
+      }
+    ],
+    "note": "got 6325 vs research 5629"
+  },
+  "npm__@notseeyou_icons-svg": {
+    "key": "npm__@notseeyou_icons-svg",
+    "label": "@notseeyou/icons-svg",
+    "source": "https://www.npmjs.com/package/@notseeyou/icons-svg",
+    "setId": "notseeyou-icons-svg",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 5611,
+    "round": 3,
+    "status": "ok",
+    "count": 6334,
+    "styles": [
+      {
+        "id": "duotone",
+        "label": "Duotone",
+        "group": "solid",
+        "count": 2111
+      },
+      {
+        "id": "line",
+        "label": "Line",
+        "group": "line",
+        "count": 2111
+      },
+      {
+        "id": "solid",
+        "label": "Solid",
+        "group": "solid",
+        "count": 2111
+      },
+      {
+        "id": "solid",
+        "label": "Solid",
+        "group": "solid",
+        "count": 1
+      }
+    ],
+    "note": "got 6334 vs research 5611"
+  },
+  "taddicons__icons": {
+    "key": "taddicons__icons",
+    "label": "taddicons/icons",
+    "source": "https://github.com/taddicons/icons",
+    "setId": "taddicons-icons",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 5377,
+    "round": 3,
+    "status": "ok",
+    "count": 31794,
+    "styles": [
+      {
+        "id": "bold",
+        "label": "Bold",
+        "group": "solid",
+        "count": 3
+      },
+      {
+        "id": "outline",
+        "label": "Outline",
+        "group": "line",
+        "count": 15895
+      },
+      {
+        "id": "solid",
+        "label": "Solid",
+        "group": "solid",
+        "count": 15893
+      },
+      {
+        "id": "square",
+        "label": "Square",
+        "group": "solid",
+        "count": 3
+      }
+    ],
+    "note": "got 31794 vs research 5377"
+  },
+  "npm__@dntpncjnsn_rays-icons-svg": {
+    "key": "npm__@dntpncjnsn_rays-icons-svg",
+    "label": "@dntpncjnsn/rays-icons-svg",
+    "source": "https://www.npmjs.com/package/@dntpncjnsn/rays-icons-svg",
+    "setId": "dntpncjnsn-rays-icons-svg",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 4889,
+    "round": 3,
+    "status": "ok",
+    "count": 5598,
+    "styles": [
+      {
+        "id": "bold",
+        "label": "Bold",
+        "group": "solid",
+        "count": 1866
+      },
+      {
+        "id": "light",
+        "label": "Light",
+        "group": "line",
+        "count": 1866
+      },
+      {
+        "id": "regular",
+        "label": "Regular",
+        "group": "line",
+        "count": 1866
+      }
+    ],
+    "note": "got 5598 vs research 4889"
+  },
+  "npm__@nodo-icons_static": {
+    "key": "npm__@nodo-icons_static",
+    "label": "@nodo-icons/static",
+    "source": "https://www.npmjs.com/package/@nodo-icons/static",
+    "setId": "nodo-icons-static",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 4718,
+    "round": 3,
+    "status": "ok",
+    "count": 5000,
+    "styles": [
+      {
+        "id": "line",
+        "label": "All",
+        "group": "line",
+        "count": 5000
+      }
+    ],
+    "note": "got 5000 vs research 4718"
+  },
+  "npm__@kashi-ui_icons": {
+    "key": "npm__@kashi-ui_icons",
+    "label": "@kashi-ui/icons",
+    "source": "https://www.npmjs.com/package/@kashi-ui/icons",
+    "setId": "kashi-ui-icons",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 4208,
+    "round": 3,
+    "status": "ok",
+    "count": 56704,
+    "styles": [
+      {
+        "id": "bold",
+        "label": "Bold",
+        "group": "solid",
+        "count": 13201
+      },
+      {
+        "id": "broken",
+        "label": "Broken",
+        "group": "line",
+        "count": 10508
+      },
+      {
+        "id": "bulk",
+        "label": "Bulk",
+        "group": "solid",
+        "count": 10599
+      },
+      {
+        "id": "solid",
+        "label": "Solid",
+        "group": "solid",
+        "count": 14998
+      },
+      {
+        "id": "square",
+        "label": "Square",
+        "group": "line",
+        "count": 2
+      },
+      {
+        "id": "two-tone",
+        "label": "Two Tone",
+        "group": "line",
+        "count": 7396
+      }
+    ],
+    "note": "got 56704 vs research 4208"
+  },
+  "designreset__seadragon-icons": {
+    "key": "designreset__seadragon-icons",
+    "label": "designreset/seadragon-icons",
+    "source": "https://github.com/designreset/seadragon-icons",
+    "setId": "designreset-seadragon-icons",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 4128,
+    "round": 3,
+    "status": "ok",
+    "count": 2136,
+    "styles": [
+      {
+        "id": "bold",
+        "label": "Bold",
+        "group": "solid",
+        "count": 2
+      },
+      {
+        "id": "solid",
+        "label": "Solid",
+        "group": "solid",
+        "count": 2134
+      }
+    ],
+    "note": "got 2136 vs research 4128"
+  },
+  "cultconsult__oco-icons": {
+    "key": "cultconsult__oco-icons",
+    "label": "cultconsult/oco-icons",
+    "source": "https://github.com/cultconsult/oco-icons",
+    "setId": "cultconsult-oco-icons",
+    "license": "CC-BY",
+    "copyleft": false,
+    "attribution": "https://github.com/cultconsult/oco-icons",
+    "expected": 3981,
+    "round": 3,
+    "status": "ok",
+    "count": 2716,
+    "styles": [
+      {
+        "id": "solid",
+        "label": "Solid",
+        "group": "solid",
+        "count": 2715
+      },
+      {
+        "id": "square",
+        "label": "Square",
+        "group": "line",
+        "count": 1
+      }
+    ],
+    "note": "got 2716 vs research 3981"
+  },
+  "andaja__gentleface-icons": {
+    "key": "andaja__gentleface-icons",
+    "label": "andaja/gentleface-icons",
+    "source": "https://github.com/andaja/gentleface-icons",
+    "setId": "andaja-gentleface-icons",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 3818,
+    "round": 3,
+    "status": "ok",
+    "count": 4050,
+    "styles": [
+      {
+        "id": "bold",
+        "label": "Bold",
+        "group": "solid",
+        "count": 6
+      },
+      {
+        "id": "line",
+        "label": "Line",
+        "group": "line",
+        "count": 6
+      },
+      {
+        "id": "solid",
+        "label": "Solid",
+        "group": "solid",
+        "count": 4032
+      },
+      {
+        "id": "square",
+        "label": "Square",
+        "group": "solid",
+        "count": 6
+      }
+    ],
+    "note": "got 4050 vs research 3818"
+  },
+  "hairline-ui__hairline-icons": {
+    "key": "hairline-ui__hairline-icons",
+    "label": "hairline-ui/hairline-icons",
+    "source": "https://github.com/hairline-ui/hairline-icons",
+    "setId": "hairline-ui-hairline-icons",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 3716,
+    "round": 3,
+    "status": "ok",
+    "count": 4800,
+    "styles": [
+      {
+        "id": "16",
+        "label": "16",
+        "group": "line",
+        "count": 2400
+      },
+      {
+        "id": "solid",
+        "label": "Solid",
+        "group": "solid",
+        "count": 2400
+      }
+    ],
+    "note": "got 4800 vs research 3716"
+  },
+  "npm__kubai-icons-static": {
+    "key": "npm__kubai-icons-static",
+    "label": "kubai-icons-static",
+    "source": "https://www.npmjs.com/package/kubai-icons-static",
+    "setId": "kubai-icons-static",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 3490,
+    "round": 3,
+    "status": "ok",
+    "count": 3168,
+    "styles": [
+      {
+        "id": "solid",
+        "label": "Icons",
+        "group": "solid",
+        "count": 3168
+      }
+    ],
+    "note": "got 3168 vs research 3490"
+  },
+  "lezneve__entiny-icons": {
+    "key": "lezneve__entiny-icons",
+    "label": "lezneve/entiny-icons",
+    "source": "https://github.com/lezneve/entiny-icons",
+    "setId": "lezneve-entiny-icons",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 3255,
+    "round": 3,
+    "status": "ok",
+    "count": 3501,
+    "styles": [
+      {
+        "id": "line",
+        "label": "All",
+        "group": "line",
+        "count": 3501
+      }
+    ],
+    "note": "got 3501 vs research 3255"
+  },
+  "oyasimuiux__glibiq-community": {
+    "key": "oyasimuiux__glibiq-community",
+    "label": "oyasimuiux/glibiq-community",
+    "source": "https://github.com/oyasimuiux/glibiq-community",
+    "setId": "oyasimuiux-glibiq-community",
+    "license": "CC-BY-4.0",
+    "copyleft": false,
+    "attribution": "https://github.com/oyasimuiux/glibiq-community",
+    "expected": 3150,
+    "round": 3,
+    "status": "ok",
+    "count": 3441,
+    "styles": [
+      {
+        "id": "line",
+        "label": "All",
+        "group": "line",
+        "count": 3441
+      }
+    ],
+    "note": "got 3441 vs research 3150"
+  },
+  "fos-icons__fos-icons": {
+    "key": "fos-icons__fos-icons",
+    "label": "fos-icons/fos-icons",
+    "source": "https://github.com/fos-icons/fos-icons",
+    "setId": "fos-icons-fos-icons",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 3017,
+    "round": 3,
+    "status": "ok",
+    "count": 8373,
+    "styles": [
+      {
+        "id": "bold",
+        "label": "Bold",
+        "group": "solid",
+        "count": 1
+      },
+      {
+        "id": "filled",
+        "label": "Filled",
+        "group": "solid",
+        "count": 2883
+      },
+      {
+        "id": "regular",
+        "label": "Regular",
+        "group": "line",
+        "count": 2883
+      },
+      {
+        "id": "solid",
+        "label": "Solid",
+        "group": "solid",
+        "count": 2605
+      },
+      {
+        "id": "square",
+        "label": "Square",
+        "group": "line",
+        "count": 1
+      }
+    ],
+    "note": "got 8373 vs research 3017"
+  },
+  "lumioui__lumioui": {
+    "key": "lumioui__lumioui",
+    "label": "lumioui/lumioui",
+    "source": "https://github.com/lumioui/lumioui",
+    "setId": "lumioui-lumioui",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 2767,
+    "round": 3,
+    "status": "ok",
+    "count": 3074,
+    "styles": [
+      {
+        "id": "bold",
+        "label": "Bold",
+        "group": "solid",
+        "count": 2
+      },
+      {
+        "id": "solid",
+        "label": "Solid",
+        "group": "solid",
+        "count": 3070
+      },
+      {
+        "id": "square",
+        "label": "Square",
+        "group": "line",
+        "count": 2
+      }
+    ],
+    "note": "got 3074 vs research 2767"
+  },
+  "npm__@ninicons_core": {
+    "key": "npm__@ninicons_core",
+    "label": "@ninicons/core",
+    "source": "https://www.npmjs.com/package/@ninicons/core",
+    "setId": "ninicons-core",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 2745,
+    "round": 3,
+    "status": "ok",
+    "count": 20804,
+    "styles": [
+      {
+        "id": "bold",
+        "label": "Bold",
+        "group": "solid",
+        "count": 2972
+      },
+      {
+        "id": "duotone",
+        "label": "Duotone",
+        "group": "solid",
+        "count": 2972
+      },
+      {
+        "id": "fill",
+        "label": "Fill",
+        "group": "solid",
+        "count": 2972
+      },
+      {
+        "id": "light",
+        "label": "Light",
+        "group": "line",
+        "count": 2972
+      },
+      {
+        "id": "regular",
+        "label": "Regular",
+        "group": "line",
+        "count": 2972
+      },
+      {
+        "id": "solid",
+        "label": "Solid",
+        "group": "solid",
+        "count": 2971
+      },
+      {
+        "id": "square",
+        "label": "Square",
+        "group": "line",
+        "count": 1
+      },
+      {
+        "id": "thin",
+        "label": "Thin",
+        "group": "line",
+        "count": 2972
+      }
+    ],
+    "note": "got 20804 vs research 2745"
+  },
+  "novissium__kanso-icons": {
+    "key": "novissium__kanso-icons",
+    "label": "novissium/kanso-icons",
+    "source": "https://github.com/Novissium/kanso-icons",
+    "setId": "novissium-kanso-icons",
+    "license": "CC-BY-4.0",
+    "copyleft": false,
+    "attribution": "https://github.com/Novissium/kanso-icons",
+    "expected": 2455,
+    "round": 3,
+    "status": "ok",
+    "count": 2542,
+    "styles": [
+      {
+        "id": "bold",
+        "label": "Bold",
+        "group": "solid",
+        "count": 1
+      },
+      {
+        "id": "solid",
+        "label": "Solid",
+        "group": "solid",
+        "count": 2540
+      },
+      {
+        "id": "square",
+        "label": "Square",
+        "group": "line",
+        "count": 1
+      }
+    ],
+    "note": "got 2542 vs research 2455"
+  },
+  "icondots__icons.dots.to": {
+    "key": "icondots__icons.dots.to",
+    "label": "icondots/icons.dots.to",
+    "source": "https://github.com/icondots/icons.dots.to",
+    "setId": "icondots-icons-dots-to",
+    "license": "CC0",
+    "copyleft": false,
+    "expected": 2350,
+    "round": 3,
+    "status": "ok",
+    "count": 2500,
+    "styles": [
+      {
+        "id": "line",
+        "label": "All",
+        "group": "line",
+        "count": 2500
+      }
+    ],
+    "note": "got 2500 vs research 2350"
+  },
+  "npm__@takazudo_zudo-icons": {
+    "key": "npm__@takazudo_zudo-icons",
+    "label": "@takazudo/zudo-icons",
+    "source": "https://www.npmjs.com/package/@takazudo/zudo-icons",
+    "setId": "takazudo-zudo-icons",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 2122,
+    "round": 3,
+    "status": "ok",
+    "count": 240,
+    "styles": [
+      {
+        "id": "solid",
+        "label": "Icons",
+        "group": "solid",
+        "count": 240
+      }
+    ],
+    "note": "got 240 vs research 2122"
+  },
+  "npm__penwobble": {
+    "key": "npm__penwobble",
+    "label": "penwobble",
+    "source": "https://www.npmjs.com/package/penwobble",
+    "setId": "penwobble",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 2022,
+    "round": 3,
+    "status": "ok",
+    "count": 1013,
+    "styles": [
+      {
+        "id": "solid",
+        "label": "Icons",
+        "group": "solid",
+        "count": 1013
+      }
+    ],
+    "note": "got 1013 vs research 2022"
+  },
+  "tier17__assetdrawer-icons": {
+    "key": "tier17__assetdrawer-icons",
+    "label": "tier17/assetdrawer-icons",
+    "source": "https://github.com/tier17/assetdrawer-icons",
+    "setId": "tier17-assetdrawer-icons",
+    "license": "CC-BY",
+    "copyleft": false,
+    "attribution": "https://github.com/tier17/assetdrawer-icons",
+    "expected": 1928,
+    "round": 3,
+    "status": "ok",
+    "count": 5056,
+    "styles": [
+      {
+        "id": "bold",
+        "label": "Bold",
+        "group": "solid",
+        "count": 1
+      },
+      {
+        "id": "solid",
+        "label": "Solid",
+        "group": "solid",
+        "count": 5055
+      }
+    ],
+    "note": "got 5056 vs research 1928"
+  },
+  "npm__noci-icons": {
+    "key": "npm__noci-icons",
+    "label": "noci-icons",
+    "source": "https://www.npmjs.com/package/noci-icons",
+    "setId": "noci-icons",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 1860,
+    "round": 3,
+    "status": "ok",
+    "count": 6300,
+    "styles": [
+      {
+        "id": "16",
+        "label": "16",
+        "group": "line",
+        "count": 2100
+      },
+      {
+        "id": "24",
+        "label": "24",
+        "group": "line",
+        "count": 2100
+      },
+      {
+        "id": "48",
+        "label": "48",
+        "group": "line",
+        "count": 2100
+      }
+    ],
+    "note": "got 6300 vs research 1860"
+  },
+  "mrigankad__nib-icons": {
+    "key": "mrigankad__nib-icons",
+    "label": "mrigankad/nib-icons",
+    "source": "https://github.com/mrigankad/nib-icons",
+    "setId": "mrigankad-nib-icons",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 1826,
+    "round": 3,
+    "status": "ok",
+    "count": 2196,
+    "styles": [
+      {
+        "id": "line",
+        "label": "All",
+        "group": "line",
+        "count": 2196
+      }
+    ],
+    "note": "got 2196 vs research 1826"
+  },
+  "dokedu__icons": {
+    "key": "dokedu__icons",
+    "label": "dokedu/icons",
+    "source": "https://github.com/dokedu/icons",
+    "setId": "dokedu-icons",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 1787,
+    "round": 3,
+    "status": "ok",
+    "count": 2078,
+    "styles": [
+      {
+        "id": "line",
+        "label": "All",
+        "group": "line",
+        "count": 2078
+      }
+    ],
+    "note": "got 2078 vs research 1787"
+  },
+  "iclectic__gridline-icons": {
+    "key": "iclectic__gridline-icons",
+    "label": "iclectic/gridline-icons",
+    "source": "https://github.com/iclectic/gridline-icons",
+    "setId": "iclectic-gridline-icons",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 1554,
+    "round": 3,
+    "status": "ok",
+    "count": 1774,
+    "styles": [
+      {
+        "id": "duotone",
+        "label": "Duotone",
+        "group": "solid",
+        "count": 543
+      },
+      {
+        "id": "line",
+        "label": "Line",
+        "group": "line",
+        "count": 688
+      },
+      {
+        "id": "solid",
+        "label": "Solid",
+        "group": "solid",
+        "count": 543
+      }
+    ],
+    "note": "got 1774 vs research 1554"
+  },
+  "atn-d__kvaesitso-icons": {
+    "key": "atn-d__kvaesitso-icons",
+    "label": "atn-d/kvaesitso-icons",
+    "source": "https://github.com/atn-d/kvaesitso-icons",
+    "setId": "atn-d-kvaesitso-icons",
+    "license": "Apache-2.0",
+    "copyleft": false,
+    "expected": 1462,
+    "round": 3,
+    "status": "ok",
+    "count": 1509,
+    "styles": [
+      {
+        "id": "line",
+        "label": "All",
+        "group": "line",
+        "count": 1509
+      }
+    ],
+    "note": "got 1509 vs research 1462"
+  },
+  "seaham0606__some-icons-cdn": {
+    "key": "seaham0606__some-icons-cdn",
+    "label": "seaham0606/some-icons-cdn",
+    "source": "https://github.com/seaham0606/some-icons-cdn",
+    "setId": "seaham0606-some-icons-cdn",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 1345,
+    "round": 3,
+    "status": "ok",
+    "count": 895,
+    "styles": [
+      {
+        "id": "solid",
+        "label": "Icons",
+        "group": "solid",
+        "count": 895
+      }
+    ],
+    "note": "got 895 vs research 1345"
+  },
+  "pictarel__icons": {
+    "key": "pictarel__icons",
+    "label": "pictarel/icons",
+    "source": "https://github.com/pictarel/icons",
+    "setId": "pictarel-icons",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 1156,
+    "round": 3,
+    "status": "ok",
+    "count": 1250,
+    "styles": [
+      {
+        "id": "line",
+        "label": "All",
+        "group": "line",
+        "count": 1250
+      }
+    ],
+    "note": "got 1250 vs research 1156"
+  },
+  "datadropex__dropx-icons": {
+    "key": "datadropex__dropx-icons",
+    "label": "datadropex/dropx-icons",
+    "source": "https://github.com/datadropex/dropx-icons",
+    "setId": "datadropex-dropx-icons",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 1138,
+    "round": 3,
+    "status": "ok",
+    "count": 1500,
+    "styles": [
+      {
+        "id": "duotone",
+        "label": "Duotone",
+        "group": "solid",
+        "count": 500
+      },
+      {
+        "id": "outline",
+        "label": "Outline",
+        "group": "line",
+        "count": 500
+      },
+      {
+        "id": "solid",
+        "label": "Solid",
+        "group": "solid",
+        "count": 500
+      }
+    ],
+    "note": "got 1500 vs research 1138"
+  },
+  "nevertoday__xxd-icons": {
+    "key": "nevertoday__xxd-icons",
+    "label": "nevertoday/xxd-icons",
+    "source": "https://github.com/nevertoday/xxd-icons",
+    "setId": "nevertoday-xxd-icons",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 1128,
+    "round": 3,
+    "status": "ok",
+    "count": 1356,
+    "styles": [
+      {
+        "id": "bold",
+        "label": "Bold",
+        "group": "solid",
+        "count": 1
+      },
+      {
+        "id": "solid",
+        "label": "Solid",
+        "group": "solid",
+        "count": 1354
+      },
+      {
+        "id": "square",
+        "label": "Square",
+        "group": "line",
+        "count": 1
+      }
+    ],
+    "note": "got 1356 vs research 1128"
+  },
+  "icenux__hand-written-icons": {
+    "key": "icenux__hand-written-icons",
+    "label": "icenux/hand-written-icons",
+    "source": "https://github.com/icenux/hand-written-icons",
+    "setId": "icenux-hand-written-icons",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 1027,
+    "round": 3,
+    "status": "ok",
+    "count": 1791,
+    "styles": [
+      {
+        "id": "bold",
+        "label": "Bold",
+        "group": "solid",
+        "count": 1
+      },
+      {
+        "id": "solid",
+        "label": "Solid",
+        "group": "solid",
+        "count": 1789
+      },
+      {
+        "id": "square",
+        "label": "Square",
+        "group": "line",
+        "count": 1
+      }
+    ],
+    "note": "got 1791 vs research 1027"
+  },
+  "chloevpin__yallo": {
+    "key": "chloevpin__yallo",
+    "label": "chloevpin/yallo",
+    "source": "https://github.com/chloevpin/yallo",
+    "setId": "chloevpin-yallo",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 886,
+    "round": 3,
+    "status": "ok",
+    "count": 996,
+    "styles": [
+      {
+        "id": "bold",
+        "label": "Bold",
+        "group": "solid",
+        "count": 332
+      },
+      {
+        "id": "light",
+        "label": "Light",
+        "group": "line",
+        "count": 332
+      },
+      {
+        "id": "regular",
+        "label": "Regular",
+        "group": "line",
+        "count": 332
+      }
+    ],
+    "note": "got 996 vs research 886"
+  },
+  "waifucave__icons": {
+    "key": "waifucave__icons",
+    "label": "waifucave/icons",
+    "source": "https://github.com/waifucave/icons",
+    "setId": "waifucave-icons",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 864,
+    "round": 3,
+    "status": "ok",
+    "count": 1008,
+    "styles": [
+      {
+        "id": "line",
+        "label": "All",
+        "group": "line",
+        "count": 1008
+      }
+    ],
+    "note": "got 1008 vs research 864"
+  },
+  "hoanghuilinh__healing-icons": {
+    "key": "hoanghuilinh__healing-icons",
+    "label": "hoanghuilinh/healing-icons",
+    "source": "https://github.com/hoanghuilinh/healing-icons",
+    "setId": "hoanghuilinh-healing-icons",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 819,
+    "round": 3,
+    "status": "ok",
+    "count": 3503,
+    "styles": [
+      {
+        "id": "fill",
+        "label": "Fill",
+        "group": "solid",
+        "count": 1
+      },
+      {
+        "id": "solid",
+        "label": "Solid",
+        "group": "solid",
+        "count": 3502
+      }
+    ],
+    "note": "got 3503 vs research 819"
+  },
+  "npm__@vokril_icons": {
+    "key": "npm__@vokril_icons",
+    "label": "@vokril/icons",
+    "source": "https://www.npmjs.com/package/@vokril/icons",
+    "setId": "vokril-icons",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 783,
+    "round": 3,
+    "status": "ok",
+    "count": 1052,
+    "styles": [
+      {
+        "id": "line",
+        "label": "All",
+        "group": "line",
+        "count": 1052
+      }
+    ],
+    "note": "got 1052 vs research 783"
+  },
+  "i4nl4rs0n__lithos-icons": {
+    "key": "i4nl4rs0n__lithos-icons",
+    "label": "i4nl4rs0n/lithos-icons",
+    "source": "https://github.com/i4nl4rs0n/lithos-icons",
+    "setId": "i4nl4rs0n-lithos-icons",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 708,
+    "round": 3,
+    "status": "ok",
+    "count": 31,
+    "styles": [
+      {
+        "id": "solid",
+        "label": "Icons",
+        "group": "solid",
+        "count": 31
+      }
+    ],
+    "note": "got 31 vs research 708"
+  },
+  "npm__@betaversion_icons": {
+    "key": "npm__@betaversion_icons",
+    "label": "@betaversion/icons",
+    "source": "https://www.npmjs.com/package/@betaversion/icons",
+    "setId": "betaversion-icons",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 609,
+    "round": 3,
+    "status": "ok",
+    "count": 968,
+    "styles": [
+      {
+        "id": "solid",
+        "label": "Icons",
+        "group": "solid",
+        "count": 968
+      }
+    ],
+    "note": "got 968 vs research 609"
+  },
+  "abhishekshankr__vectra-icons": {
+    "key": "abhishekshankr__vectra-icons",
+    "label": "abhishekshankr/vectra-icons",
+    "source": "https://github.com/abhishekshankr/vectra-icons",
+    "setId": "abhishekshankr-vectra-icons",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 550,
+    "round": 3,
+    "status": "ok",
+    "count": 626,
+    "styles": [
+      {
+        "id": "fill",
+        "label": "Fill",
+        "group": "solid",
+        "count": 313
+      },
+      {
+        "id": "solid",
+        "label": "Solid",
+        "group": "solid",
+        "count": 313
+      }
+    ],
+    "note": "got 626 vs research 550"
+  },
+  "tangfanovo__fanfan-icons": {
+    "key": "tangfanovo__fanfan-icons",
+    "label": "tangfanovo/fanfan-icons",
+    "source": "https://github.com/tangfanovo/fanfan-icons",
+    "setId": "tangfanovo-fanfan-icons",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 516,
+    "round": 3,
+    "status": "ok",
+    "count": 1090,
+    "styles": [
+      {
+        "id": "bold",
+        "label": "Bold",
+        "group": "solid",
+        "count": 3
+      },
+      {
+        "id": "solid",
+        "label": "Solid",
+        "group": "solid",
+        "count": 543
+      },
+      {
+        "id": "thin",
+        "label": "Thin",
+        "group": "line",
+        "count": 544
+      }
+    ],
+    "note": "got 1090 vs research 516"
+  },
+  "egdmte__avarcon": {
+    "key": "egdmte__avarcon",
+    "label": "egdmte/avarcon",
+    "source": "https://github.com/egdmte/avarcon",
+    "setId": "egdmte-avarcon",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 477,
+    "round": 3,
+    "status": "ok",
+    "count": 557,
+    "styles": [
+      {
+        "id": "line",
+        "label": "All",
+        "group": "line",
+        "count": 557
+      }
+    ],
+    "note": "got 557 vs research 477"
+  },
+  "abhaystd__react-icons-cloud": {
+    "key": "abhaystd__react-icons-cloud",
+    "label": "abhaystd/react-icons-cloud",
+    "source": "https://github.com/abhaystd/react-icons-cloud",
+    "setId": "abhaystd-react-icons-cloud",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 458,
+    "round": 3,
+    "status": "ok",
+    "count": 527,
+    "styles": [
+      {
+        "id": "solid",
+        "label": "Icons",
+        "group": "solid",
+        "count": 527
+      }
+    ],
+    "note": "got 527 vs research 458"
+  },
+  "wrong-nebula__nen-icons": {
+    "key": "wrong-nebula__nen-icons",
+    "label": "wrong-nebula/nen-icons",
+    "source": "https://github.com/wrong-nebula/nen-icons",
+    "setId": "wrong-nebula-nen-icons",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 440,
+    "round": 3,
+    "status": "ok",
+    "count": 256,
+    "styles": [
+      {
+        "id": "line",
+        "label": "All",
+        "group": "line",
+        "count": 256
+      }
+    ],
+    "note": "got 256 vs research 440"
+  },
+  "adevinta__polaris-web-icons": {
+    "key": "adevinta__polaris-web-icons",
+    "label": "adevinta/polaris-web-icons",
+    "source": "https://github.com/adevinta/polaris-web-icons",
+    "setId": "adevinta-polaris-web-icons",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 421,
+    "round": 3,
+    "status": "ok",
+    "count": 485,
+    "styles": [
+      {
+        "id": "solid",
+        "label": "Icons",
+        "group": "solid",
+        "count": 485
+      }
+    ],
+    "note": "got 485 vs research 421"
+  },
+  "davidwallacesadler__pixelspindle": {
+    "key": "davidwallacesadler__pixelspindle",
+    "label": "davidwallacesadler/pixelspindle",
+    "source": "https://github.com/davidwallacesadler/pixelspindle",
+    "setId": "davidwallacesadler-pixelspindle",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 411,
+    "round": 3,
+    "status": "ok",
+    "count": 509,
+    "styles": [
+      {
+        "id": "solid",
+        "label": "Icons",
+        "group": "solid",
+        "count": 509
+      }
+    ],
+    "note": "got 509 vs research 411"
+  },
+  "npm__@joshiminh_snack-design-icons": {
+    "key": "npm__@joshiminh_snack-design-icons",
+    "label": "@joshiminh/snack-design-icons",
+    "source": "https://www.npmjs.com/package/@joshiminh/snack-design-icons",
+    "setId": "joshiminh-snack-design-icons",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 401,
+    "round": 3,
+    "status": "ok",
+    "count": 578,
+    "styles": [
+      {
+        "id": "solid",
+        "label": "Icons",
+        "group": "solid",
+        "count": 578
+      }
+    ],
+    "note": "got 578 vs research 401"
+  },
+  "lyfiiu__notion-glass-icons": {
+    "key": "lyfiiu__notion-glass-icons",
+    "label": "lyfiiu/notion-glass-icons",
+    "source": "https://github.com/lyfiiu/notion-glass-icons",
+    "setId": "lyfiiu-notion-glass-icons",
+    "license": "CC-BY-SA",
+    "copyleft": true,
+    "expected": 357,
+    "round": 3,
+    "status": "ok",
+    "count": 400,
+    "styles": [
+      {
+        "id": "line",
+        "label": "All",
+        "group": "line",
+        "count": 400
+      }
+    ],
+    "note": "got 400 vs research 357"
+  },
+  "sensingclues__icons": {
+    "key": "sensingclues__icons",
+    "label": "sensingclues/icons",
+    "source": "https://github.com/sensingclues/icons",
+    "setId": "sensingclues-icons",
+    "license": "GPL-3.0",
+    "copyleft": true,
+    "expected": 339,
+    "round": 3,
+    "status": "skipped",
+    "count": 0,
+    "note": "LICENSE/package declares non-redistributable or NC terms"
+  },
+  "carsonhung__gamifiedui": {
+    "key": "carsonhung__gamifiedui",
+    "label": "carsonhung/gamifiedui",
+    "source": "https://github.com/carsonhung/gamifiedui",
+    "setId": "carsonhung-gamifiedui",
+    "license": "Apache-2.0",
+    "copyleft": false,
+    "expected": 319,
+    "round": 3,
+    "status": "ok",
+    "count": 398,
+    "styles": [
+      {
+        "id": "solid",
+        "label": "Icons",
+        "group": "solid",
+        "count": 398
+      }
+    ],
+    "note": "got 398 vs research 319"
+  },
+  "gitlab__sgdf__projets-benevoles__font-picto-sgdf": {
+    "key": "gitlab__sgdf__projets-benevoles__font-picto-sgdf",
+    "label": "gitlab:sgdf/projets-benevoles/font-picto-sgdf",
+    "source": "https://gitlab.com/sgdf/projets-benevoles/font-picto-sgdf",
+    "setId": "gitlab-sgdf-projets-benevoles-font-picto-sgdf",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 271,
+    "round": 3,
+    "status": "ok",
+    "count": 277,
+    "styles": [
+      {
+        "id": "line",
+        "label": "All",
+        "group": "line",
+        "count": 277
+      }
+    ],
+    "note": "got 277 vs research 271"
+  },
+  "gitlab__justcharles__hiato-icons": {
+    "key": "gitlab__justcharles__hiato-icons",
+    "label": "gitlab:justcharles/hiato-icons",
+    "source": "https://gitlab.com/justcharles/hiato-icons",
+    "setId": "gitlab-justcharles-hiato-icons",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 266,
+    "round": 3,
+    "status": "ok",
+    "count": 903,
+    "styles": [
+      {
+        "id": "bold",
+        "label": "Bold",
+        "group": "solid",
+        "count": 300
+      },
+      {
+        "id": "light",
+        "label": "Light",
+        "group": "line",
+        "count": 300
+      },
+      {
+        "id": "regular",
+        "label": "Regular",
+        "group": "line",
+        "count": 300
+      },
+      {
+        "id": "solid",
+        "label": "Solid",
+        "group": "solid",
+        "count": 3
+      }
+    ],
+    "note": "got 903 vs research 266"
+  },
+  "npm__hand-written-icons": {
+    "key": "npm__hand-written-icons",
+    "label": "hand-written-icons",
+    "source": "https://www.npmjs.com/package/hand-written-icons",
+    "setId": "hand-written-icons",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 266,
+    "round": 3,
+    "status": "ok",
+    "count": 273,
+    "styles": [
+      {
+        "id": "bold",
+        "label": "Bold",
+        "group": "solid",
+        "count": 1
+      },
+      {
+        "id": "solid",
+        "label": "Solid",
+        "group": "solid",
+        "count": 271
+      },
+      {
+        "id": "square",
+        "label": "Square",
+        "group": "line",
+        "count": 1
+      }
+    ],
+    "note": "got 273 vs research 266"
+  },
+  "jackduffield__tabletop-icons": {
+    "key": "jackduffield__tabletop-icons",
+    "label": "jackduffield/tabletop-icons",
+    "source": "https://github.com/jackduffield/tabletop-icons",
+    "setId": "jackduffield-tabletop-icons",
+    "license": "CC-BY",
+    "copyleft": false,
+    "attribution": "https://github.com/jackduffield/tabletop-icons",
+    "expected": 265,
+    "round": 3,
+    "status": "ok",
+    "count": 266,
+    "styles": [
+      {
+        "id": "line",
+        "label": "All",
+        "group": "line",
+        "count": 266
+      }
+    ],
+    "note": "got 266 vs research 265"
+  },
+  "christianvirgiltorres__knick-icons": {
+    "key": "christianvirgiltorres__knick-icons",
+    "label": "christianvirgiltorres/knick-icons",
+    "source": "https://github.com/christianvirgiltorres/knick-icons",
+    "setId": "christianvirgiltorres-knick-icons",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 262,
+    "round": 3,
+    "status": "ok",
+    "count": 345,
+    "styles": [
+      {
+        "id": "solid",
+        "label": "Icons",
+        "group": "solid",
+        "count": 345
+      }
+    ],
+    "note": "got 345 vs research 262"
+  },
+  "npm__soft-frosted-icons": {
+    "key": "npm__soft-frosted-icons",
+    "label": "soft-frosted-icons",
+    "source": "https://www.npmjs.com/package/soft-frosted-icons",
+    "setId": "soft-frosted-icons",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 244,
+    "round": 3,
+    "status": "ok",
+    "count": 272,
+    "styles": [
+      {
+        "id": "outline",
+        "label": "Outline",
+        "group": "line",
+        "count": 136
+      },
+      {
+        "id": "solid",
+        "label": "Solid",
+        "group": "solid",
+        "count": 136
+      }
+    ],
+    "note": "got 272 vs research 244"
+  },
+  "theasaf__nutrifit-icons": {
+    "key": "theasaf__nutrifit-icons",
+    "label": "theasaf/nutrifit-icons",
+    "source": "https://github.com/theasaf/nutrifit-icons",
+    "setId": "theasaf-nutrifit-icons",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 242,
+    "round": 3,
+    "status": "ok",
+    "count": 201,
+    "styles": [
+      {
+        "id": "solid",
+        "label": "Icons",
+        "group": "solid",
+        "count": 201
+      }
+    ],
+    "note": "got 201 vs research 242"
+  },
+  "colony-care__lab-icons": {
+    "key": "colony-care__lab-icons",
+    "label": "colony-care/lab-icons",
+    "source": "https://github.com/colony-care/lab-icons",
+    "setId": "colony-care-lab-icons",
+    "license": "CC0",
+    "copyleft": false,
+    "expected": 240,
+    "round": 3,
+    "status": "ok",
+    "count": 295,
+    "styles": [
+      {
+        "id": "duotone",
+        "label": "Duotone",
+        "group": "solid",
+        "count": 63
+      },
+      {
+        "id": "outline",
+        "label": "Outline",
+        "group": "line",
+        "count": 63
+      },
+      {
+        "id": "solid",
+        "label": "Solid",
+        "group": "solid",
+        "count": 106
+      },
+      {
+        "id": "solid",
+        "label": "Solid",
+        "group": "solid",
+        "count": 63
+      }
+    ],
+    "note": "got 295 vs research 240"
+  },
+  "goloto__fo76-icons": {
+    "key": "goloto__fo76-icons",
+    "label": "goloto/fo76-icons",
+    "source": "https://github.com/goloto/fo76-icons",
+    "setId": "goloto-fo76-icons",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 236,
+    "round": 3,
+    "status": "ok",
+    "count": 460,
+    "styles": [
+      {
+        "id": "bulk",
+        "label": "Bulk",
+        "group": "solid",
+        "count": 1
+      },
+      {
+        "id": "solid",
+        "label": "Solid",
+        "group": "solid",
+        "count": 459
+      }
+    ],
+    "note": "got 460 vs research 236"
+  },
+  "devonchain101__openspace-icons": {
+    "key": "devonchain101__openspace-icons",
+    "label": "devonchain101/openspace-icons",
+    "source": "https://github.com/devonchain101/openspace-icons",
+    "setId": "devonchain101-openspace-icons",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 230,
+    "round": 3,
+    "status": "ok",
+    "count": 303,
+    "styles": [
+      {
+        "id": "solid",
+        "label": "Icons",
+        "group": "solid",
+        "count": 303
+      }
+    ],
+    "note": "got 303 vs research 230"
+  },
+  "clear2x__opmio-market": {
+    "key": "clear2x__opmio-market",
+    "label": "clear2x/opmio-market",
+    "source": "https://github.com/clear2x/opmio-market",
+    "setId": "clear2x-opmio-market",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 225,
+    "round": 3,
+    "status": "ok",
+    "count": 235,
+    "styles": [
+      {
+        "id": "line",
+        "label": "All",
+        "group": "line",
+        "count": 235
+      }
+    ],
+    "note": "got 235 vs research 225"
+  },
+  "gabrivinaigit__ki-icons": {
+    "key": "gabrivinaigit__ki-icons",
+    "label": "gabrivinaigit/ki-icons",
+    "source": "https://github.com/gabrivinaigit/ki-icons",
+    "setId": "gabrivinaigit-ki-icons",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 210,
+    "round": 3,
+    "status": "ok",
+    "count": 223,
+    "styles": [
+      {
+        "id": "solid",
+        "label": "Icons",
+        "group": "solid",
+        "count": 223
+      }
+    ],
+    "note": "got 223 vs research 210"
+  },
+  "taselo__taselo-icons": {
+    "key": "taselo__taselo-icons",
+    "label": "taselo/taselo-icons",
+    "source": "https://github.com/taselo/taselo-icons",
+    "setId": "taselo-taselo-icons",
+    "license": "GPL-2.0",
+    "copyleft": true,
+    "expected": 189,
+    "round": 3,
+    "status": "skipped",
+    "count": 0,
+    "note": "LICENSE/package declares non-redistributable or NC terms"
+  },
+  "nureddinhaji__islamicons": {
+    "key": "nureddinhaji__islamicons",
+    "label": "nureddinhaji/islamicons",
+    "source": "https://github.com/nureddinhaji/islamicons",
+    "setId": "nureddinhaji-islamicons",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 184,
+    "round": 3,
+    "status": "ok",
+    "count": 264,
+    "styles": [
+      {
+        "id": "line",
+        "label": "All",
+        "group": "line",
+        "count": 264
+      }
+    ],
+    "note": "got 264 vs research 184"
+  },
+  "sturlen__elderberry-inn-icons": {
+    "key": "sturlen__elderberry-inn-icons",
+    "label": "sturlen/elderberry-inn-icons",
+    "source": "https://github.com/sturlen/elderberry-inn-icons",
+    "setId": "sturlen-elderberry-inn-icons",
+    "license": "CC0",
+    "copyleft": false,
+    "expected": 179,
+    "round": 3,
+    "status": "ok",
+    "count": 193,
+    "styles": [
+      {
+        "id": "solid",
+        "label": "Icons",
+        "group": "solid",
+        "count": 193
+      }
+    ],
+    "note": "got 193 vs research 179"
+  },
+  "cristonj__shared-icons": {
+    "key": "cristonj__shared-icons",
+    "label": "cristonj/shared-icons",
+    "source": "https://github.com/cristonj/shared-icons",
+    "setId": "cristonj-shared-icons",
+    "license": "CC-BY-4.0",
+    "copyleft": false,
+    "attribution": "https://github.com/cristonj/shared-icons",
+    "expected": 177,
+    "round": 3,
+    "status": "ok",
+    "count": 207,
+    "styles": [
+      {
+        "id": "sharp",
+        "label": "Sharp",
+        "group": "solid",
+        "count": 1
+      },
+      {
+        "id": "solid",
+        "label": "Solid",
+        "group": "solid",
+        "count": 205
+      },
+      {
+        "id": "square",
+        "label": "Square",
+        "group": "line",
+        "count": 1
+      }
+    ],
+    "note": "got 207 vs research 177"
+  },
+  "doki-theme__doki-theme-icons": {
+    "key": "doki-theme__doki-theme-icons",
+    "label": "doki-theme/doki-theme-icons",
+    "source": "https://github.com/doki-theme/doki-theme-icons",
+    "setId": "doki-theme-doki-theme-icons",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 174,
+    "round": 3,
+    "status": "ok",
+    "count": 205,
+    "styles": [
+      {
+        "id": "solid",
+        "label": "Icons",
+        "group": "solid",
+        "count": 205
+      }
+    ],
+    "note": "got 205 vs research 174"
+  },
+  "dymokomi__luciaos-assets": {
+    "key": "dymokomi__luciaos-assets",
+    "label": "dymokomi/luciaos-assets",
+    "source": "https://github.com/dymokomi/luciaos-assets",
+    "setId": "dymokomi-luciaos-assets",
+    "license": "CC0",
+    "copyleft": false,
+    "expected": 174,
+    "round": 3,
+    "status": "ok",
+    "count": 468,
+    "styles": [
+      {
+        "id": "color",
+        "label": "Color",
+        "group": "solid",
+        "count": 4
+      },
+      {
+        "id": "solid",
+        "label": "Solid",
+        "group": "solid",
+        "count": 464
+      }
+    ],
+    "note": "got 468 vs research 174"
+  },
+  "pphatdev__github-stats": {
+    "key": "pphatdev__github-stats",
+    "label": "pphatdev/github-stats",
+    "source": "https://github.com/pphatdev/github-stats",
+    "setId": "pphatdev-github-stats",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 166,
+    "round": 3,
+    "status": "ok",
+    "count": 195,
+    "styles": [
+      {
+        "id": "icons",
+        "label": "Icons",
+        "group": "solid",
+        "count": 194
+      },
+      {
+        "id": "solid",
+        "label": "Solid",
+        "group": "solid",
+        "count": 1
+      }
+    ],
+    "note": "got 195 vs research 166"
+  },
+  "magnusacj__stl-icons": {
+    "key": "magnusacj__stl-icons",
+    "label": "magnusacj/stl-icons",
+    "source": "https://github.com/magnusacj/stl-icons",
+    "setId": "magnusacj-stl-icons",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 151,
+    "round": 3,
+    "status": "ok",
+    "count": 151,
+    "styles": [
+      {
+        "id": "line",
+        "label": "All",
+        "group": "line",
+        "count": 151
+      }
+    ]
+  },
+  "npm__afroicons": {
+    "key": "npm__afroicons",
+    "label": "afroicons",
+    "source": "https://www.npmjs.com/package/afroicons",
+    "setId": "afroicons",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 148,
+    "round": 3,
+    "status": "ok",
+    "count": 2254,
+    "styles": [
+      {
+        "id": "fill",
+        "label": "Fill",
+        "group": "solid",
+        "count": 1127
+      },
+      {
+        "id": "solid",
+        "label": "Solid",
+        "group": "solid",
+        "count": 1127
+      }
+    ],
+    "note": "got 2254 vs research 148"
+  },
+  "ello-lithuania__siunta-icons": {
+    "key": "ello-lithuania__siunta-icons",
+    "label": "ello-lithuania/siunta-icons",
+    "source": "https://github.com/ello-lithuania/siunta-icons",
+    "setId": "ello-lithuania-siunta-icons",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 148,
+    "round": 3,
+    "status": "ok",
+    "count": 153,
+    "styles": [
+      {
+        "id": "line",
+        "label": "All",
+        "group": "line",
+        "count": 153
+      }
+    ],
+    "note": "got 153 vs research 148"
+  },
+  "arcade-21__icons": {
+    "key": "arcade-21__icons",
+    "label": "arcade-21/icons",
+    "source": "https://github.com/arcade-21/icons",
+    "setId": "arcade-21-icons",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 147,
+    "round": 3,
+    "status": "ok",
+    "count": 162,
+    "styles": [
+      {
+        "id": "solid",
+        "label": "Icons",
+        "group": "solid",
+        "count": 162
+      }
+    ],
+    "note": "got 162 vs research 147"
+  },
+  "ysui-org__ysui-icons": {
+    "key": "ysui-org__ysui-icons",
+    "label": "ysui-org/ysui-icons",
+    "source": "https://github.com/ysui-org/ysui-icons",
+    "setId": "ysui-org-ysui-icons",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 146,
+    "round": 3,
+    "status": "ok",
+    "count": 165,
+    "styles": [
+      {
+        "id": "line",
+        "label": "All",
+        "group": "line",
+        "count": 165
+      }
+    ],
+    "note": "got 165 vs research 146"
+  },
+  "victris-ai__bandbliss-icons": {
+    "key": "victris-ai__bandbliss-icons",
+    "label": "victris-ai/bandbliss-icons",
+    "source": "https://github.com/victris-ai/bandbliss-icons",
+    "setId": "victris-ai-bandbliss-icons",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 144,
+    "round": 3,
+    "status": "ok",
+    "count": 165,
+    "styles": [
+      {
+        "id": "line",
+        "label": "All",
+        "group": "line",
+        "count": 165
+      }
+    ],
+    "note": "got 165 vs research 144"
+  },
+  "woodwerd__icon-ctrl": {
+    "key": "woodwerd__icon-ctrl",
+    "label": "woodwerd/icon-ctrl",
+    "source": "https://github.com/woodwerd/icon-ctrl",
+    "setId": "woodwerd-icon-ctrl",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 120,
+    "round": 3,
+    "status": "ok",
+    "count": 264,
+    "styles": [
+      {
+        "id": "solid",
+        "label": "Icons",
+        "group": "solid",
+        "count": 264
+      }
+    ],
+    "note": "got 264 vs research 120"
+  },
+  "os2357__blatt-und-nadel": {
+    "key": "os2357__blatt-und-nadel",
+    "label": "os2357/blatt-und-nadel",
+    "source": "https://github.com/os2357/blatt-und-nadel",
+    "setId": "os2357-blatt-und-nadel",
+    "license": "CC-BY-4.0",
+    "copyleft": false,
+    "attribution": "https://github.com/os2357/blatt-und-nadel",
+    "expected": 118,
+    "round": 3,
+    "status": "skipped",
+    "count": 0,
+    "note": "Command failed: git clone --depth 1 https://github.com/os2357/blatt-und-nadel.git /tmp/aria-r3b-icons/ad8b03a9b35c/clone\nCloning into '/tmp/aria-r3b-icons/ad8b03a9b35c/clone'...\nremote: Repository not found.\nfatal: repository 'https://github.com/os2357/blatt-und-nadel.git/' not found\n"
+  },
+  "michaelbollin__sector-icons": {
+    "key": "michaelbollin__sector-icons",
+    "label": "michaelbollin/sector-icons",
+    "source": "https://github.com/michaelbollin/sector-icons",
+    "setId": "michaelbollin-sector-icons",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 113,
+    "round": 3,
+    "status": "ok",
+    "count": 120,
+    "styles": [
+      {
+        "id": "solid",
+        "label": "Icons",
+        "group": "solid",
+        "count": 120
+      }
+    ],
+    "note": "got 120 vs research 113"
+  },
+  "iconi-to__free-food": {
+    "key": "iconi-to__free-food",
+    "label": "iconi-to/free-food",
+    "source": "https://github.com/iconi-to/free-food",
+    "setId": "iconi-to-free-food",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 109,
+    "round": 3,
+    "status": "ok",
+    "count": 240,
+    "styles": [
+      {
+        "id": "mono",
+        "label": "Mono",
+        "group": "line",
+        "count": 120
+      },
+      {
+        "id": "solid",
+        "label": "Solid",
+        "group": "solid",
+        "count": 120
+      }
+    ],
+    "note": "got 240 vs research 109"
+  },
+  "brazens__icon": {
+    "key": "brazens__icon",
+    "label": "brazens/icon",
+    "source": "https://github.com/brazens/icon",
+    "setId": "brazens-icon",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 108,
+    "round": 3,
+    "status": "ok",
+    "count": 120,
+    "styles": [
+      {
+        "id": "line",
+        "label": "All",
+        "group": "line",
+        "count": 120
+      }
+    ],
+    "note": "got 120 vs research 108"
+  },
+  "baishalvcha__mahong-icons": {
+    "key": "baishalvcha__mahong-icons",
+    "label": "baishalvcha/mahong-icons",
+    "source": "https://github.com/baishalvcha/mahong-icons",
+    "setId": "baishalvcha-mahong-icons",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 100,
+    "round": 3,
+    "status": "ok",
+    "count": 133,
+    "styles": [
+      {
+        "id": "line",
+        "label": "All",
+        "group": "line",
+        "count": 133
+      }
+    ],
+    "note": "got 133 vs research 100"
+  },
+  "scrapertweeter3-prog__longevity-icons": {
+    "key": "scrapertweeter3-prog__longevity-icons",
+    "label": "scrapertweeter3-prog/longevity-icons",
+    "source": "https://github.com/scrapertweeter3-prog/longevity-icons",
+    "setId": "scrapertweeter3-prog-longevity-icons",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 98,
+    "round": 3,
+    "status": "ok",
+    "count": 111,
+    "styles": [
+      {
+        "id": "line",
+        "label": "All",
+        "group": "line",
+        "count": 111
+      }
+    ],
+    "note": "got 111 vs research 98"
+  },
+  "4eug__adinkra-icons-flutter": {
+    "key": "4eug__adinkra-icons-flutter",
+    "label": "4eug/adinkra-icons-flutter",
+    "source": "https://github.com/4eug/adinkra-icons-flutter",
+    "setId": "4eug-adinkra-icons-flutter",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 96,
+    "round": 3,
+    "status": "ok",
+    "count": 103,
+    "styles": [
+      {
+        "id": "solid",
+        "label": "Icons",
+        "group": "solid",
+        "count": 103
+      }
+    ],
+    "note": "got 103 vs research 96"
+  },
+  "ordo-corona-stellarum__streamdeck-elite-icons": {
+    "key": "ordo-corona-stellarum__streamdeck-elite-icons",
+    "label": "ordo-corona-stellarum/streamdeck-elite-icons",
+    "source": "https://github.com/ordo-corona-stellarum/streamdeck-elite-icons",
+    "setId": "ordo-corona-stellarum-streamdeck-elite-icons",
+    "license": "GPL",
+    "copyleft": true,
+    "expected": 94,
+    "round": 3,
+    "status": "ok",
+    "count": 119,
+    "styles": [
+      {
+        "id": "line",
+        "label": "All",
+        "group": "line",
+        "count": 119
+      }
+    ],
+    "note": "got 119 vs research 94"
+  },
+  "scrapertweeter3-prog__fire-icons": {
+    "key": "scrapertweeter3-prog__fire-icons",
+    "label": "scrapertweeter3-prog/fire-icons",
+    "source": "https://github.com/scrapertweeter3-prog/fire-icons",
+    "setId": "scrapertweeter3-prog-fire-icons",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 93,
+    "round": 3,
+    "status": "ok",
+    "count": 97,
+    "styles": [
+      {
+        "id": "line",
+        "label": "All",
+        "group": "line",
+        "count": 97
+      }
+    ],
+    "note": "got 97 vs research 93"
+  },
+  "robgrame__community-icons": {
+    "key": "robgrame__community-icons",
+    "label": "robgrame/community-icons",
+    "source": "https://github.com/robgrame/community-icons",
+    "setId": "robgrame-community-icons",
+    "license": "Apache-2.0",
+    "copyleft": false,
+    "expected": 91,
+    "round": 3,
+    "status": "skipped",
+    "count": 0,
+    "note": "Command failed: git clone --depth 1 https://github.com/robgrame/community-icons.git /tmp/aria-r3b-icons/98600a85c93b/clone\nCloning into '/tmp/aria-r3b-icons/98600a85c93b/clone'...\nremote: Repository not found.\nfatal: repository 'https://github.com/robgrame/community-icons.git/' not found\n"
+  },
+  "cybexai__afroicons": {
+    "key": "cybexai__afroicons",
+    "label": "cybexai/afroicons",
+    "source": "https://github.com/cybexai/afroicons",
+    "setId": "cybexai-afroicons",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 87,
+    "round": 3,
+    "status": "ok",
+    "count": 4064,
+    "styles": [
+      {
+        "id": "bold",
+        "label": "Bold",
+        "group": "solid",
+        "count": 1
+      },
+      {
+        "id": "fill",
+        "label": "Fill",
+        "group": "solid",
+        "count": 1127
+      },
+      {
+        "id": "solid",
+        "label": "Solid",
+        "group": "solid",
+        "count": 2935
+      },
+      {
+        "id": "square",
+        "label": "Square",
+        "group": "line",
+        "count": 1
+      }
+    ],
+    "note": "got 4064 vs research 87"
+  },
+  "kdavis13__lannita-icons": {
+    "key": "kdavis13__lannita-icons",
+    "label": "kdavis13/lannita-icons",
+    "source": "https://github.com/kdavis13/lannita-icons",
+    "setId": "kdavis13-lannita-icons",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 80,
+    "round": 3,
+    "status": "ok",
+    "count": 272,
+    "styles": [
+      {
+        "id": "outline",
+        "label": "Outline",
+        "group": "line",
+        "count": 111
+      },
+      {
+        "id": "solid",
+        "label": "Solid",
+        "group": "solid",
+        "count": 161
+      }
+    ],
+    "note": "got 272 vs research 80"
+  },
+  "yantkys__okinawa-icons": {
+    "key": "yantkys__okinawa-icons",
+    "label": "yantkys/okinawa-icons",
+    "source": "https://github.com/yantkys/okinawa-icons",
+    "setId": "yantkys-okinawa-icons",
+    "license": "CC0",
+    "copyleft": false,
+    "expected": 74,
+    "round": 3,
+    "status": "ok",
+    "count": 105,
+    "styles": [
+      {
+        "id": "color",
+        "label": "Color",
+        "group": "solid",
+        "count": 35
+      },
+      {
+        "id": "outline",
+        "label": "Outline",
+        "group": "line",
+        "count": 35
+      },
+      {
+        "id": "solid",
+        "label": "Solid",
+        "group": "solid",
+        "count": 35
+      }
+    ],
+    "note": "got 105 vs research 74"
+  },
+  "seyon-nexa-labs__ndt-icons": {
+    "key": "seyon-nexa-labs__ndt-icons",
+    "label": "seyon-nexa-labs/ndt-icons",
+    "source": "https://github.com/seyon-nexa-labs/ndt-icons",
+    "setId": "seyon-nexa-labs-ndt-icons",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 67,
+    "round": 3,
+    "status": "ok",
+    "count": 102,
+    "styles": [
+      {
+        "id": "line",
+        "label": "All",
+        "group": "line",
+        "count": 102
+      }
+    ],
+    "note": "got 102 vs research 67"
+  },
+  "ordo-corona-stellarum__streamdeck-squadrons-icons": {
+    "key": "ordo-corona-stellarum__streamdeck-squadrons-icons",
+    "label": "ordo-corona-stellarum/streamdeck-squadrons-icons",
+    "source": "https://github.com/ordo-corona-stellarum/streamdeck-squadrons-icons",
+    "setId": "ordo-corona-stellarum-streamdeck-squadrons-icons",
+    "license": "GPL",
+    "copyleft": true,
+    "expected": 64,
+    "round": 3,
+    "status": "ok",
+    "count": 79,
+    "styles": [
+      {
+        "id": "line",
+        "label": "All",
+        "group": "line",
+        "count": 79
+      }
+    ],
+    "note": "got 79 vs research 64"
+  },
+  "nahpu__nahpu-icon-generator": {
+    "key": "nahpu__nahpu-icon-generator",
+    "label": "nahpu/nahpu-icon-generator",
+    "source": "https://github.com/nahpu/nahpu-icon-generator",
+    "setId": "nahpu-nahpu-icon-generator",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 59,
+    "round": 3,
+    "status": "ok",
+    "count": 62,
+    "styles": [
+      {
+        "id": "line",
+        "label": "All",
+        "group": "line",
+        "count": 62
+      }
+    ],
+    "note": "got 62 vs research 59"
+  },
+  "betaversionio__icons": {
+    "key": "betaversionio__icons",
+    "label": "betaversionio/icons",
+    "source": "https://github.com/betaversionio/icons",
+    "setId": "betaversionio-icons",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 54,
+    "round": 3,
+    "status": "ok",
+    "count": 994,
+    "styles": [
+      {
+        "id": "solid",
+        "label": "Icons",
+        "group": "solid",
+        "count": 994
+      }
+    ],
+    "note": "got 994 vs research 54"
+  },
+  "mixmorfeus__riyu-crystal-icons": {
+    "key": "mixmorfeus__riyu-crystal-icons",
+    "label": "mixmorfeus/riyu-crystal-icons",
+    "source": "https://github.com/mixmorfeus/riyu-crystal-icons",
+    "setId": "mixmorfeus-riyu-crystal-icons",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 54,
+    "round": 3,
+    "status": "ok",
+    "count": 58,
+    "styles": [
+      {
+        "id": "solid",
+        "label": "Icons",
+        "group": "solid",
+        "count": 58
+      }
+    ],
+    "note": "got 58 vs research 54"
+  },
+  "drsh4dow__swm-icons-react": {
+    "key": "drsh4dow__swm-icons-react",
+    "label": "drsh4dow/swm-icons-react",
+    "source": "https://github.com/drsh4dow/swm-icons-react",
+    "setId": "drsh4dow-swm-icons-react",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 46,
+    "round": 3,
+    "status": "ok",
+    "count": 54,
+    "styles": [
+      {
+        "id": "line",
+        "label": "All",
+        "group": "line",
+        "count": 54
+      }
+    ],
+    "note": "got 54 vs research 46"
+  },
+  "bonello78__b78-icons": {
+    "key": "bonello78__b78-icons",
+    "label": "bonello78/b78-icons",
+    "source": "https://github.com/bonello78/b78-icons",
+    "setId": "bonello78-b78-icons",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 45,
+    "round": 3,
+    "status": "ok",
+    "count": 45,
+    "styles": [
+      {
+        "id": "line",
+        "label": "All",
+        "group": "line",
+        "count": 45
+      }
+    ]
+  },
+  "ali-amaan__northstar-design-system": {
+    "key": "ali-amaan__northstar-design-system",
+    "label": "ali-amaan/northstar-design-system",
+    "source": "https://github.com/ali-amaan/northstar-design-system",
+    "setId": "ali-amaan-northstar-design-system",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 44,
+    "round": 3,
+    "status": "ok",
+    "count": 50,
+    "styles": [
+      {
+        "id": "line",
+        "label": "All",
+        "group": "line",
+        "count": 50
+      }
+    ],
+    "note": "got 50 vs research 44"
+  },
+  "nivekcode__icons-monorepo": {
+    "key": "nivekcode__icons-monorepo",
+    "label": "nivekcode/icons-monorepo",
+    "source": "https://github.com/nivekcode/icons-monorepo",
+    "setId": "nivekcode-icons-monorepo",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 44,
+    "round": 3,
+    "status": "ok",
+    "count": 50,
+    "styles": [
+      {
+        "id": "solid",
+        "label": "Icons",
+        "group": "solid",
+        "count": 50
+      }
+    ],
+    "note": "got 50 vs research 44"
+  },
+  "npm__@evicons_svg": {
+    "key": "npm__@evicons_svg",
+    "label": "@evicons/svg",
+    "source": "https://www.npmjs.com/package/@evicons/svg",
+    "setId": "evicons-svg",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 42,
+    "round": 3,
+    "status": "ok",
+    "count": 92,
+    "styles": [
+      {
+        "id": "line",
+        "label": "All",
+        "group": "line",
+        "count": 92
+      }
+    ],
+    "note": "got 92 vs research 42"
+  },
+  "myenen__icono": {
+    "key": "myenen__icono",
+    "label": "myenen/icono",
+    "source": "https://github.com/myenen/icono",
+    "setId": "myenen-icono",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 33,
+    "round": 3,
+    "status": "ok",
+    "count": 89,
+    "styles": [
+      {
+        "id": "duotone",
+        "label": "Duotone",
+        "group": "solid",
+        "count": 61
+      },
+      {
+        "id": "outline",
+        "label": "Outline",
+        "group": "line",
+        "count": 28
+      }
+    ],
+    "note": "got 89 vs research 33"
+  },
+  "alostsock__ffxiv-icons": {
+    "key": "alostsock__ffxiv-icons",
+    "label": "alostsock/ffxiv-icons",
+    "source": "https://github.com/alostsock/ffxiv-icons",
+    "setId": "alostsock-ffxiv-icons",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 32,
+    "round": 3,
+    "status": "ok",
+    "count": 33,
+    "styles": [
+      {
+        "id": "line",
+        "label": "All",
+        "group": "line",
+        "count": 33
+      }
+    ],
+    "note": "got 33 vs research 32"
+  },
+  "alshareedah22__omacolorbar": {
+    "key": "alshareedah22__omacolorbar",
+    "label": "alshareedah22/omacolorbar",
+    "source": "https://github.com/alshareedah22/omacolorbar",
+    "setId": "alshareedah22-omacolorbar",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 32,
+    "round": 3,
+    "status": "skipped",
+    "count": 0,
+    "note": "Command failed: git clone --depth 1 https://github.com/alshareedah22/omacolorbar.git /tmp/aria-r3b-icons/efbc9dab397a/clone\nCloning into '/tmp/aria-r3b-icons/efbc9dab397a/clone'...\nremote: Repository not found.\nfatal: repository 'https://github.com/alshareedah22/omacolorbar.git/' not found\n"
+  },
+  "sirlich__bedrock-addon-icons": {
+    "key": "sirlich__bedrock-addon-icons",
+    "label": "sirlich/bedrock-addon-icons",
+    "source": "https://github.com/sirlich/bedrock-addon-icons",
+    "setId": "sirlich-bedrock-addon-icons",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 30,
+    "round": 3,
+    "status": "ok",
+    "count": 35,
+    "styles": [
+      {
+        "id": "solid",
+        "label": "Icons",
+        "group": "solid",
+        "count": 35
+      }
+    ],
+    "note": "got 35 vs research 30"
+  },
+  "iribirii__icons-for-chemists": {
+    "key": "iribirii__icons-for-chemists",
+    "label": "iribirii/icons-for-chemists",
+    "source": "https://github.com/iribirii/icons-for-chemists",
+    "setId": "iribirii-icons-for-chemists",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 26,
+    "round": 3,
+    "status": "ok",
+    "count": 38,
+    "styles": [
+      {
+        "id": "line",
+        "label": "All",
+        "group": "line",
+        "count": 38
+      }
+    ],
+    "note": "got 38 vs research 26"
+  },
+  "yue-plus__arknights_icons": {
+    "key": "yue-plus__arknights_icons",
+    "label": "yue-plus/arknights_icons",
+    "source": "https://github.com/yue-plus/arknights_icons",
+    "setId": "yue-plus-arknights-icons",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 26,
+    "round": 3,
+    "status": "ok",
+    "count": 18,
+    "styles": [
+      {
+        "id": "solid",
+        "label": "Icons",
+        "group": "solid",
+        "count": 18
+      }
+    ],
+    "note": "got 18 vs research 26"
+  },
+  "cjhsyc__c-icons": {
+    "key": "cjhsyc__c-icons",
+    "label": "cjhsyc/c-icons",
+    "source": "https://github.com/cjhsyc/c-icons",
+    "setId": "cjhsyc-c-icons",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 24,
+    "round": 3,
+    "status": "ok",
+    "count": 25,
+    "styles": [
+      {
+        "id": "solid",
+        "label": "Icons",
+        "group": "solid",
+        "count": 25
+      }
+    ],
+    "note": "got 25 vs research 24"
+  },
+  "divelux__cold-plunge-icons": {
+    "key": "divelux__cold-plunge-icons",
+    "label": "divelux/cold-plunge-icons",
+    "source": "https://github.com/divelux/cold-plunge-icons",
+    "setId": "divelux-cold-plunge-icons",
+    "license": "CC-BY",
+    "copyleft": false,
+    "attribution": "https://github.com/divelux/cold-plunge-icons",
+    "expected": 23,
+    "round": 3,
+    "status": "ok",
+    "count": 24,
+    "styles": [
+      {
+        "id": "line",
+        "label": "All",
+        "group": "line",
+        "count": 24
+      }
+    ],
+    "note": "got 24 vs research 23"
+  },
+  "shade-solutions__obscura": {
+    "key": "shade-solutions__obscura",
+    "label": "shade-solutions/obscura",
+    "source": "https://github.com/shade-solutions/obscura",
+    "setId": "shade-solutions-obscura",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 22,
+    "round": 3,
+    "status": "ok",
+    "count": 21,
+    "styles": [
+      {
+        "id": "line",
+        "label": "All",
+        "group": "line",
+        "count": 21
+      }
+    ],
+    "note": "got 21 vs research 22"
+  },
+  "jaczad__piktogramy-dostepnosci": {
+    "key": "jaczad__piktogramy-dostepnosci",
+    "label": "jaczad/piktogramy-dostepnosci",
+    "source": "https://github.com/jaczad/piktogramy-dostepnosci",
+    "setId": "jaczad-piktogramy-dostepnosci",
+    "license": "CC-BY-SA",
+    "copyleft": true,
+    "expected": 22,
+    "round": 3,
+    "status": "ok",
+    "count": 22,
+    "styles": [
+      {
+        "id": "line",
+        "label": "All",
+        "group": "line",
+        "count": 22
+      }
+    ]
+  },
+  "getindiekit__indieweb-icons": {
+    "key": "getindiekit__indieweb-icons",
+    "label": "getindiekit/indieweb-icons",
+    "source": "https://github.com/getindiekit/indieweb-icons",
+    "setId": "getindiekit-indieweb-icons",
+    "license": "CC0",
+    "copyleft": false,
+    "expected": 20,
+    "round": 3,
+    "status": "ok",
+    "count": 20,
+    "styles": [
+      {
+        "id": "solid",
+        "label": "Icons",
+        "group": "solid",
+        "count": 20
+      }
+    ]
+  },
+  "toolpathguy__shop-icons": {
+    "key": "toolpathguy__shop-icons",
+    "label": "toolpathguy/shop-icons",
+    "source": "https://github.com/toolpathguy/shop-icons",
+    "setId": "toolpathguy-shop-icons",
+    "license": "MIT",
+    "copyleft": false,
+    "expected": 20,
+    "round": 3,
+    "status": "ok",
+    "count": 39,
+    "styles": [
+      {
+        "id": "line",
+        "label": "All",
+        "group": "line",
+        "count": 39
+      }
+    ],
+    "note": "got 39 vs research 20"
+  }
+}
